@@ -1,0 +1,15 @@
+# 九月之后 · 望川大学
+
+**[打开校园首页](https://luyi210.github.io/wangchuan-campus/)**　 [直接进游戏](https://luyi210.github.io/wangchuan-campus/play/)　 [观看完整答辩](https://luyi210.github.io/wangchuan-campus/report/)　 [游玩指南](https://luyi210.github.io/wangchuan-campus/guide/)
+
+第一场小测只考了 47 分。你会趁助教还在，问清楚那道做错的题，还是先和程远下楼投三个球？
+
+在望川大学走过四年。逛校园、打篮球、去食堂做早餐，路过长椅时也可以停下来陪陪饭团。毕业时收到的来信，会提起你曾经的决定。
+
+## 在浏览器里打开
+
+- 游戏使用 WebGL 2。电脑上可以按 WASD 移动，拖动视角，按 H 打开教程，按 K 查看存档。换设备前可在存档管理中导出备份。
+- 课程答辩共 48 页。用左右方向键翻页，按 M 查看目录，按 P 打开讲稿。按 W 看从南门到食堂的实录，按 U 打开校园活动。课堂试玩有独立的临时进度。
+- [学生发展与学习心理案例](https://luyi210.github.io/wangchuan-campus/study/)可直接跳转到相应的答辩页。
+
+本仓库提供网页发布版。

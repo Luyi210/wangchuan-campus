@@ -1,0 +1,469 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九月之后 · 游玩指南 0.9.7</title>
+<style>*{box-sizing:border-box}
+:root{--ink:#16353d;--green:#0f615d;--line:#c6d4cc;--paper:#fffdf5;--gold:#ffce73;--serif:"Songti SC","Noto Serif CJK SC","STSong","SimSun",serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 "PingFang SC","Microsoft Yahei",sans-serif}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:5px}
+a:focus-visible,summary:focus-visible{outline:3px solid #c47415;outline-offset:2px}
+header{isolation:isolate;color:white;overflow:hidden;position:relative;background:#102b3a}
+header img,header:after{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover;object-position:50% 64%}
+header img{left:auto;width:74%;max-width:780px;object-position:50% 35%}
+header:after{content:"";z-index:-1;background:linear-gradient(90deg,#102b3a max(26%,100% - 780px),rgba(16,43,58,.83) max(35%,100% - 691px),rgba(16,43,58,0) max(62%,100% - 481px))}
+header>div,.layout{width:min(1110px,88vw);margin:auto}
+header>div{padding:clamp(40px,4.5vw,63px) 0}
+header small,.caption,nav>b{color:var(--gold);font-size:13px;letter-spacing:.11em;font-weight:700}
+header h1,h2,h3{font-family:var(--serif);line-height:1.4;letter-spacing:.04em;margin:0;text-wrap:balance}
+header h1{font-size:clamp(32px,4.1vw,51px);margin:.24em 0}
+header h1 span{font-size:.43em;padding:.15em .75em;border-left:1px solid #fffa;margin-left:.8em;vertical-align:.28em}
+header p{line-height:1.75;margin:13px 0 23px;color:#f5fbfc}
+.launch{display:inline-flex;align-items:center;gap:28px;padding:8px 24px;background:var(--gold);border-radius:28px;color:var(--ink);font-weight:700;text-decoration:none}
+.launch:hover{background:#ffe4a6}
+.startLinks{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.startLinks .launch{gap:12px;padding:8px 18px}
+.startLinks .launch:last-child{color:#fff;background:#102b3abc;box-shadow:inset 0 0 0 1px #d7ece3b3}
+.startLinks .launch:last-child:hover{background:#2a5559}
+@media(max-width:380px){.startLinks .launch{padding:8px 13px;font-size:14px;gap:6px}}
+.launch span{line-height:1;font-size:21px}
+.layout{display:grid;grid-template-columns:198px minmax(0,1fr);gap:clamp(34px,6vw,90px)}
+nav{padding:31px 0 24px;align-self:start;position:sticky;top:0;max-height:100vh;overflow:auto}
+nav>b{color:#716145;display:block;padding:6px 12px 14px;border-bottom:1px solid var(--line);margin-bottom:10px}
+nav a{display:block;padding:8px 12px;line-height:1.65;font-size:15px;text-decoration:none}
+nav a:hover,summary:hover,main section:target summary:hover{background:#e0eee5}
+.top{font-size:14px;margin-top:10px;border-top:1px solid var(--line);padding-top:14px}
+main{max-width:770px}
+section{padding:35px 0 40px;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(25px,2.25vw,31px)}
+h3{font-size:21px;padding-top:20px}
+.caption{display:flex;align-items:center;gap:11px;letter-spacing:.06em;color:var(--green);margin:0 0 8px}
+.caption svg{width:28px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+p{margin:12px 0 18px;text-wrap:pretty}
+.route{padding:12px 22px;border-left:3px solid #e4ac49;background:#fff4d9}
+strong{color:#12564f}
+details{background:#f2f6ef;border-radius:7px;margin-top:9px;overflow:hidden}
+summary{cursor:pointer;padding:12px 45px 12px 18px;font-weight:bold;color:var(--green);position:relative;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:17px;top:50%;transform:translateY(-50%);font:24px/1 sans-serif}
+details[open] summary{background:#e1eee3}
+details[open] summary:after{content:"−"}
+.inside{padding:6px 20px 12px}
+ol,ul{padding-left:1.5em;margin:10px 0}
+li{padding-left:.3em;margin:8px 0}
+li::marker{color:var(--green);font-weight:bold}
+table{border-collapse:collapse;width:100%;font-size:15px;text-align:left;margin:16px 0}
+th,td{padding:9px;border-bottom:1px solid #c3d8ce;vertical-align:top}
+th{color:var(--green);background:#e1eee3}
+td:first-child{width:36%}
+td:nth-child(2){width:33%}
+footer{display:flex;justify-content:space-between;padding:30px 2px 65px}
+@media(max-width:840px){
+ .layout{display:block}
+ nav{position:static;max-height:none;display:grid;grid-template-columns:repeat(3,1fr);padding:22px 0 18px;border-bottom:1px solid var(--line)}
+ nav>b{grid-column:1/-1;border:0;margin:0;padding:0 5px 6px}
+ nav a{padding:9px 5px}
+ .top{display:none}
+ header img{width:78%}
+ header:after{background:linear-gradient(90deg,#102b3a 22%,rgba(16,43,58,.75) 52%,rgba(16,43,58,0) 84%)}
+}
+@media(max-width:600px){
+ body{font-size:15px}
+ .layout,header>div{width:90vw}
+ header img{width:100%;height:245px;object-position:50% 77%}
+ header:after{background:linear-gradient(180deg,transparent 95px,#102b3a 244px)}
+ header>div{padding:169px 0 26px}
+ header h1{font-size:33px}
+ header p{margin:10px 0 16px}
+ nav{grid-template-columns:repeat(2,1fr);gap:0 5px}
+ nav a{font-size:14px;padding:10px 4px}
+ section{padding:25px 0}
+ .inside{padding:4px 13px 8px}
+ .route{padding:10px 16px}
+ summary{padding:12px 38px 12px 13px}
+ table,tbody,tr,td{display:block}
+ thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+ tr{border-bottom:1px solid var(--line);padding:9px 0}
+ td,td:first-child,td:nth-child(2){width:auto;padding:2px 0;border:none;font-size:14px}
+ td:first-child{font-weight:bold}
+ td+td:before{content:attr(data-label) "　";color:var(--green)}
+}
+@media print{nav,.launch,footer{display:none}.layout{display:block;width:100%}header{color:var(--ink)}header img,header:after,header p,header small{display:none}header>div{width:100%;padding:0}section{padding:14px 0}tr,h2,summary{break-inside:avoid}}
+
+
+.rideLinks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid #b5c8bc;background:#edf3e7;margin:16px 0 22px;gap:1px}
+.rideLinks a{text-decoration:none;display:grid;align-content:center;gap:2px;padding:15px 14px;line-height:1.55;transition:background-color .2s}
+.rideLinks a:hover,.rideLinks a:focus-visible{background:#d2e5d7}
+.rideLinks b{font:700 20px/1.5 var(--serif);color:#0c5351}
+.rideLinks span,.postPrizes{font-size:14px;color:#5b5040}
+.ridePhoto{display:block;width:100%;height:auto;object-fit:cover;margin:20px 0;border-radius:7px}
+#riding h3{padding-top:13px}
+@media(max-width:685px){
+ .rideLinks{grid-template-columns:1fr 1fr}
+ .rideLinks a{padding:11px 10px}
+ .rideLinks b{font-size:18px}
+ .rideLinks span{font-size:13px}
+}
+
+.ballLinks{display:grid;grid-template-columns:1fr 1fr;background:#164843;color:#fff4db;border-radius:8px;overflow:hidden;margin:12px 0 22px}
+.ballLinks a{position:relative;display:flex;align-items:center;gap:18px;color:#d1ede2;padding:15px 22px;font-size:14px;line-height:1.56;text-decoration:none}
+.ballLinks a:first-child{background:#26615a}
+.ballLinks a:after{content:"↗";margin-left:auto;font-size:22px;color:#f5dd9f}
+.ballLinks a:hover,.ballLinks a:focus-visible{background:#0b3737;outline-offset:-4px}
+.ballLinks .storyMark{width:44px;height:44px;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;color:#ffc379;flex-shrink:0}
+.ballLinks a+a svg{transform:rotate(34deg)}
+.ballLinks b{display:block;color:#fff4db;font:700 22px/1.56 var(--serif)}
+#duel h3{padding-top:10px}
+@media(max-width:650px){
+ .ballLinks a{flex-direction:column;align-items:start;gap:6px;font-size:13px;padding:12px}
+ .ballLinks a:after{position:absolute;right:14px;top:9px}
+ .ballLinks .storyMark{width:32px;height:32px}
+ .ballLinks b{font-size:18px}
+}
+@media(max-width:350px){.ballLinks a{font-size:12px;padding:10px}}
+@media print{.ballLinks{display:none}}
+
+/* Three campus invitations. The main page remains a portable field guide. */
+.campusPicks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 26px}
+.campusPicks a{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;gap:12px;padding:17px 13px 18px 15px;color:#fff9df;background:#194f53;border-radius:10px;text-decoration:none;font:800 18px/1.5 var(--serif);box-shadow:inset 0 -3px #001e291a}
+.campusPicks a:after{content:"";width:125px;aspect-ratio:1;border:1px solid #fff2;border-radius:50%;position:absolute;top:-66px;right:-33px;z-index:-1;box-shadow:0 0 0 9px #ffffff0a,0 0 0 18px #ffffff09}
+.campusPicks a:nth-child(2){background:#386363}
+.campusPicks a:last-child{background:#394b6b}
+.campusPicks a:hover,.campusPicks a:focus-visible{background:#122e3e;outline-offset:3px}
+.campusPicks svg{width:32px;height:32px;flex:none;color:#ffdb86}
+.campusPicks small{display:block;font:500 14px/1.7 system-ui;color:#d3eee3}
+.campusPicks kbd{margin-left:auto;background:#fff4ce;color:#183d3e;font:800 15px/1.7 system-ui;text-align:center;border-radius:6px;min-width:26px}
+#live h3{margin-top:28px}
+#live img{margin:18px 0}
+@media(prefers-reduced-motion:no-preference){
+ .campusPicks svg{transition:transform .24s}
+ .campusPicks a:hover svg{transform:rotate(-11deg) scale(1.09)}
+}
+@media(max-width:1080px){
+ .campusPicks a{padding:12px;gap:9px;font-size:16px}
+ .campusPicks small{font-size:13px}
+ .campusPicks svg{width:25px}
+}
+@media(max-width:620px){
+ .campusPicks{grid-template-columns:auto;gap:7px}
+ .campusPicks a{padding:10px 15px;gap:14px}
+ .campusPicks span{display:flex;align-items:baseline;gap:13px}
+}
+@media(max-width:369px){
+ .campusPicks a{padding:10px;gap:10px}
+ .campusPicks span{gap:7px}
+ .campusPicks small{font-size:12px}
+ .campusPicks kbd{min-width:21px}
+}
+@media print{.campusPicks{display:none}}
+
+.dayPicks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 12px;margin:22px 0}
+.dayPicks a{min-width:0;position:relative;background:#faf3de;color:#194842;border-radius:10px;overflow:hidden;text-decoration:none;box-shadow:inset 0 0 0 1px #1b484120}
+.dayPicks img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.dayPicks a:hover,.dayPicks a:focus-visible{background:#f7e5b6}
+.dayPicks kbd{position:absolute;left:10px;top:10px;display:grid;place-items:center;border-radius:7px;width:28px;height:28px;color:#183b35;background:#fff5d6;box-shadow:0 2px 8px #001d2e44;font:750 17px/1 system-ui}
+.dayPicks span{display:block;padding:8px 12px 11px;font:800 clamp(17px,1.65vw,21px)/1.45 var(--serif)}
+.dayPicks small{display:block;margin-top:2px;color:#4c625b;font:550 14px/1.6 system-ui}
+@media(max-width:675px){
+ .dayPicks{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .dayPicks kbd{width:22px;height:22px;top:6px;left:6px;font-size:14px}
+ .dayPicks small{font-size:12px}
+ .dayPicks span{font-size:16px;padding:7px 8px 9px}
+}
+@media print{.dayPicks,#openDayTalk{display:none}}
+</style><link rel="canonical" href="https://luyi210.github.io/wangchuan-campus/guide/">
+<link rel="icon" type="image/svg+xml" href="../media/25080276615600cf03.svg">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="在望川大学走路、骑车、认识朋友，了解游戏操作和存档。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="九月之后 · 游玩指南 0.9.7">
+<meta property="og:description" content="在望川大学走路、骑车、认识朋友，了解游戏操作和存档。">
+<meta property="og:url" content="https://luyi210.github.io/wangchuan-campus/guide/">
+<meta property="og:image" content="https://luyi210.github.io/wangchuan-campus/media/1dbb3388741d673670.jpg">
+<link rel="stylesheet" href="../media/cef8b45790d80aaafc.css"></head>
+<body id="top"><header>
+ <img loading="lazy" decoding="async" alt="" src="../media/0c8871376af459f186.webp">
+ <div><small><a class="webHome" aria-label="返回《九月之后》首页" title="返回首页" href="../">望川大学</a>　 /　新生指南　 0.9.7</small><h1>九月之后<span>游玩指南</span></h1>
+ <p>“你手别动。看，它认得你。”<br>程远在长椅边停了下来。</p>
+ <div class="startLinks"><a id="learnFirst" class="launch" href="../play/#tutorial">先看新手教程 <span aria-hidden="true">→</span></a>
+ <a class="launch" href="../play/">直接进校园</a></div></div>
+</header><div class="layout"><nav aria-label="指南目录"><b>翻到这一页</b>
+<a href="#begin">第一次来</a>
+<a href="#day">课表之外的一天</a>
+<a href="#live">湖畔与舞台</a>
+<a href="#duel">半场单挑</a>
+<a href="#riding">骑行与送信</a>
+<a href="#present">答辩速查</a>
+<a href="#save">存档与分支</a>
+<a href="#years">我的四年</a>
+<a href="#halfcourt">短章　半场之约</a>
+<a href="#wander">自由漫游</a>
+<a href="#chord">01　第八小节</a>
+<a href="#frame">02　合照之外</a>
+<a href="#grade">03　学霸失格</a>
+<a href="#budget">04　余额 37 元</a>
+<a href="#proof">05　消失的报告</a>
+<a href="#summer">06　毕业前一天</a>
+<a href="#old">序章　开学两日</a>
+<a href="#after">通关与结局</a>
+<a href="../study/">心理学案例研读</a><a href="../">返回首页</a><a href="#top" class="top">回到页首 ↑</a></nav><main>
+<section id="begin"><h2>第一次来望川</h2><p>点「直接进校园」即可开始。建议使用支持 WebGL 2 的浏览器，手机横屏体验更好。点击或按键后就能听到校园的声音。</p>
+<h3 id="walking">从南门出发，先去陪饭团</h3>
+<p><strong>看到浅色爪印，就朝树下走。</strong> 面向饭团站定约 1.3 秒，它就会来陪你玩。继续走能取消，也可以按 <strong>E</strong> 或点提示立即开始。想自己选时机，在暂停菜单里点「关闭驻足开玩」。</p>
+<p>沿梧桐大道走到路口，右转进第一食堂。对着正中的煎台停下，试着翻一张葱油饼。去右边的咖啡角能调饮料，走到苏禾身边能听她的邀请。<strong>同学和活动在一起时，E 接话，空格玩旁边的活动。</strong></p>
+<p><a href="../report/#stroll" id="walkIntro">走一遍南门到煎台 · 34 秒 →</a>　沿途也能点浅色标记，或按 <strong>M</strong> 点地图上的活动图标，角色会自己走过去。手动移动就能改道。</p>
+<p>还可以找晚风邮局的自行车、松园自取柜、球场边的篮球、钟楼前的相机、吉他社的琴架和镜湖的钓竿。进图书馆找寻物社，进明德楼试单摆。骑车按 <strong>V</strong> 下车，其他活动按 <strong>B</strong> 离开。</p>
+<p><strong>想直接去现场？</strong> 点下面的照片，或在自由探索时按 <strong>X</strong> 看九项活动。<a href="#day">看看怎样从活动进入剧本</a></p>
+<div class="dayPicks"><a href="../play/#cook" id="day-cook"><img loading="lazy" decoding="async" src="../media/abeb4fb858d9a0813d.webp" alt=""><kbd>1</kbd><span>食堂做早饭<small>翻面，装盘，撒小葱</small></span></a><a href="../play/#parcel" id="day-parcel"><img loading="lazy" decoding="async" src="../media/9920cd270abdfaa7cc.webp" alt=""><kbd>2</kbd><span>分拣快递<small>抱起包裹，找对柜门</small></span></a><a href="../play/#tabby" id="day-tabby"><img loading="lazy" decoding="async" src="../media/4ce5be3e1c8e00b790.webp" alt=""><kbd>3</kbd><span>陪饭团玩<small>晃一晃羽毛，等它扑来</small></span></a><a href="../play/#cafe" id="day-cafe"><img loading="lazy" decoding="async" src="../media/fbea909a35569f897d.webp" alt=""><kbd>4</kbd><span>咖啡角调饮<small>照着杯壁的刻度分层</small></span></a><a href="../play/#found" id="day-found"><img loading="lazy" decoding="async" src="../media/84c39f0b658b47ebc1.webp" alt=""><kbd>5</kbd><span>钟楼寻物社<small>连好四条线，找到失主</small></span></a><a href="../play/#lab" id="day-lab"><img loading="lazy" decoding="async" src="../media/bcf1342912c863a5b7.webp" alt=""><kbd>6</kbd><span>单摆实验<small>看方向，按下秒表</small></span></a></div>
+<p><a id="openDayTalk" href="../report/#campus">放映《课表之外的一天》 · 41 秒 →</a>　八段实机，带随堂问题。放映页的试玩另开课堂临时档，进度只留在该标签页。</p>
+<p><strong>去镜湖，还是去听林屿弹吉他？</strong>　<a href="#live">看垂钓、取景与合奏的玩法</a></p>
+<div class="campusPicks">
+ <a href="../play/#fish" id="openFish"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.75" aria-hidden="true"><path d="M2 12Q9 1.2 18 10L22 7V17L18 14Q9 22.8 2 12ZM10 7.5Q14 12 10 16.5M6.6 11.8h.1M14 8Q11 3 7 4L8 7"/></svg><span>镜湖垂钓<small>木台边试一竿</small></span><kbd>I</kbd></a>
+ <a href="../play/#camera" id="openCamera"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.75" aria-hidden="true"><path d="M3 6.8H7L9 4H15L17 6.8H21Q22 6.8 22 8V18Q22 20 20 20H4Q2 20 2 18V8Q2 6.8 3 6.8ZM16.2 13A4.2 4.2 0 1 1 7.8 13A4.2 4.2 0 1 1 16.2 13M18.6 9H19"/></svg><span>校园摄影<small>从这里开始拍</small></span><kbd>O</kbd></a>
+ <a href="../play/#band" id="openBand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.75" aria-hidden="true"><path d="M14 8L19.4 2L22 4.6L16 10C17 15 13 14 13 17A5.5 5.5 0 1 1 7 11C10 11 9 7 14 8ZM15 9L11 13M6 16L8 18M12.1 13.5A1.6 1.6 0 1 1 8.9 13.5A1.6 1.6 0 1 1 12.1 13.5"/></svg><span>草地音乐会<small>上台试一段</small></span><kbd>G</kbd></a>
+</div>
+<p><strong>西区的球场还空着。</strong> 走到程远身边按 <strong>E</strong>，或从这里直接上场。进校园后按 <strong>B</strong> 也能去练球。<a href="#duel">看看怎么运球、投篮和防守</a>。</p>
+<div class="ballLinks">
+ <a href="../play/#duel" id="openCourt"><svg aria-hidden="true" class="storyMark " viewBox="0 0 48 48"><circle cx="24" cy="24" r="19"/><path d="m11 10 26 28M10 37l27-26M5 22q16-1 16-16M43 27q-15 0-16 15"/></svg><span><b>先投一球</b>自由练球　B</span></a>
+ <a href="../play/#1v1" id="openDuel"><svg aria-hidden="true" class="storyMark " viewBox="0 0 48 48"><circle cx="24" cy="24" r="19"/><path d="m11 10 26 28M10 37l27-26M5 22q16-1 16-16M43 27q-15 0-16 15"/></svg><span><b>和程远单挑</b>先到 5 分　Enter</span></a>
+</div>
+<p><strong>也可以骑车去找他。</strong> 按住 W 或屏幕上的「踩踏」，转弯前松开，骑到同学身边按 E。想试送信或放灯，<a href="#riding">看看这一程怎么玩</a>。</p>
+<div class="rideLinks">
+ <a href="../play/#ride" id="openRide"><b>自由骑行</b><span>V　直接上车</span></a>
+ <a href="../play/#post" id="openPost"><b>晚风邮局</b><span>L　从一封信开始</span></a>
+ <a href="../play/#races" id="openRaces"><b>骑行挑战</b><span>四条路线任选</span></a>
+ <a href="../play/#lanterns" id="openLamp"><b>镜湖灯会</b><span>先试放一盏</span></a>
+</div>
+<p class="showTalk"><a href="../play/#years" id="openYears">翻开「我的四年」 →</a>　按 <strong>Y</strong> 也能打开。从大一的第一顿晚饭，走到毕业后的第一封信。中途可以随时回校园。<a href="#years">看看怎样续玩</a></p>
+<p class="showTalk"><a href="../play/#wednesday" id="openWeek">试一轮「周三的空课」 →</a>　也能从自由校园按 <strong>R</strong> 打开。答疑、投篮、排练和替班，只够选两件。到场后再决定，试玩不占时间。第二天的课堂上，看看昨天留下的东西能怎样帮上忙。</p>
+<p class="route">按 <strong>H</strong> 或点左上「教程」，可以跟顾南练习走路、转视角、找人和打招呼，完成后可保存入校章。随时能跳过、接着练或重练。在「故事进度」可看八个故事的开场提示。在「球场试练」能试传球、投篮和慢速，不会推进剧情。</p>
+<p><strong>小游戏也可以先试。</strong> 初次遇见一种玩法，读两步操作提示，选「先试一下」亲手做一遍，或「直接开始」。试玩不会覆盖正式进度。已有进度时回到上次完成的步骤，第一次正式挑战从头开始。玩到一半可点「教学」或按 <strong>T</strong> 暂停看提示，选「继续挑战」回到暂停处。想恢复自动教学，请在「教程 → 故事进度」勾选。</p>
+<p class="showTalk"><a href="../report/" id="openTalk">打开完整汇报 →</a>　48 页，约 24 分钟。从志愿表讲到第一次小测、课表取舍和毕业来信。跟着人物尝试小游戏，用十个心理学案例解释设计。演示中的选择不会写入游戏存档。<a href="#present">答辩速查</a></p>
+<p class="showTalk"><a href="../play/#saves" id="openSaves">选择存档 →</a>　游戏内按 <strong>K</strong>。想看看另一种回答会留下什么，保留原档，从第一次晚饭前「另存分支」。<a href="#save">导入体验档的方法</a></p>
+<p>从南门进校园，用 <strong>WASD</strong> 走动。左边篮球架下，程远正在等人。靠近后按 <strong>E</strong>，可以接球，也可以继续逛。想找其他人时按 <strong>F</strong> 打开故事地图。中途按 <strong>B</strong> 回校园，下次再来接着玩。</p>
+<details><summary>在哪里遇到他们　·　八处相遇</summary><div class="inside"><table><thead><tr><th data-label="地点">地点</th><th data-label="找谁">找谁</th><th data-label="故事">故事</th></tr></thead><tbody><tr><td data-label="地点">西区篮球场</td><td data-label="找谁">程远</td><td data-label="故事">半场之约</td></tr><tr><td data-label="地点">吉他社</td><td data-label="找谁">林屿</td><td data-label="故事">消失的第八小节</td></tr><tr><td data-label="地点">镜湖木台</td><td data-label="找谁">夏芃</td><td data-label="故事">合照里少了一个人</td></tr><tr><td data-label="地点">明德楼 101</td><td data-label="找谁">许之行</td><td data-label="故事">学霸失格</td></tr><tr><td data-label="地点">第一食堂</td><td data-label="找谁">苏禾</td><td data-label="故事">余额仅剩 37 元</td></tr><tr><td data-label="地点">图书馆阅览室</td><td data-label="找谁">值班老师</td><td data-label="故事">谁动了毕业设计</td></tr><tr><td data-label="地点">松园 306</td><td data-label="找谁">程远</td><td data-label="故事">明天，我们就毕业了</td></tr><tr><td data-label="地点">南门迎新处</td><td data-label="找谁">顾南</td><td data-label="故事">开学两日</td></tr></tbody></table></div></details>
+<details><summary>操作对照表　·　键鼠与触屏</summary><div class="inside"><table><thead><tr><th data-label="想做什么">想做什么</th><th data-label="键鼠">键鼠</th><th data-label="触屏">触屏</th></tr></thead><tbody><tr><td data-label="想做什么">校园活动</td><td data-label="键鼠">X 看九项活动，J 在场内约同学，B 离开</td><td data-label="触屏">点活动照片、红书签或左上角返回</td></tr><tr><td data-label="想做什么">食堂做饭</td><td data-label="键鼠">1 进入，空格下锅、翻面、装盘，E 换火，1–3 配料</td><td data-label="触屏">点锅或向上划，点配料碗</td></tr><tr><td data-label="想做什么">驿站分拣</td><td data-label="键鼠">2 进入，空格抱起，方向键选柜，1–5 选楼层，空格送件</td><td data-label="触屏">点车上的箱子，再点柜门</td></tr><tr><td data-label="想做什么">陪饭团</td><td data-label="键鼠">3 进入，Q 换玩具，方向键移动，空格放低，E 轻唤</td><td data-label="触屏">拖玩具，停下，等它靠近</td></tr><tr><td data-label="想做什么">调饮与连线</td><td data-label="键鼠">4 调饮，5 失物，按编号选取，R 重试</td><td data-label="触屏">点瓶子和杯子，或拖动线头</td></tr><tr><td data-label="想做什么">单摆</td><td data-label="键鼠">6 进入，空格计时，Q 切圈数，E 方向提示</td><td data-label="触屏">点秒表、方向和复位</td></tr><tr><td data-label="想做什么">湖畔与舞台</td><td data-label="键鼠">X 选活动，I 钓鱼，O 摄影，G 弹琴，J 看记录</td><td data-label="触屏">望川手账 → 校园活动，或找夏芃、林屿</td></tr><tr><td data-label="想做什么">木台收线</td><td data-label="键鼠">Q 选钓点，空格按住蓄力，绿圈松手，叹号时提竿，F 收放</td><td data-label="触屏">点水面瞄准，按住抛竿、松开，出现叹号再按</td></tr><tr><td data-label="想做什么">摄影</td><td data-label="键鼠">方向键取景，F 对焦，Z / V 变焦，空格拍照</td><td data-label="触屏">摇杆走动，拖动镜头，点对焦、变焦和快门</td></tr><tr><td data-label="想做什么">音乐节</td><td data-label="键鼠">1–4 弹奏，空格合奏，Q 录制，R 回放</td><td data-label="触屏">点琴弦或特写里的琴颈，按屏幕提示录制</td></tr><tr><td data-label="想做什么">3D 剧情挑战</td><td data-label="键鼠">X 换玩法，Y 试玩或转正式，H 看提示</td><td data-label="触屏">教学中选 3D，在现场右上角切试玩、正式</td></tr><tr><td data-label="想做什么">西区篮球场</td><td data-label="键鼠">自由校园 B 练球，场上 Enter 单挑，F 五点投篮</td><td data-label="触屏">手账 → 校园活动 → 去练球 / 上场单挑</td></tr><tr><td data-label="想做什么">运球和投篮</td><td data-label="键鼠">WASD 或方向键跑位，Shift 加速，Q 换手或假投，按住空格到绿区松手</td><td data-label="触屏">左手推摇杆，右手点变向，按住投篮到绿区松手</td></tr><tr><td data-label="想做什么">防守和篮板</td><td data-label="键鼠">T 练防守，Q 抢断，空格封盖或跳抢</td><td data-label="触屏">点「练防守」，看准时机点抢断、封盖或跳抢</td></tr><tr><td data-label="想做什么">看比赛与回放</td><td data-label="键鼠">C 换视角，R 回放，H 或 Esc 暂停，B 离场</td><td data-label="触屏">点相机、回放、暂停或返回箭头</td></tr><tr><td data-label="想做什么">从原来的球场关切换</td><td data-label="键鼠">第一天自己投篮、或三球关正式开始后按 G</td><td data-label="触屏">点「跑位投篮」</td></tr><tr><td data-label="想做什么">借车与送信</td><td data-label="键鼠">自由校园按 V 骑车，按 L 打开晚风邮局</td><td data-label="触屏">点「晚风邮局」，选自由骑行、试骑、送信、挑战或灯会</td></tr><tr><td data-label="想做什么">骑自行车</td><td data-label="键鼠">W 踩踏，A D 转向，S 刹车，Q 鸣铃，C 切镜头，V 下车</td><td data-label="触屏">按住踩踏并转向，点刹车、铃铛、相机或下车</td></tr><tr><td data-label="想做什么">骑车找同学</td><td data-label="键鼠">靠近后按 E 下车互动</td><td data-label="触屏">看到同学的名字，点「下车互动」</td></tr><tr><td data-label="想做什么">走错路线</td><td data-label="键鼠">过邮门时 G 开关方向辅助，R 回路标</td><td data-label="触屏">点「方向辅助」或「回到路标」</td></tr><tr><td data-label="想做什么">管理存档与分支</td><td data-label="键鼠">K 打开，左右键选档，Enter 继续</td><td data-label="触屏">点存档图标或从暂停页进入</td></tr><tr><td data-label="想做什么">看四年记录、找下一站</td><td data-label="键鼠">Y 打开或收起，左右键翻页</td><td data-label="触屏">「我的四年」或「手机 → 日程」</td></tr><tr><td data-label="想做什么">看教程、重练和试球</td><td data-label="键鼠">在校园按 H，左右键翻页，Esc 关闭</td><td data-label="触屏">点左上「教程」，在球场点「教学」</td></tr><tr><td data-label="想做什么">安排周三的两小时</td><td data-label="键鼠">自由校园按 R，课堂中按 E 行动</td><td data-label="触屏">点「空课两小时」或手机日程</td></tr><tr><td data-label="想做什么">在现场开玩</td><td data-label="键鼠">面向浅色标记停一下，或按 E。M 打开地图</td><td data-label="触屏">点场景或地图上的浅色图标，摇杆可改道</td></tr><tr><td data-label="想做什么">找人听故事</td><td data-label="键鼠">自由探索中按 F，点选故事或用上下键和 Enter</td><td data-label="触屏">点左上「自由探索」后点地图标记或故事名</td></tr><tr><td data-label="想做什么">从故事回到散步的位置</td><td data-label="键鼠">B，《半场之约》对话时也可按 Esc</td><td data-label="触屏">点「回校园」或「下次再来」</td></tr><tr><td data-label="想做什么">打开剧本集</td><td data-label="键鼠">J，左右方向键或 1–8 选书签，Enter 确定</td><td data-label="触屏">点左上「剧本集」或当前书名，再选书签</td></tr><tr><td data-label="想做什么">走路、跑步</td><td data-label="键鼠">WASD，按住 Shift 跑步</td><td data-label="触屏">左下摇杆，推到底加速</td></tr><tr><td data-label="想做什么">自动走到指定位置</td><td data-label="键鼠">点路面或在 M 地图上选地点</td><td data-label="触屏">点路面、右上小地图或其中的地点</td></tr><tr><td data-label="想做什么">去当前任务地点</td><td data-label="键鼠">F、左上角任务、金色菱形</td><td data-label="触屏">点任务或菱形</td></tr><tr><td data-label="想做什么">看周围</td><td data-label="键鼠">鼠标拖动、方向键，滚轮缩放</td><td data-label="触屏">在空白处拖动</td></tr><tr><td data-label="想做什么">互动和回答</td><td data-label="键鼠">E 或点提示，数字键选择</td><td data-label="触屏">点右下互动提示和选项</td></tr><tr><td data-label="想做什么">小游戏里查看教学与暂停</td><td data-label="键鼠">T，输入文字时点教学</td><td data-label="触屏">点「教学」或「看教学」</td></tr><tr><td data-label="想做什么">打开手账、找同学、选天气和活动</td><td data-label="键鼠">剧本与漫游中按 C</td><td data-label="触屏">点「望川手账」</td></tr><tr><td data-label="想做什么">消息、日程、校园卡、相册与日记</td><td data-label="键鼠">Q</td><td data-label="触屏">点手机图标</td></tr><tr><td data-label="想做什么">拍校园照片</td><td data-label="键鼠">P，下载无界面的 PNG</td><td data-label="触屏">点相机</td></tr><tr><td data-label="想做什么">预览午后、黄昏和夜色</td><td data-label="键鼠">N，剧情时间保持不变</td><td data-label="触屏">点月亮</td></tr><tr><td data-label="想做什么">切换画面</td><td data-label="键鼠">按 Esc，选「自动」「流畅」或「精细」</td><td data-label="触屏">点右上角暂停，在「画面」中选择</td></tr><tr><td data-label="想做什么">收起窗口、暂停、回入口、重新开始</td><td data-label="键鼠">Esc</td><td data-label="触屏">点关闭键或右上角暂停</td></tr></tbody></table>
+<p>手动移动会中断寻路，已约好的人仍会等你。故事地图会自动带你穿过楼门。在普通剧情任务中，进出建筑可以按提示分段走。找不到路时，暂停菜单可以让你回到南门或当前区域入口。</p></div></details>
+<details><summary>选开场、换故事与中途离开</summary><div class="inside"><ul><li>想先体验一轮大学里的取舍，按 <strong>R</strong> 或点「空课两小时」。从答疑、球约、排练、替班里选两项，可以边走边改。到场按 <strong>E</strong>，每完成一项才占一小时。中间可以换目标。</li><li>第二天的开场取决于前一天的两段经历。可以拿昨天的工钱印图卡，也可以把钱留下。点开场动作或按 <strong>E</strong>，听听台下的回应。<strong>Esc</strong> 能看课后回信，点「重温开场」不用再付钱。点「给错过的人回句话」可以问下次的机会，回信会留在游戏手机里。也可以先不回。点「换种过法」再完成一次，能比较最近两轮。</li><li>课表有 8 元零用钱，驿站一小时挣 12 元。它保存在漫游进度中，其他剧本另算。手机的「日程」和「日记」也能进课表。</li><li>在校园按 <strong>H</strong> 或点左上「教程」。走几步、转动视角、找到同学、打招呼，完成四项就能在教程里保存入校章。如果暂时跳过，随时可以从教程接着练。</li><li>想先了解第一关，打开「教程」里的「故事进度」，在「开场怎么玩」切换故事。查看地点、人物和操作提示不会替你选路。</li><li>初次碰到一种小游戏，先看两步提示。选「先试一下」可以练整关，练习不写入进度。初次正式挑战从头开始。玩到一半去练习，回来可以继续已保存的正式进度。也可以直接开始。</li><li>正式挑战中，点「教学」或按 <strong>T</strong> 暂停查看。「继续挑战」保留已经完成的操作。「重新试玩」会放弃本次未完成的挑战。写信时用屏幕上的教学按钮。可以在 <strong>H → 故事进度</strong> 重新启用首次提示。</li><li>点「球场试练」，看白线滑进绿区，按空格或点动作键。觉得快就点「慢速」。在《半场之约》里点「教学」会暂停正式动作，练完再回来传球。</li><li>第一次进校园就站在南门。靠近人物，看见名字和故事名后按 <strong>E</strong> 或点互动提示。想再逛一会儿，走开或选「先逛逛」就好。</li><li><strong>F</strong> 或点左上「自由探索」打开故事地图。选一个故事自动走过去，自己走可以中断寻路。已约好人时，再按 <strong>F</strong> 会接着走。点「取消赴约」能换一个人。<strong>M</strong> 看普通地图。</li><li>在故事里按 <strong>B</strong> 或点「回校园」，回到上次自由探索的位置。再找同一个人能接着玩。完成故事后，如果先看到了日常活动，可以在其他选项中重温结局。</li><li>也可以按 <strong>J</strong> 打开剧本集，用方向键或滑动书签选择。前六册是完整故事，第七枚书签是序章，第八枚带你去球场。</li><li><strong>Q</strong> 看手机。日程能改采样地点，分支挑战完成之前还可以「回到分岔口，重新考虑」。想留一张干净的校园照片，回到漫游状态按 <strong>P</strong>。</li><li>过关后自动记日记。中途离开普通小游戏先按 <strong>Esc</strong>，此前的进度会保留，正在玩的这一关通常要再来一次。剧情中按 <strong>F</strong> 前往目标，进出建筑可以按提示分段走。</li><li>卡住时可以用分拍、慢速或线索。完成任务就能继续，不用追求满分。选哪条路线才会影响结局。</li><li>通关后可以下载 PNG 纪念卡。选册页的「纪念册」保留不同结局。重玩只会替换该册当前进度和照片，同一结局的纪念记录会更新。</li></ul><p>六册开场的前两个选项各开一条路线。从同学身边开始，第三项可以先回自由校园。从剧本集直接开始，第三项可以在故事里先散步。第一幕结束前，按 <strong>Q → 日程 → 回到开场，换一条路</strong>。第一幕结束后可以回一条人物消息，选择会在后面得到回应。</p></div></details>
+</section>
+<section id="day">
+ <div class="caption">在校园动手　/　0.9.7</div>
+ <h2>课表之外的一天</h2>
+ <p>走到现场，或从<a href="../play/#activities" id="openActivities">九项校园活动</a>进场。自由练习能留下个人记录，不会改写剧情里的时间和收支。点活动名旁的红书签或按 <strong>J</strong>，选「去找」跟着路线见面。接下邀请，到了这一幕再点「3D」，完成正式挑战就能推进故事。</p>
+ <p class="route">进入原玩法的教学或挑战后按 <strong>X</strong> 也能切到现场。<strong>Y</strong> 在试练和正式之间切换，<strong>H</strong> 暂停看教学，<strong>C</strong> 切视角，<strong>K</strong> 存档，<strong>B</strong> 离开。存档保留已完成的步骤，翻面、移动、倒茶等动作重新开始。</p>
+ <h3>第一食堂　·　小票上的三份早餐</h3>
+ <p>在<a href="../play/#cook">晨间煎台</a>点锅或按空格。白线进色带时上划翻面，另一面也到位时装盘。按小票选小葱、蜂蜜或芝麻。着急就按 E 换小火，烧焦只需重做这一份。</p>
+ <img class="ridePhoto" loading="lazy" width="1440" height="810" alt="煎好葱油饼，装盘后从左边三个小碗选一种配料。" src="../media/253f682a4a2cfeb02c.webp">
+ <p>找苏禾接下<a href="#budget">《余额仅剩 37 元》</a>，换帮厨开场。用三份早餐换两张券，两餐付 7 元。生日那杯无糖果茶，在<a href="../play/#cafe">咖啡角</a>先练会两层调饮。按 1–4 或点瓶子，倒到刻度点停，再换第二瓶。自由点单和生日配方各有一张小票。</p>
+ <h3>松园驿站　·　晚班的第四件包裹</h3>
+ <p><a href="../play/#parcel">到松园分拣</a>。WASD 走动，靠近推车按空格抱起，或直接点包裹。一舍至四舍从左往右，楼层从下往上。点柜门投递，也可用方向键选柜、数字 1–5 选楼层，空格确认。要是看错了，按 C 放大再试。</p>
+ <img class="ridePhoto" loading="lazy" width="1440" height="810" alt="核对松园面单，人物抱着包裹走向对应的柜门。" src="../media/341631315bf22137f9.webp">
+ <p>在苏禾的故事里选「驿站」，交班领 15 元，画展还来得及。想留住那次机会，记得真的去一趟。回寝室前，六天的生活费和材料费还等你分好。</p>
+ <h3>梧桐树下　·　第二次扑过来</h3>
+ <p><a href="../play/#tabby">找饭团玩</a>。按 Q 换玩具，拖到地上松手。饭团扑过来以后，换个位置再来。也能用方向键移动、空格放低、E 轻唤。别追着它跑，给它一点时间。</p>
+ <img class="ridePhoto" loading="lazy" width="1440" height="810" alt="饭团把脑袋靠到长椅边伸出的手上。" src="../media/06a5ee30b688e45eb9.webp">
+ <p>在<a href="#grade">《学霸失格》</a>选休息。毕业前<a href="#summer">最后两站</a>，第一站可以再来看饭团，第二站可以回食堂调饮。还要亲手收行李、写信，把 306 的钥匙交回南门。</p>
+ <h3>钟楼与明德楼　·　先核对，再下结论</h3>
+ <p><a href="../play/#found">寻物社</a>里拖线，或依次选两张纸条。连好四条再回答最后一问。进入<a href="#proof">《谁动了毕业设计》</a>的证物开场，找齐四份材料后想想，哪件事还没有证据？</p>
+ <p>到<a href="../play/#lab">单摆实验台</a>，向右过线开表，下次同向再停表。按 Q 在一圈和三圈间切换，E 开关方向提示。再走进《学霸失格》或毕业设计，用正式实测结果核对记录。</p>
+ <p>其他故事也可以在现场完成。把课表排进时间格、照着旧底片显影、去四个地点采声、将声音编进合奏、在 306 桌前拼好相片。手账、面试、迎新路线与毕业展仍沿用同一份四年经历。读题、拼图和写信时镜头会靠近桌面。</p>
+ <a href="#day-cook">回到活动照片 ↑</a>
+</section>
+<section id="live">
+ <div class="caption">镜湖与吉他社　/　0.9.5</div>
+ <h2>留一张照片，留一段旋律</h2>
+ <p>自由活动随时能玩，不扣剧情时间。玩的时候，点左上角有红色书签的活动名，或按 <strong>J</strong> 翻开「我的记录」。钓鱼后可以回 306 找程远，拍照后去镜湖找夏芃，演奏后去吉他社找林屿。</p>
+ <p>点「去找」会沿校园小路带你赴约。走到同学面前按 <strong>E</strong>，听完再决定要不要接下故事。已经约了别人时，点「改约」会更换寻路目标，原有剧情进度保留。</p>
+ <img class="ridePhoto" width="1440" height="810" loading="lazy" alt="湖心亭的照片已冲印，记录页里出现了《合照里少了一个人》的邀约。可以接着玩，也可以去找夏芃。" src="../media/cfd910ad7e0cb8d027.webp">
+ <h3>看浮漂沉下去，再提竿</h3>
+ <img class="ridePhoto" width="1440" height="810" loading="lazy" alt="主角握竿站在镜湖木台，落点进入水圈，提示松手" src="../media/ec4ae5ecfdea572eb6.webp">
+ <p><a href="../play/#fish">去木台抛一竿</a>　左右走动，点水面选方向，或按 <strong>Q</strong> 换钓点。按住空格或「抛竿」，落点变绿就松手。浮漂完全沉下、叹号冒出来的那一刻，再按一次。</p>
+ <p>按住收线，松手卸力。也能按 <strong>F</strong> 切换，让白针留在绿区。看它往哪边游，试着往反方向带竿。<strong>E</strong> 放慢速度，<strong>R</strong> 重抛。放流后按 J 查鱼种和重量。</p>
+ <p class="route"><strong>毕业的约定</strong>　选「去镜湖找四年前的瓶子」。这次夏芃请你收回一截旧鱼线。她还记得你曾在木台边放回水里的那条鱼。</p>
+ <h3>快门响起前，先商量好照片归谁</h3>
+ <img class="ridePhoto" width="1440" height="810" loading="lazy" alt="取景器对准湖面上的飞燕，绿框表示可以拍照" src="../media/a19938d778e6339892.webp">
+ <p><a href="../play/#camera">举起相机</a>　WASD 或摇杆走动，拖动画面取景。<strong>Q</strong> 换地标，<strong>E</strong> 去附近，<strong>F</strong> 对焦，滚轮或 <strong>Z / V</strong> 变焦。<strong>C</strong> 切换取景器、跟拍和自拍。空格拍摄。相册只保留最近 8 张，喜欢的画面可以在预览页单独下载。</p>
+ <p class="route"><strong>《合照里少了一个人》</strong>　可以选湖燕开场，按住 F 跟焦，框变绿就拍。三次快门之后，最后一张会送去暗房。到了展览前，要和夏芃商量好拍谁、怎么保存。合影时先调整角度和焦距，等到绿框再按快门，让倒数走完。</p>
+ <h3>等林屿数完拍子</h3>
+ <img class="ridePhoto" width="1440" height="810" loading="lazy" alt="林屿和主角同台弹吉他，等待下一枚音符进入圆圈" src="../media/382ab07c07691fa229.webp">
+ <p><a href="../play/#band">到草地上台</a>　按 <strong>1 到 4</strong> 弹奏。C 切换机位，琴颈特写里也可以直接点号码。按空格开始《九月的晚风》。音符进圈时弹对应的弦，错过了就跟着亮起的弦接上。<strong>E</strong> 切换分拍练习。</p>
+ <p><strong>录下自己的旋律</strong>　自由弹奏时按 Q，等两拍再开始。默认 8 拍，录之前按 V 可改成 16 拍。每拍只记一个音，停一下就是休止。按住 Shift 弹重音。保存后按 R 跟着录音合奏。游戏记录音符和重音，不会调用麦克风。每个存档留一段，录好后可选择是否替换。</p>
+ <p class="route"><strong>《消失的第八小节》</strong>　试着先听林屿妈妈哼的歌，再把音符弹回来。决定音乐节怎么安排后，台上的人和曲子也会改变。毕业时选「和林屿再弹一次」，可以弹起当年留下的八拍。</p>
+ <h3>试玩和存档</h3>
+ <p>剧本对话里选带 <strong>3D</strong> 的选项，或在教学、正式挑战页按 <strong>X</strong> 进入现场。<strong>Y</strong> 试玩，再按一次转正式。试玩不写成绩和相册。<strong>H</strong> 看教学，<strong>K</strong> 管理存档，<strong>B</strong> 离场。回到原玩法也可以按 X。追拍和听音接龙会保留完成的张数或乐句，其他正在进行的动作从本段开头再来。</p>
+ <a href="#openFish">回到三项活动入口 ↑</a>
+</section>
+<section id="duel">
+ <div class="caption">西区篮球场　/　0.9.4</div>
+ <h2>下课了，来打半场吗？</h2>
+ <p>你是青绿色的 <strong>09 号</strong>，程远是白色的 <strong>06 号</strong>。自由练球不限时，他会给你捡球、回传。按 <strong>Enter</strong> 发起单挑。想先熟悉不同距离，可以按 <strong>F</strong>，运球到五个金色圆圈各投进一球。</p>
+ <img class="ridePhoto" width="1440" height="810" alt="玩家在弧外起跳，程远从右侧上前防守" loading="lazy" src="../media/8f91b10963c9060d59.webp">
+ <h3>第一球，先学会松手</h3>
+ <p>按 <strong>WASD 或方向键</strong> 跑动，球会跟着你运。按住 Shift 加速。用方向键配合 <strong>Q</strong> 换手突破。按住<strong>空格</strong>，指针进绿区就松手。靠近篮下会自动挑篮，退到弧外要再等一拍。</p>
+ <p>程远贴得太近？先按住空格，等他上前时按 <strong>Q</strong> 假投。松开空格，往空位走，再找机会出手。按 <strong>C</strong> 可以切换机位，跑动方向跟着画面走。</p>
+ <h3>换他进攻，盯着球</h3>
+ <p>想先试试防守？自由练球时按 <strong>T</strong> 或点「练防守」。程远会把动作放慢，陪你练抢断、封盖、篮板。跟着亮圈站好位置，每做对一项再练下一项。陪练不计入单挑战绩，按 Enter 就能开赛或回到之前的比分。</p>
+ <p>站到他和篮筐之间，贴近他运球的那侧。球快碰地时按 <strong>Q</strong> 抢断，他举球时按<strong>空格</strong>起跳封盖。球弹出后，跟着地上亮圈跑，按空格跳抢篮板。</p>
+ <img class="ridePhoto" width="1440" height="810" alt="程远起跳封盖，球离手后双方还可以追抢篮板" loading="lazy" src="../media/18a6474fa2af66be9a.webp">
+ <p class="route"><strong>单挑规则</strong>　弧内 1 分，弧外 2 分，先到 5 分就赢。每回合进攻 12 秒。第一次抢到自己的前场篮板，还有 8 秒补投。想试试更强的防守，在开局前按 H 把「友谊赛」切到「认真打」。</p>
+ <p><strong>触屏</strong>　左手拖摇杆，推到底加速。右手点变向、按住投篮，到绿区松手。攻守交换后按钮会变成抢断和封盖。手账的「校园活动」里能直接上场。</p>
+ <p><strong>中场休息</strong>　按 <strong>R</strong> 看刚才的慢动作，<strong>H 或 Esc</strong> 暂停，<strong>K</strong> 管理存档，<strong>B</strong> 离场。在同一存档中，单挑保留最近的比分和球权，续赛时重新发球。回校园按 C 在「望川手账 → 校园活动」查战绩，五点投篮保留完成后的最佳出手数。回放只在本次场上有效。</p>
+ <h3>把最后一球留给明天</h3>
+ <p>选原剧本<a href="#halfcourt">《半场之约》</a>，第一天答应陪程远练最后一球，按 <strong>G</strong> 跑到喜欢的位置投进。等他用粉笔描好鞋印，第二天再来。</p>
+ <p>在《学霸失格》的另一个开场、「周三的空课」和「校园活动」的投三球关卡中，正式开始后点<strong>跑位投篮</strong>或按 <strong>G</strong>。运球到金色圆圈，投进再换点。按 B 切回瞄准模式，两种玩法共用这次的进球数。</p>
+ <a href="#openCourt">回到球场入口 ↑</a>
+</section>
+<section id="riding">
+<div class="caption">晚风邮局　/　0.9.3</div>
+<h2>从南门出发，送三封信</h2>
+<p>先随意骑一圈也行。在室外按 <strong>V</strong> 借车，W 踩踏，A、D 转向，S 或空格刹车。按 Q 响铃，按 C 切镜头，拖动画面看四周。再按 V 原地下车。手机上可以按住踩踏，同时用另一根手指转向。</p>
+<img loading="lazy" decoding="async" class="ridePhoto" width="1440" height="810" alt="骑邮车穿过梧桐大道，前方金色邮门指往篮球场" src="../media/c2acb1b2f213e6ac6a.webp">
+<p>在校园里按 L，或走到南门找叶宁。三次投递可以分开完成。想先熟悉车，选「试骑教学」。正式送信时，发亮的金色邮门指向下一段，绿色光圈是交信地点。停稳后才轮到你和同学决定写什么。</p>
+<table><thead><tr><th data-label="陈麦在担心什么">陈麦在担心什么</th><th data-label="去哪里问">去哪里问</th><th data-label="可以和谁一起写">可以和谁一起写</th></tr></thead><tbody><tr><td data-label="陈麦在担心什么">以前在县中排第一，现在翻了三次成绩单才找到自己</td><td data-label="去哪里问">西区篮球场</td><td data-label="可以和谁一起写">程远想起了自己的 93 分</td></tr><tr><td data-label="陈麦在担心什么">拒绝几次聚餐，以后还会有人喊我吗</td><td data-label="去哪里问">第一食堂外</td><td data-label="可以和谁一起写">苏禾愿意翻开自己的账本</td></tr><tr><td data-label="陈麦在担心什么">我想学摄影，却从没见过自己在镜头前的样子</td><td data-label="去哪里问">镜湖木台</td><td data-label="可以和谁一起写">夏芃手里还有一张相纸</td></tr></tbody></table>
+<p>第三封写好后再去灯会。先练一盏，熟悉后把纸灯送进三个光圈。记得等烟花亮起，点「拆开回信」。可以从 L 里的三个邮戳翻看你的回答。按 K 另存分支，从其中一封回信前重新选择，会保留原来的档位。送信也能独立完成，不占周三的空课，不会消耗校园卡余额。</p>
+<p class="route"><strong>骑丢了怎么办？</strong> 送信和挑战时，按 G 或点「方向辅助」可以让自行车跟着路标转弯，自己仍能随时转向。按 R 回到上一道门。每次送信的进度会保留，重开后从邮局接着骑。</p>
+<h3>四条骑行挑战</h3>
+<p>骑过梧桐大道，留意右手边的橙色彩旗。靠近时按 <strong>F</strong> 或点「叶宁的邀请」，就能预览路线。按 Esc 继续骑。程远在篮球场，苏禾在第一食堂外，骑行社在钟楼前。小地图上也能找到他们的彩旗。</p>
+<img class="ridePhoto" width="1440" height="810" loading="lazy" alt="南门往里骑约九米，梧桐大道右侧的橙色骑行旗和叶宁的邀请同时出现" src="../media/bf35a893b24302cc3f.webp">
+<p>也可以在邮局选「骑行挑战」。每条路线都可以先练一圈，正式挑战获得一星就能解锁新车漆。想和原来的自己比速度，请再骑一圈环校夜骑。</p>
+<table><thead><tr><th data-label="路线">路线</th><th data-label="怎么玩">怎么玩</th><th data-label="试试拿三星">试试拿三星</th></tr></thead><tbody><tr><td data-label="路线">梧桐追风</td><td data-label="怎么玩">接近金门，看到提示就按 Q 或点「鸣铃」</td><td data-label="试试拿三星">接住 9 片银杏叶</td></tr><tr><td data-label="路线">一碗热汤</td><td data-label="怎么玩">在三处橙色减速带前按住 Shift 或「慢行」，过弯也要留意洒出的汤</td><td data-label="试试拿三星">送到寝室时剩下至少 95%</td></tr><tr><td data-label="路线">环校夜骑</td><td data-label="怎么玩">直道按 Shift 或点「冲刺」。下一圈会出现自己最快一圈的轨迹</td><td data-label="试试拿三星">17 秒内回到南门</td></tr><tr><td data-label="路线">并肩回寝</td><td data-label="怎么玩">注意程远的车。领先时用 Shift 或「等一等」减速，落后时继续踩踏</td><td data-label="试试拿三星">9 道门都和程远一起通过</td></tr></tbody></table>
+<p class="postPrizes">梧桐追风 · 柿子橙　 /　一碗热汤 · 奶油白　 /　环校夜骑 · 暮蓝紫　 /　并肩回寝 · 晴空蓝</p>
+<h3>去木台放一盏纸灯</h3>
+<p>按空格放灯，A、D 或方向键向左右调整，再按空格可以加速。也可以点水面上的信封。错过光圈后，纸灯会等你。正式寄信时，已经点亮的灯可以留到下次继续。</p>
+<img class="ridePhoto" width="1440" height="810" loading="lazy" alt="灯会结束，镜湖水面上映着灯笼和烟花" src="../media/9f5ffefd11f6072796.webp">
+<p>回信簿会收下你写过的三封信。想换个选择，按 K，选「另存分支」，把回信前的时刻存到一个空档。每种回答都有人接着往下写。打开毕业回信，还能读到陈麦的近况。</p>
+<p>给十七岁自己的话可以留空。写下的内容会随本机档位、导出的备份和你下载的纪念照保留。</p>
+<a href="#openRide">回到骑行入口 ↑</a>
+</section>
+<section id="present"><div class="caption">课堂放映　/　0.9.7</div><h2>答辩速查</h2>
+<p class="route"><strong>开场可以问</strong>　“走进南门，听见树下有猫叫，路口又飘来葱油饼的香味。你会在哪儿停下？”</p>
+<p class="showTalk"><a href="../report/#stroll">从南门到煎台 · 34 秒 →</a>　封面或第 6 页按 <strong>W</strong>。全班举手后，按 <strong>A</strong> 看饭团，<strong>B</strong> 看煎台。加上小测 47 分或卡里只剩 37 元的条件，再问同学愿意花多久。按 <strong>U</strong> 接看对应剧本。双屏按 <strong>P</strong> 打开讲者窗口后再播放。</p>
+<p class="showTalk"><a href="../report/#campus">先看 41 秒校园实机 →</a>　完整汇报按 <strong>U</strong>，封面连播，案例页看相关片段。按 1–8 或点缩略图单独播，播完自动停。A、B 作答，N 看提示，Esc 原页继续。第 25 页可以先猜下午三点还赶得上什么。</p>
+<h3>完整汇报 · 约 24 分钟</h3>
+<p class="showTalk"><a href="../report/#complete-1">从第一张开始 →</a>　八章各六页，约三分钟。下面的入口可单独排练，现场请在同一放映窗口翻页，保留同学刚才的选择。</p>
+<ol>
+<li><a href="../report/#complete-2">第 1–6 页 · 选题与构思</a>　志愿表上没有哪一项？第 2 页按 B，翻到开学第一周，再看桌游里的地点、事件和时间怎样变成校园。</li>
+<li><a href="../report/#complete-8">第 7–12 页 · 第一张卷子</a>　47 分的卷子要拿去找谁？试着开口，<a href="../report/#complete-10">对比三种归因</a>，再用单摆检查自己的方法。</li>
+<li><a href="../report/#complete-13">第 13–18 页 · 球场到食堂</a>　看两次相同的投篮，跟林屿弹四拍，遮谱再试。到食堂后，给程远一句回应。</li>
+<li><a href="../report/#complete-21">第 19–24 页 · 空课两小时</a>　四份邀请只能选两份。点时段、选活动，周四用其中一种经历开场。没赶上的约，今天还回吗？</li>
+<li><a href="../report/#complete-25">第 25–30 页 · 选择与机会</a>　打工与合影撞了时间。<a href="../report/#complete-27">暗房冲印</a>可按 A 对准曝光，按 B 四次显影，按 C 直接看成片。把照片交给谁决定？</li>
+<li><a href="../report/#complete-32">第 31–36 页 · 毕业前后</a>　拖线核对四份证词，也可按 A3、B1、C4、D2 配对。按 1 看证据支持哪句。选一件展品，读小满的信。</li>
+<li><a href="../report/#complete-38">第 37–42 页 · 回看四年</a>　同一张课表，改一次开场，比较两封毕业信。<a href="../report/#complete-42">第 42 页理论索引</a>能跳回十个案例。按 T 看理论、追问、迁移练习和出处，Esc 返回。</li>
+<li><a href="../report/#complete-43">第 43–48 页 · 迭代与课堂</a>　对照四次设计改动，第 44 页按 D 看新版实机。<a href="../report/#complete-46">打开课堂记录单</a>，用换题检查学生如何求助。最后回到志愿表。</li>
+</ol>
+<h3>设计短讲 · 20 页，约 12 分钟</h3>
+<p class="showTalk"><a href="../report/#report-1">从第 1 页开始短讲 →</a>　共四段。在同一窗口按方向键或用翻页笔前进，保留同学的选择。下面的分段入口可用来排练。</p>
+<ol><li><a href="../report/#report-2">第 1–5 页 · 选题与构思</a>　按 B，从填志愿切到开学第一周。说清三个目标，再讲怎样把桌游的地点格、事件牌和时间筹码放进校园。</li>
+<li><a href="../report/#report-6">第 6–10 页 · 跟着课表试玩</a>　第 7 页试试拿掉时间限制。<a href="../report/#report-8">第 8 页</a>选两项活动，第 9 页挑一种开场，<a href="../report/#report-10">第 10 页</a>按 A、B 读两封不同的毕业信。</li>
+<li><a href="../report/#report-11">第 11–15 页 · 选择与成长</a>　重排第二个小时，回一封迟到的信，看大三还能申请哪些岗位。第 11、14、15 页按 T 查看理论与文献。</li>
+<li><a href="../report/#report-16">第 16–20 页 · 迭代与课堂</a>　看探索、试练、四年手记和 3D 场景怎样改过。<a href="../report/#report-17">打开课堂记录单</a>，区分已验证的功能和待试教的学习任务。最后回到志愿表。</li></ol>
+<h3>其他放映路线</h3>
+<p class="showTalk"><a href="../report/#course-1">18 分钟 · 40 页答辩 →</a>　<a href="../report/#psych-1">6 分钟学习心理专题 →</a><br><a href="../report/#full-1">12 分钟游戏演示 →</a>　<a href="../report/#page-1">16 页经典精讲 →</a><br><a href="../report/#brief-3">3 分钟核心答辩 →</a>　<a href="../report/#brief-5">5 分钟互动演示 →</a></p>
+<p>默认进入 48 页完整汇报。18 分钟的版本共 40 页，其中第 26–35 页可以单独演示学生发展与学习心理。按方向键或翻页笔前进，按 <strong>M</strong> 可以按章跳转或切换路线。三分钟版走 8 页，五分钟版走 13 页，都使用经典精讲的页码。</p>
+<p>在<a href="../report/">答辩网页</a>按 <strong>P</strong>，在电脑上单独看讲稿、切换答案、选择 3、5、6、8、10、12、18 或 24 分钟计时。请用扩展屏或只共享放映窗口。完整汇报有二十个常见追问，设计短讲有十个，可直接翻到对应页。按 <strong>V</strong> 可从该窗口控制实录。只用一块屏幕，可在放映前按 <strong>N</strong> 复制讲稿。<strong>M</strong> 选页，<strong>F</strong> 全屏，方向键翻页，<strong>K</strong> 切换动效，Esc 退出弹窗。</p>
+<h3>学习心理补充案例 · 以下页码对应 40 页答辩</h3>
+<p>进入<a href="../report/#course-25">案例目录</a>。按 <strong>T</strong> 看理论与文献，按 Esc 返回。专题里的尝试保留在本次放映中，不写入个人存档。</p>
+<ol><li><a href="../report/#course-26">26–30 页 · 怎样学习</a>　同一张 47 分卷子，换一种解释。找单摆的同向过线点、遮谱试弹，再比较投篮绿区。最后重排两小时。</li>
+<li><a href="../report/#course-31">31–35 页 · 怎样成长</a>　比较工资和机会，先问夏芃的意愿，读程远的回信，检查证词能证明什么，最后在毕业前换一站。</li>
+<li><a href="../report/#course-38">38–39 页 · 课堂评价</a>　看 40 分钟试教方案。把游戏动作换成学生要回答的新问题。</li></ol>
+<h3>游戏演示 · 以下页码对应 30 页游戏版</h3><ol>
+<li><a href="../report/#full-3">第 3 页 · 怎么求助</a>　先问同学准备怎么开口，再给出一句能让助教回应的具体请求。到第 7 页，试试哪一次过中线才算一个周期。</li>
+<li><a href="../report/#full-13">第 13–16 页 · 排两小时</a>　先点时段，再选邀请。下一页拿其中一段经历开场。接着选要不要回信、收工后要不要去看展。</li>
+<li><a href="../report/#full-17">第 17–21 页 · 从迎新到毕业</a>　按 A、B 或 C 改第一晚的回应，按 D 改用周四分享。接着选岗位和交班方式，留一件展品，再读九月的信。</li>
+<li><a href="../report/#full-23">第 23 页 · 三次实机</a>　甲与乙只改一句话。丙同时改了几项，可以回第 18 页逐一比较。</li>
+<li><a href="../report/#full-28">第 28–29 页 · 试教</a>　打开并打印一张 A4，展示一堂课的两次选择、复盘和个人任务。课堂效果有待试教验证。</li></ol>
+<p><strong>本场手记 H</strong>　先「记住这条路线」，点一行回去改选。再按 H 对照变化。只在本窗口保留，刷新清空。直接点上面的入口可以单独排练，讲连贯的故事请在放映窗口用方向键或 M 翻页。</p>
+<h3>三分钟，沿着一句话走完四年</h3><p>以下链接使用经典版的页码。</p><ol>
+<li><a href="../report/#page-7">第 7 页 · 举手投票</a>　先用 20 秒介绍县中高中生的大学适应问题。再用 30 秒请大家选一句话，按 A、B、C 其中一个。</li>
+<li><a href="../report/#page-10">第 10 页 · 一句话的四年</a>　在同一窗口继续翻页，保留刚才的回答。点「连播四年」。到毕业来信时，切换 B 和 C 看看地图与靠窗桌。约 45 秒。</li>
+<li><a href="../report/#page-11">第 11 页 · 大三的申请表</a>　按 A、B 分别拿掉回信、画展。六份申请变四份，少了新生信箱助理和展厅场务。约 30 秒。</li>
+<li><a href="../report/#page-12">第 12 页 · 存档分支</a>　用 25 秒放映五张实机图。让两组从同一个起点重新决定，记录各自愿意放弃什么。提问时点「换机续玩」，可再看六张跨浏览器环境的实机画面。</li>
+<li><a href="../report/#page-14">第 14–16 页 · 复盘</a>　用 30 秒解释具体的求助、选择代价和兴趣探索。单人操作，三四人可轮换商量。请同学说出一种可行的替代办法。</li></ol>
+<h3>如果有五分钟</h3><p>加 45 秒在第 4–5 页试四拍，按 1、2、4、3。再用 45 秒在第 6–8 页换一个目标重选晚餐，剩下 30 秒拖动第 13 页合影。提问时按 <strong>V</strong> 看 69 秒中英字幕实录，用 <strong>1–6</strong> 跳段。封面另有 25 秒宣传片。</p>
+<p><strong>经典精讲</strong>　第 10 页固定后续走迎新助理路线，方便只改一句话。第 11 页只改变回信与看展。体验档演的是另一条真实路线，曾当过新生信箱助理。程序能重现这些选择的影响，学习效果还需要实际试教来验证。</p></section>
+<section id="save"><div class="caption">望川大学　/　三段独立的大学生活</div><h2>存档与分支</h2>
+<p>第一次到南门可以直接走动。再次打开时选「继续游戏」或「先逛校园」。刷新会先回到校园，有未完的故事时可点「继续上次」。在校园按 <strong>K</strong> 或点存档图标。每一档有自己的探索位置、周三空课、序章、六册、球场手记、收藏、照片、邮局回信、骑行纪录、半场战绩、放流记录、摄影地标、吉他录音和四年选择。</p>
+<h3>现场试玩</h3><p><a href="../play/?classroom=1" target="_blank" rel="noopener">打开课堂试玩</a>，临时进度只保留在当前标签页。也可以从<a href="../report/#complete-12">完整汇报第 12 页</a>了解如何回到早先的决定。</p>
+<h3>保住自己的一局</h3>
+<p>游戏自动保存进度。手动存档独立保留一份，在「存档管理」读取时会与现在的进度互换。也可以到松园 306 的书桌贴照片、写一句话再合上日记。逛完校园再打开存档，可用「接着玩」回到未完的故事。</p>
+<p>正式挑战过关才推进故事。投篮、采样、配对、拼图、排课、编曲、封杯和装箱等会记住已完成的步骤。迎新路线、面试提纲与展板方向也能接着做。需要连续计时的片段会从本段开头重试。</p>
+<p>下次用同一设备和浏览器再次进入，便能继续游玩。换设备、换浏览器或从离线版转到网页版前，先按 K → 存档管理 → 导出这一档。每份备份含这一档的照片、日记和信件，请妥善保管。存档只在本机，隐私窗口和清理网站数据会影响续玩。</p></section>
+<section id="years"><div class="caption">望川大学　/　十四页手记</div><h2>我的四年</h2><p><strong>进校园后按 Y，或点左上角「我的四年」。</strong> 也能打开游戏里的手机，进「日程」找它。每次打开都停在第一件还没完成的事。想先去别处，关掉手记就能自由走动。</p>
+<h3>跟着学年过</h3>
+<ul><li><strong>大一。</strong> 到南门找顾南，过完《开学两日》。接着安排周三的两小时，到球场找程远，再去明德楼找许之行。错过一场邀约，课后仍能给那个人回一条消息。</li><li><strong>大二。</strong> 迎新桌换了方向。带哪件旧物陪小满认路，由你决定。画好路线后，记得陪她走到终点。再到镜湖拍照，和苏禾想想怎样度过只剩 37 元的周末。</li><li><strong>大三。</strong> 先帮林屿处理演出和面试撞期的事。轮到自己时，从亲手做过的事情里挑一件讲清楚。面试通过后，跟着地点提示去上实习最后一班。交班前还要做一次决定。</li><li><strong>大四。</strong> 终稿找不到了，想想谁能帮你核对时间。毕业展只剩一个位置。选好展品，回 306 收行李，再到南门和大家合影。</li><li><strong>毕业后。</strong> 九月，小满写来一封信。在信里翻看四年的经历，也可以保存毕业纪念页。以后打开「手机 → 相册」还能找到它。</li></ul>
+<h3>回校园看看</h3>
+<p>想看看几年前的事改变了什么，在手记中点一页已经盖章的记录，选「翻看这一页」。左右方向键能逐页翻。和熟人散步时留意他们的话。没有在赴约时，回松园 306 在自己书桌旁互动，能近看窗前的纪念卡。</p>
+<h3>换个决定</h3>
+<p><strong>想保留这一局，先按 K。</strong> 选「另存分支」，找到之前的关键选择，给新档取一个能让自己想起这条路的名字，放进空档。回看第一局时，重新选择原来的档位。每一档都能分别回校园、玩故事、收集照片和看毕业来信。</p>
+<p>九段原故事都能单独玩，四次新的约定会等你补齐前面的经历。三种新挑战都有试玩。正式过关后才会推进，想练习可以放心试。</p>
+<p>已经开始的原故事沿用开场时带进去的旧物。想看新选择怎样改变这段故事，可在对应剧本里重新体验。若另一种结果会影响已有的约定，先在手记里比较，再决定是否采用。确认前能看到哪些约定需要重新去。同一档位里的原故事和照片会保留。</p>
+<p>毕业后再走一次不同的路，可以把这次和上次的经历放在一起，只看有变化的页。想留下更早的纪念页，请先保存到自己的设备。</p></section>
+<section id="halfcourt"><div class="caption">球场短章　/　两天的约定</div><h2>半场之约</h2><p>从南门进校后沿梧桐大道往前，在左边的篮球架旁找程远，选「接住程远的球」。想先练手可以选「只练投篮」。练习不会替你过剧情关卡。</p>
+<p>第一天可以传球，也可以投篮。看准指针进绿区再按空格或点动作键。第二天换你接球，或给程远喊出手的时机。错过了可以重试，也可以开「慢速」。两次配合都要完成，最后一句回应决定你留下哪张手记。</p>
+<p><strong>从自己选的位置投出最后一球</strong>　第一天下午，选陪程远练最后一球。轮到你出手时按 <strong>G</strong> 或点「跑位投篮」。朝想去的位置运球，按住空格，指针进绿区时松手。投失了可以继续试，投进后才会留下鞋印。第二天，程远会站到你选的位置。按 <strong>B</strong> 回到原来的节奏投篮，也能继续两人的约定。</p>
+<p><strong>先打一场也可以</strong>　在自由校园按 <strong>B</strong> 去练球，再按 <strong>Enter</strong> 单挑。比赛先到五分，输赢都能回到《半场之约》。在《学霸失格》、校园活动或「周三的空课」中正式开始投三球后，也可以按 <strong>G</strong>，运球到三个金色圆圈投篮。按 <strong>B</strong> 回到瞄准模式，已经投进的球会算数。</p>
+<p>按 <strong>B</strong> 或 <strong>Esc</strong> 可以先回球场，下次找程远继续。在右上角选择「重新开始」会回到第一天下午，已收集的手记仍能在剧本集的纪念册里翻到。试试打开手机日记和程远的消息，再去找还没开始《学霸失格》的许之行。</p>
+<details><summary>四张球场手记　·　含剧透</summary><div class="inside"><table><thead><tr><th data-label="第一天">第一天</th><th data-label="第二天的回应">第二天的回应</th><th data-label="手记">手记</th></tr></thead><tbody><tr><td data-label="第一天">传球</td><td data-label="第二天的回应">明早一起去答疑，我先问。</td><td data-label="手记">同一个箭头</td></tr><tr><td data-label="第一天">传球</td><td data-label="第二天的回应">我在听。你那会儿在想什么？</td><td data-label="手记">长椅上的语音</td></tr><tr><td data-label="第一天">投篮</td><td data-label="第二天的回应">明天继续。换我给你捡球。</td><td data-label="手记">换我捡球</td></tr><tr><td data-label="第一天">投篮</td><td data-label="第二天的回应">要不把那两个鞋印擦了？</td><td data-label="手记">半场之外</td></tr></tbody></table></div></details></section>
+<section id="wander"><h2>自由漫游</h2><p>按 <strong>C</strong> 打开手账。雨天去第一食堂看看，或等第一场雪落下，约个朋友一起去钟楼。</p>
+<details><summary>人物、天气和九项活动</summary><div class="inside"><ul><li>进校园后，按 <strong>C</strong> 或点「望川手账」。早课、午休、放学、夜游会影响偶遇。晴空、阵雨、雨后、秋风和初雪各有自己的光线和景物。漫游时间可以暂停，换时段不会跳过任何剧情。</li><li>在「今日校园」约人，按 <strong>F</strong> 跟过去，到了按 <strong>E</strong>。有些约定在建筑的门口，处理好再进楼。完成一次偶遇会给人物留下回忆和一件纪念品。已经遇过的事情不会重复发奖。</li><li>在「同学录」去找朋友，熟悉后可以同行。同行时对方会在室外跟上，进入室内或活动会暂时分开。积累三段不同回忆，做过第一次长谈，再次见面时可以听一件心事。</li><li>「校园活动」里有上表六项，以及调饮料、分拣包裹和陪饭团玩。中途退出可再试，完成后会保留最好成绩。剧本里点「回到主线」可以取消额外的约定。</li><li>「收藏夹」会告诉你 6 件藏物各自在什么时候出现。到附近留意地上的小物件，靠近后点「拾起」。发现并选择过 12 次偶遇后，收藏夹里会保留每次选择得到的纪念品。</li></ul></div></details>
+<details><summary>六件藏物在哪里</summary><div class="inside"><table><thead><tr><th data-label="条件">条件</th><th data-label="地点">地点</th><th data-label="藏物">藏物</th></tr></thead><tbody><tr><td data-label="条件">阵雨</td><td data-label="地点">明德楼门前横路的水洼</td><td data-label="藏物">纸船</td></tr><tr><td data-label="条件">雨后</td><td data-label="地点">镜湖木台往东</td><td data-label="藏物">底片</td></tr><tr><td data-label="条件">秋风</td><td data-label="地点">梧桐长椅东南边的小路</td><td data-label="藏物">两片叶子</td></tr><tr><td data-label="条件">初雪</td><td data-label="地点">钟楼前雪人旁边</td><td data-label="藏物">红手套</td></tr><tr><td data-label="条件">夜游</td><td data-label="地点">社团街旁，自取站外的小路</td><td data-label="藏物">纸星星</td></tr><tr><td data-label="条件">早课</td><td data-label="地点">明德楼门外偏东</td><td data-label="藏物">半截粉笔</td></tr></tbody></table></div></details></section>
+<section id="chord" class="book">
+   <div class="caption"><svg aria-hidden="true" class="storyMark " viewBox="0 0 48 48"><path d="M19 15c-8 0-5 8-9 9C-1 28 8 44 19 42c7-1 4-8 8-10 7-1 7-9 3-12l10-10 2 1 3-6-3-2-6 3 1 2-12 11q-3-4-6-4Z"/><circle cx="21" cy="27" r="4.1"/><path d="m12 32 5 5m8-13 7-7M5 14l5-5m-6 0h5V4"/></svg>故事 01　/　6 幕　·　8 个结局</div>
+   <h2>消失的第八小节</h2><p>先听林屿示范，接过拨片。在空琴房里，便笺管顺序，琴盖的图钉管位置。拿到磁带以后，打开手机「日程」，可以自己安排四处采样的先后。</p>
+   <details><summary>另一种开场　接住林屿妈妈哼的歌</summary><div class="inside"><p>选「接住林屿妈妈哼的歌」。听两、三、四个音，等「轮到你了」出现，按琴弦或 1–4 依次弹回。</p><p>点「重听」或按 R 重播，点「留谱」或按 H 保留数字。故事里最后一句是 1、3、2、1，自由活动每局会换。</p></div></details>
+   <details><summary>逐幕解法与分支</summary><div class="inside"><p>第一步对应「去吉他社试弹」。选择另一种开场时，请从第二步接着看。</p><ol><li><strong>先听四拍</strong>　示范完毕按 1、2、4、3。每个数字对应一根琴弦。弹错时看提示补上那一音。按 <strong>G</strong> 可以改成分拍练习。</li><li><strong>空琴房</strong>　必须先看便笺。退回全景，选钢琴，从左数白键，依次按 7、2、5。退回全景进抽屉，向下拖把手或多按几次方向键 ↓，最后点「取出磁带」。</li><li><strong>听见望川</strong>　钟楼录钟声，镜湖录水声，第一食堂门外录碗碟，露天半场录篮球。每处要录两次，白线进入金色区域、区域转绿时按空格或点录音。第一次录好后目标会换位置。可以打开慢速。每录完一处就会保存。</li><li><strong>信纸的背面</strong>　回 306 的书桌。拖动两块碎片交换，或依次点两块。连续点同一块能旋转。每块都出现细金边后确认。</li><li><strong>两张时间表</strong>　以下四种办法任选一种。<ul><li>协调场次。双人合奏、街舞热场、诗社朗诵、大合唱，依次排在 17:30、17:45、18:00、18:15。</li><li>替林屿独奏。把四个滑杆移到正中，四盏灯都变绿后试弹和弦。</li><li>准备面试。说清自己负责编曲、把钟声挪到空拍、请队友试听两版。三轮分别选第 3、1、2 句并确认。</li><li>远程合奏。前四拍为钟声、碗碟、水声、篮球。后四拍每列选一种喜欢的声音，试听后录入磁带。</li></ul></li><li><strong>第八小节</strong>　按照舞台上方的数字弹完整首。看到「休」时留白即可。演出结束后可以在纪念册里点「一盒校园原声带」重听。远程合奏会带上你编好的八拍。</li></ol></div></details>
+ </section>
+<section id="frame" class="book">
+   <div class="caption"><svg aria-hidden="true" class="storyMark " viewBox="0 0 48 48"><rect x="4" y="13" width="40" height="28" rx="6"/><circle cx="24" cy="27" r="10"/><path d="m13 13 3-6h14l3 6m3 6h3M19 26a5 5 0 0 1 4-4M8 9h3"/></svg>故事 02　/　5 幕　·　6 个结局</div>
+   <h2>合照里少了一个人</h2><p>先用画面下方的角度和焦距让白框贴合金框。第一张照片会出现在后续的拼图和冲印环节。照片要不要公开，留到最后和夏芃商量。</p>
+   <details><summary>另一种开场　去拍掠过湖心的燕子</summary><div class="inside"><p>选「去拍掠过湖心的燕子」。跟着金色标记移动取景框，变绿后松手或按空格，拍满三张。</p><p>用慢速追焦，或用方向键调整取景框。只要等燕子自己飞进框也可以。第三张会成为暗房的试样。</p></div></details>
+   <details><summary>逐幕解法与分支</summary><div class="inside"><p>第一步对应「请夏芃教我对焦」。选择另一种开场时，请从第二步接着看。</p><ol><li>练习自拍可以用 −14°、94%。显示「合焦了」后点白色快门，等倒计时走完。</li><li>图书馆艺术书架有六对印样，找出同一个人的两张相纸。错配时先记位置，再翻下一对。</li><li>在长椅处拼样片。先拼边缘，再看倒影和人脸。连续点同一块可以旋转。</li><li>到 306 暗房。把曝光移到约 63%，确认「曝光合适」，按住显影，进度在 68% 至 91% 时松手。相纸要先加载好才能按住。</li><li>只留私人相册可用 12°、107%。三人合影可用 −4°、94%。让夏芃掌镜拍湖面可用 24°、86%。实际调整有一定余量，合焦提示是最后依据。</li></ol></div></details>
+ </section>
+<section id="grade" class="book">
+   <div class="caption"><svg aria-hidden="true" class="storyMark " viewBox="0 0 48 48"><path d="M4 9q12-2 20 4 8-6 20-4v29q-10-2-20 3c-5-3-13-4-20-3ZM24 13v28M10 17l8 1m-8 5 8 1m-8 5 8 1"/><path d="M31 12v14l4-4 4 4V10"/></svg>故事 03　/　5 幕　·　8 个结局</div>
+   <h2>学霸失格</h2><p>摆球两次经过同一个位置时，方向可能不同。想想什么时候它才真的完成了一来一回。补测曲线来自你刚才的测量。</p>
+   <details><summary>另一种开场　先去半场投三个球</summary><div class="inside"><p>选「先去半场投三个球」。正式开始后，点「跑位投篮」或按 <strong>G</strong>。运球到金色圆圈，按住投篮，指针进绿区就松手。投进后，去下一个位置。</p><p>想定点投，按 <strong>B</strong> 切回瞄准模式。点两次或按两次空格，第一下锁方向，第二下定力度。换玩法会保留进球数，投丢也不清零。</p></div></details>
+   <details><summary>逐幕解法与分支</summary><div class="inside"><p>第一步对应「折起分数，去找助教」。选择另一种开场时，请从第二步接着看。</p><ol><li>完成五组概念配对。完整周期要回到相同运动状态，相邻两次过中心只隔半个周期。摆长从悬点量到摆球中心，振幅是偏离平衡位置的最大距离。</li><li>周一到周五依次排「折起分数、空白晚自习、独立重做、去打球、一起答疑」。可以拖换或依次点两个条目。</li><li>在图书馆检索机选四种练习之一。<ul><li>找程远。相邻过线方向相反，只过了半个周期，下一次同向经过中心再停表。</li><li>自己推导。点方块顺时针转动。以左上角为起点，每行从左到右编号 1–4、5–8、9–12。可行路径为 1 → 5 → 9 → 10 → 6 → 2 → 3 → 4 → 8 → 7 → 11 → 12。</li><li>陪饭团。把叶子移到爪子前，等它抬爪后移开，再来一次。空格可以切换远近。</li><li>给同学画图。按时间依次标「中心、最右、中心、最左、中心」。</li></ul></li><li>在实验台看准小球向右过红线时按空格，再等一次同向经过红线时停表。每周期误差小于 0.15 秒才可记下。第一次没成功可以请同学帮数三圈。</li><li>补测第一题选相隔两个周期的两个向右箭头，例如从左数第 1 和第 5 个过线点。接着把总时间除以 2。相邻两次过中心相隔半个周期。</li></ol></div></details>
+ </section>
+<section id="budget" class="book">
+   <div class="caption"><svg aria-hidden="true" class="storyMark " viewBox="0 0 48 48"><path d="M11 20h26l-3 23H14Zm7 0L15 6l-7-2M10 19c1-9 24-9 28 0M10 20h28M18 27c5 4 10-3 17 0"/><circle cx="20" cy="36" r="1.3"/><circle cx="28" cy="38" r="1.3"/><circle cx="25" cy="32" r="1.3"/><path d="M32 3v6m-3-3h6"/></svg>故事 04　/　5 幕　·　12 个结局</div>
+   <h2>余额仅剩 37 元</h2><p>钱要够今天两餐、未来六天的午晚餐和材料费。两种开场各有三种兼职和两种送礼办法，共十二种结局。</p>
+   <details><summary>另一种开场　去煎台帮苏禾出早餐</summary><div class="inside"><p>选「去煎台帮苏禾出早餐」。点下锅，指针进金色区域时翻面，反面再看新刻度装盘。按小票选配料。</p><p>点「小火」或按 H 放慢。锅面可以点或上滑。过火只重做这一单。三张单完成后，午晚餐合计付七元。</p></div></details>
+   <details><summary>逐幕解法与分支</summary><div class="inside"><p>第一步对应「先用八元配两餐」。选择另一种开场时，请从第二步接着看。</p><ol><li>今天两餐不重样，合计不超过 8 元。如青菜面 3 元、鸡蛋饭 4 元，付完还剩 30 元。</li><li>这一次咖啡角挣 18 元，16:05 收工。驿站挣 15 元，15:00 交班。摆摊挣 12 元，14:00 收摊。班级合影在 14:20，画展在 15:20 最后入场。时间够就能先去合影再看展。进 306 分信封前记得看可选行动。做饮料时选箭头左边的原料，液面到金色刻度点「停」，再选右边的原料加满。手忙脚乱时点「慢慢倒」。驿站先核对楼栋，房号首位表示楼层。摆摊时依次给三位同学画夹、旧台灯、线圈本，留下散文集。</li><li>回 306 分信封。用今天花 7 元、摆摊挣 12 元举例，手里有 42 元。午餐 18 元，晚餐 18 元，材料费 4 元，还能留 2 元备用金。前两项可以多留，材料费用 4 元，备用金至少 1 元。</li><li>送照片先把曝光调到约 36%，再按住显影至 68% 至 91%。送信就写一句自己的话，点「装进生日信封」。</li><li>生日特调看每杯的新配方。三杯都完成后交单，结局取决于开场、兼职和礼物的组合。</li></ol></div></details>
+ </section>
+<section id="proof" class="book">
+   <div class="caption"><svg aria-hidden="true" class="storyMark " viewBox="0 0 48 48"><path d="M4 37V10q0-3 3-3h12l6 6h14v4M4 37l5-19h33l-2 7M4 37h17"/><circle cx="31" cy="32" r="9"/><path d="m38 39 6 6M27 31l3 3 4-5"/></svg>故事 05　/　5 幕　·　6 个结局</div>
+   <h2>谁动了毕业设计</h2><p>分别查清谁改了公式、谁撤回了稿子、谁能证明原始测量没有变化。弄清操作的顺序以后再讨论责任。</p>
+   <details><summary>另一种开场　把四份证词连到证据上</summary><div class="inside"><p>选「把四份证词连到证据上」。把人物拖到记录上，或两边各点一次。最后判断记录能证实什么。</p><p>按 H 或点「找线索」。最早一张是原片，第二张改了公式，第三张来自未读消息，最后才是收到附件。不要从时间顺序直接认定谁撤了稿。</p></div></details>
+   <details><summary>逐幕解法与分支</summary><div class="inside"><p>第一步对应「先去恢复实验盘」。选择另一种开场时，请从第二步接着看。</p><ol><li>点方块顺时针旋转，线路要从左进右出并经过全部方块。以左上角为起点，三行分别编号 1–5、6–10、11–15。可行路径为 1 → 2 → 7 → 6 → 11 → 12 → 13 → 8 → 3 → 4 → 5 → 10 → 9 → 14 → 15。</li><li>依次排夏芃拍照、程远修改公式、苏禾撤回、林屿收到两版结果。对应 19:42、20:04、20:16、20:31。</li><li>回镜湖复原黑板照片，细金边表示该块位置和朝向都对。留意原始记录里「一来一回」的意思。</li><li>从向右经过中心开始，之后每次向右经过中心记一次，数到三再停表。记下平均周期。</li><li>准备联合答辩时先比较同一份记录的两种算法，再说明三个周期的测法，最后附修订说明，暂时除去未核实的数据。申请延期则按「苏禾与夏芃补测、程远重算、林屿审校、全组签字」排班。公开误差时选第 1 与第 7 个过线点，总时间除以 3，旧表的半周期数值要乘以 2。</li></ol></div></details>
+ </section>
+<section id="summer" class="book">
+   <div class="caption"><svg aria-hidden="true" class="storyMark " viewBox="0 0 48 48"><rect x="3" y="13" width="42" height="28" rx="5"/><path d="M17 13V7q0-2 3-2h8q3 0 3 2v6M11 14v26m26-26v26M16 23l11-4 3 8-11 4Z"/><circle cx="29" cy="33" r="2.5"/></svg>故事 06　/　5 幕　·　8 个结局</div>
+   <h2>明天，我们就毕业了</h2><p>行李箱没有多余的格子。想想哪件东西只要转个方向就能刚好放下。毕业前只能去两站，最后要和入校时领到的那把钥匙道别。</p>
+   <details><summary>另一种开场　去镜湖找四年前的瓶子</summary><div class="inside"><p>选「去镜湖找四年前的瓶子」。白针到绿区就抛竿，浮标下沉并出现叹号时提竿。按住收线，松开卸力，直至上方细进度条走满。</p><p>点「轻松收线」或按 H。用空格时按下、松开交替。太紧或太松走鱼后，等下一次咬钩。自由活动会钓到红鲤并放归。</p></div></details>
+   <details><summary>逐幕解法与分支</summary><div class="inside"><p>第一步对应「收拾 306 的行李箱」。选择另一种开场时，请从第二步接着看。</p><ol><li>箱子有 5 列、4 行。物品落点按它的左上角计算。把相册转成 3 × 2，放在第 1 行第 1 列。相机包放在第 1 行第 4 列。校服转成 4 × 2，放在第 3 行第 1 列。随行杯转成 1 × 2，放在第 3 行第 5 列。点「拉上拉链」。</li><li>从 306 书桌选第一站。选音乐就弹完八个音，选饭团就等它抓两次。</li><li>在梧桐长椅选第二站。三人照可调到 −4°、94%，也可选食堂调完三杯饮料。</li><li>回到书桌，写一句不超过 64 字的话给十八岁的自己。折起地图，去南门。</li><li>把红绳钥匙拖到第二排从左数第二个挂钩，或先点钥匙再点 <strong>306</strong>。你写下的话会跟着钥匙出现，也会收进纪念卡。</li></ol></div></details>
+ </section>
+<section id="old"><h2>序章　开学两日</h2><p>在南门迎新处找顾南领钥匙，或按 J 翻到第七枚书签。</p><details><summary>报到路线和活动操作</summary><div class="inside"><p>你拖着行李站在南门。点蓝色帐篷边的顾南，或者按 <strong>F</strong> 跟随指引，靠近后按 <strong>E</strong> 领钥匙。按 <strong>Q</strong> 看室友和班群发来的消息。试试在回复前先想一想，开学第一天，你最想把时间留给谁？</p>
+<ul><li>吉他社和摄影社的体验时间重叠。可以先四处看看，去松园一舍放下行李，或者打开手机日程临时改主意。</li><li>进 306 和程远商量晚饭，想一起走就等他跟上，也可以让他先去占座。食堂要先取餐再端到窗边。校园卡里有 28 元，双人套餐只供应到 18:30 前。</li><li>回寝室可以看资料，也可以直接走到床边结束第一天。第二天去明德楼 101 计时，再到钟楼图书馆找一本参考书。</li><li>午休只能选一个去处。点手机下方的“日程”可以换安排，给程远回消息也能改。随后回明德楼选自己的分享方式。</li><li>晚上可以合奏、拍三人照，或者回 306 自己写句话。通关后点手机里的“日记”能重新查看、下载明信片，也可以继续散步。</li></ul><ul><li><strong>吉他</strong>　先听林屿示范，接着按亮起的琴弦或数字键 1 到 4。第一段是 1、3、2、4。漏拍也可以接着弹，还可以切换到分拍练习。</li><li><strong>合影</strong>　拖动两边的滑块或用方向键调整角度和焦距，按空格或白色快门。等倒计时结束，点“保存原图”可以另存 PNG。</li><li><strong>实验</strong>　看准红线，摆球向右过线时开始，再次向右过线才算一个完整周期。点击计时键或按空格。可以保留偏差，也可以交记录后回实验台再测一次。</li><li><strong>分拣包裹</strong>　先找楼名，房号第一位是楼层。一楼在最下面。把包裹拖到柜门上，也可以直接点柜门，或用方向键加空格。</li><li><strong>陪饭团玩</strong>　把银杏叶移到猫爪前，停一停，等它抬爪后移到旁边再来一次。方向键可移动叶子，空格可以在远近两个位置切换。</li></ul></div></details></section>
+<section id="after"><h2>六册通关以后</h2><p>想试另一条路，在结局页点「重回选择」。已经收藏的结局会保留。</p>
+<details><summary>重回选择与故事之间的联系</summary><div class="inside"><ul><li>六册通关后可以点「重回选择」，也可以从剧本集重温这册结局再进入。点一个分岔口会让本册日记、消息、收支和任务回到当时，保留此前过关的进度、原有相册和已收藏的结局。新分支的挑战要重新过关。老版本未保存的分岔口，需要再玩到一次。切换第一幕的开场要选「重新体验」。</li><li>摄影展的照片只会挂在本机游戏的南门。可以在结局页或 <strong>C → 收藏夹</strong> 去看展。选择私人相册后，旧展照会撤下，其他相册照片不会自动展出。</li><li>先完成第一册，再新开第六册去吉他社，会弹到「我的四年」里那次演出的前八拍。之前选择远程合奏时，编好的采样也会跟回来。先完成第四册，毕业时去食堂，苏禾会带来当年生日那张 64% 乌龙的配方。</li><li>先完成第三册，再新开第五册，最后选择「把两个版本和误差都公开」。可以把前一次的周期曲线和本次的三周期平均值画在同一张图上比较。已开局的故事保留开始时的那份记录。</li></ul></div></details>
+<details><summary>查看全部 48 个结局　·　含剧透</summary><div class="inside"><p>先看左栏的后续选择，再按开场对照右边两列的结局。每一行对应同样的后续选择和两个不同的结局。</p>
+<h3>01　消失的第八小节</h3>
+<p>第一种开场选「去吉他社试弹」，第二种选「接住林屿妈妈哼的歌」。</p>
+<table><thead><tr><th data-label="之后的选择">之后的选择</th><th data-label="第一种开场">第一种开场</th><th data-label="第二种开场">第二种开场</th></tr></thead><tbody><tr><td data-label="之后的选择">和乐队协调场次</td><td data-label="第一种开场">五点半的返场</td><td data-label="第二种开场">赶得上的两班车</td></tr><tr><td data-label="之后的选择">我来替你弹独奏</td><td data-label="第一种开场">一个人，两行名字</td><td data-label="第二种开场">作曲那一栏</td></tr><tr><td data-label="之后的选择">陪你准备面试</td><td data-label="第一种开场">一段空拍</td><td data-label="第二种开场">等车的时候</td></tr><tr><td data-label="之后的选择">剪出一段远程合奏</td><td data-label="第一种开场">两个地方的合奏</td><td data-label="第二种开场">远在四秒之外</td></tr></tbody></table>
+<h3>02　合照里少了一个人</h3>
+<p>第一种开场选「请夏芃教我对焦」，第二种选「去拍掠过湖心的燕子」。</p>
+<table><thead><tr><th data-label="之后的选择">之后的选择</th><th data-label="第一种开场">第一种开场</th><th data-label="第二种开场">第二种开场</th></tr></thead><tbody><tr><td data-label="之后的选择">约好只存进私人相册</td><td data-label="第一种开场">只洗两份</td><td data-label="第二种开场">空下来的那一格</td></tr><tr><td data-label="之后的选择">再叫上程远，拍一张给展览</td><td data-label="第一种开场">留在画面里</td><td data-label="第二种开场">一起飞的人</td></tr><tr><td data-label="之后的选择">她掌镜，拍一张没有人的湖</td><td data-label="第一种开场">镜头后有一把椅子</td><td data-label="第二种开场">飞出相框以后</td></tr></tbody></table>
+<h3>03　学霸失格</h3>
+<p>第一种开场选「折起分数，去找助教」，第二种选「先去半场投三个球」。</p>
+<table><thead><tr><th data-label="之后的选择">之后的选择</th><th data-label="第一种开场">第一种开场</th><th data-label="第二种开场">第二种开场</th></tr></thead><tbody><tr><td data-label="之后的选择">给程远发消息，一起拆题</td><td data-label="第一种开场">黑板的另一边</td><td data-label="第二种开场">轮到我捡球</td></tr><tr><td data-label="之后的选择">自己推导，先解出图里的路线</td><td data-label="第一种开场">折起来的分数</td><td data-label="第二种开场">没进的第一个</td></tr><tr><td data-label="之后的选择">给也没听懂的同学画一份图解</td><td data-label="第一种开场">有人在等下半张图</td><td data-label="第二种开场">半场公开课</td></tr><tr><td data-label="之后的选择">先休息，陪饭团玩一会儿</td><td data-label="第一种开场">树下的一刻钟</td><td data-label="第二种开场">场边替补席</td></tr></tbody></table>
+<h3>04　余额仅剩 37 元</h3>
+<p>第一种开场选「先用八元配两餐」，第二种选「去煎台帮苏禾出早餐」。</p>
+<table><thead><tr><th data-label="之后的选择">之后的选择</th><th data-label="第一种开场">第一种开场</th><th data-label="第二种开场">第二种开场</th></tr></thead><tbody><tr><td data-label="之后的选择">接饮品单，收入 18 元 → 告诉她预算，一起冲张照片</td><td data-label="第一种开场">两只包子的生日</td><td data-label="第二种开场">两份账本</td></tr><tr><td data-label="之后的选择">接饮品单，收入 18 元 → 不解释账本，写一封生日信</td><td data-label="第一种开场">手写的配方</td><td data-label="第二种开场">一小时的空班</td></tr><tr><td data-label="之后的选择">驿站替班，收入 15 元 → 告诉她预算，一起冲张照片</td><td data-label="第一种开场">迟到的合影</td><td data-label="第二种开场">到付的心意</td></tr><tr><td data-label="之后的选择">驿站替班，收入 15 元 → 不解释账本，写一封生日信</td><td data-label="第一种开场">收件人苏禾</td><td data-label="第二种开场">没有标价的包裹</td></tr><tr><td data-label="之后的选择">摆摊卖出旧物，收入 12 元 → 告诉她预算，一起冲张照片</td><td data-label="第一种开场">一盏灯的去处</td><td data-label="第二种开场">借来的炉火</td></tr><tr><td data-label="之后的选择">摆摊卖出旧物，收入 12 元 → 不解释账本，写一封生日信</td><td data-label="第一种开场">没卖掉的那本书</td><td data-label="第二种开场">一封菜单</td></tr></tbody></table>
+<h3>05　谁动了毕业设计</h3>
+<p>第一种开场选「先去恢复实验盘」，第二种选「把四份证词连到证据上」。</p>
+<table><thead><tr><th data-label="之后的选择">之后的选择</th><th data-label="第一种开场">第一种开场</th><th data-label="第二种开场">第二种开场</th></tr></thead><tbody><tr><td data-label="之后的选择">保留可靠记录，准备联合答辩</td><td data-label="第一种开场">四个人的署名</td><td data-label="第二种开场">第一位提问的人</td></tr><tr><td data-label="之后的选择">申请延期，重排组员任务</td><td data-label="第一种开场">晚两天的答辩</td><td data-label="第二种开场">两天的署名</td></tr><tr><td data-label="之后的选择">把两个版本和误差都公开</td><td data-label="第一种开场">附录里的那一页</td><td data-label="第二种开场">能复查的错误</td></tr></tbody></table>
+<h3>06　明天，我们就毕业了</h3>
+<p>第一种开场选「收拾 306 的行李箱」，第二种选「去镜湖找四年前的瓶子」。</p>
+<table><thead><tr><th data-label="之后的选择">之后的选择</th><th data-label="第一种开场">第一种开场</th><th data-label="第二种开场">第二种开场</th></tr></thead><tbody><tr><td data-label="之后的选择">和林屿再弹一次 → 去镜湖复刻那张合影</td><td data-label="第一种开场">同一个和弦</td><td data-label="第二种开场">合影的背面</td></tr><tr><td data-label="之后的选择">和林屿再弹一次 → 在食堂做最后三杯饮料</td><td data-label="第一种开场">纸杯里的节奏</td><td data-label="第二种开场">第四只杯子</td></tr><tr><td data-label="之后的选择">再去看看饭团 → 去镜湖复刻那张合影</td><td data-label="第一种开场">树影里的老朋友</td><td data-label="第二种开场">照片里的来客</td></tr><tr><td data-label="之后的选择">再去看看饭团 → 在食堂做最后三杯饮料</td><td data-label="第一种开场">明天见</td><td data-label="第二种开场">一张长桌</td></tr></tbody></table></div></details></section>
+<footer><a href="#top">回到页首 ↑</a><a href="../play/">打开游戏 →</a></footer>
+</main></div></body></html>

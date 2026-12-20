@@ -1,0 +1,1118 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light"><meta name="referrer" content="no-referrer">
+<title>学生发展与学习心理 · 案例附录 · 九月之后</title><style>/* The case pages use the same projector, type and ink as the campus.
+   Each exercise is a prop the player has already encountered. */
+#coverStudy{display:inline-flex;min-height:44px;color:#fff6d6;gap:.5em;font:inherit;letter-spacing:.045em;padding-inline:.76em 0;border-left:1px solid #ffda8688}
+#coverStudy span{font-variant-numeric:tabular-nums;color:var(--gold)}
+#coverStudy svg,.propCaption svg,.lensLists svg{width:1.16em;height:1.16em;fill:none;stroke:currentColor;stroke-width:1.8;flex:none}
+#coverStudy:hover{text-decoration:underline;text-underline-offset:5px;color:var(--gold)}
+#openCourseStudy{margin-top:.65em;font-size:.87em;color:var(--green)}
+#programs button{flex-direction:column;gap:.06em;line-height:1.38;white-space:nowrap}
+#seminarChapters{gap:.16em;flex-wrap:nowrap}
+#seminarChapters button{gap:.38em;white-space:nowrap;padding-inline:.32em}
+#psychAtlas h2{font-size:calc(.83 * var(--title));margin-bottom:.65em}
+.lensLists{display:grid;grid-template-columns:1fr 1fr;gap:4.2vw}
+.lensLists h3{color:#fff9e3;font-size:1.19em;background:var(--green);padding:.39em .75em}
+.lensLists>div+div h3{background:#8b482a}
+.lensLists button{width:100%;display:grid;grid-template-columns:1.55em minmax(0,1fr) auto auto;gap:.5em;text-align:left;border-bottom:1px solid #c8cdbb;min-height:44px;font-weight:600;padding:.65em .58em}
+.lensLists button:hover,.lensLists button:focus-visible{background:#fff3cb;color:#144739}
+.lensLists span{color:#406056;font-size:.89em;font-weight:500}
+.lensLists i{color:#a54b25;font:bold 1em Georgia,serif}
+.lensLists svg{width:.95em;color:#9f461c}
+.atlasNote{font-size:var(--small);color:#315f55;margin-top:1.3em}
+.learnPage{--learnAccent:#9a4225;--softInk:#35594f;--deepInk:#103c38;--brightInk:#fff7df;--type:clamp(15px,1.4 * var(--scale),30px);--tone:#8c3f23}
+.learnPage.dark:before{background:linear-gradient(95deg,#062d30 1%,#062d30ee 24%,#062d30cb 51%,#092c30a6 86%,#062d3099)}
+.learnPage.dark{--learnAccent:#ffda86;--softInk:#e4edde}
+.learnPage .background{opacity:.84}
+.learnSpread{display:grid;gap:clamp(24px,4.8vw,116px);grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center}
+.learnPage .learnText{min-width:0}
+.learnPage .eyebrow{font-size:1.02em;letter-spacing:.07em;color:var(--learnAccent);margin-bottom:.86em}
+.learnPage .learnText h2{font-size:calc(var(--title)*.846);line-height:1.25;letter-spacing:0;text-wrap:initial}
+.learnPage .learnDefinition{font-size:1.05em;margin:1.15em 0;line-height:1.76;max-width:29em;text-wrap:pretty}
+.askClass{border-left:3px solid var(--learnAccent);padding-left:1em;line-height:1.64;color:var(--softInk);font-weight:600}
+.askClass span{color:var(--learnAccent);font-size:.79em;display:block;letter-spacing:.13em;margin-bottom:.2em}
+.studyLine,.propCaption,.propTitle,.extraLine,.shiftStops>div{display:flex;align-items:center;justify-content:space-between;gap:.56em}
+.studyLine{flex-wrap:wrap;margin-top:1.12em;justify-content:flex-start;gap:0 1.2em}
+.studyLine button{font-size:.9em;gap:.8em;border-bottom:1px solid currentColor}
+.studyLine button:hover,.propCaption button:hover{color:var(--learnAccent)}
+.studyLine kbd{border-color:currentColor;border-width:1px;padding:0 .4em;font-size:.81em}
+.studyLine cite{font:italic 1em/1.58 Georgia,var(--serif);color:var(--softInk)}
+.learnDemo{font-size:var(--type);width:100%;max-width:38em;margin:auto}
+.propCaption{margin-bottom:.58em}
+.propCaption>span{font-weight:700;letter-spacing:.06em;font-size:1.1em}
+.propCaption button{font-size:.94em}
+.prop{font:500 1em/1.58 var(--sans);background:#fffdf4;color:var(--deepInk);border-radius:.38em;padding:1.44em 1.68em;box-shadow:0 1.1em 2.15em #0e271a17,0 2px 6px #3f371626;position:relative;min-width:0;font-variant-numeric:tabular-nums}
+.prop *{box-sizing:border-box}
+.prop button{min-height:44px;line-height:1.45;font-weight:650;touch-action:manipulation;white-space:normal}
+.propTitle{font-size:1.01em;border-bottom:1px solid #71918768;padding-bottom:.82em;margin-bottom:1em;color:inherit}
+.propTitle b{font-size:1.09em;letter-spacing:.045em}
+.propTitle small,.extraLine small{font-size:.91em;line-height:1.5}
+.propTitle small{text-align:right}
+.probeChoices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45em}
+.probeChoices button,.propExtra{display:flex;gap:.4em;align-items:center;justify-content:center;background:#f4f4e8;color:var(--deepInk);border:1px solid #819d8c;border-radius:.3em;padding:.54em .46em;font-size:1em;cursor:pointer}
+.probeChoices button:hover,.propExtra:hover{border-color:#255848;background:#dcebdc}
+.probeChoices i{color:#904122;font:bold .92em Georgia,serif}
+.probeChoices button[aria-pressed=true],.propExtra{background:#0f524b;border-color:#0f524b;color:#fff9e8}
+.probeChoices button[aria-pressed=true] i{color:#ffdb96}
+.propExtra{background:transparent;color:var(--deepInk);padding-inline:.92em}
+.observation{margin:1em 0 0;padding-top:.8em;min-height:4em;border-top:1px dashed #829a85;color:#184a40;font-size:1.02em;line-height:1.6;font-weight:580;text-wrap:pretty}
+.extraLine{justify-content:flex-start;margin-top:.85em}
+.extraLine small{margin-left:auto;color:#45675c}
+.learnPage .exam{background:repeating-linear-gradient(#0000 0 1.86em,#aabda82b 1.86em calc(1.86em + 1px)),#fffef4}
+.redMark{display:flex;justify-content:space-between;align-items:center;gap:1em;margin:.5em 0 1.1em}
+.redMark>div:first-child{color:#a83723}
+.redMark span{font-size:.97em;margin-right:.8em;vertical-align:middle;color:var(--deepInk)}
+.redMark b{display:inline-block;transform:rotate(-7deg);font:italic bold 3.7em/.94 Georgia,serif;border-bottom:2px solid currentColor;vertical-align:middle}
+.redMark>div+div{line-height:1.72;color:#455951}
+.vertical{grid-template-columns:100%}
+.vertical button{justify-content:start;padding:.55em .89em;gap:.78em}
+.chalk{background:radial-gradient(ellipse at top,#265d52,#103d3c);color:#fffce4;border:.28em solid #c8ab74;outline:1px solid #c8a2718c;outline-offset:.22em;border-radius:0}
+.chalk .propTitle,.chalk .observation,.melody .observation,.melody .propTitle{border-color:#e4ebd65e;color:#eff8e9}
+.chalk .probeChoices button,.chalk .propExtra,.melody .propExtra{border-color:#d8eee485;background:transparent;color:#e5f1e8}
+.chalk .probeChoices i{color:#ffd98e}
+.chalk .probeChoices button:is(:hover,[aria-pressed=true]),.chalk .propExtra:hover,.melody .propExtra:hover{background:#ffdc90;color:#153836;border-color:transparent}
+.chalk .probeChoices [aria-pressed=true] i,.chalk .probeChoices button:hover i{color:#8a421d}
+#swingGoal{font-weight:700;margin-top:.5em}
+.crossStrip{list-style:none;display:grid;grid-template-columns:repeat(7,1fr);padding:0;margin:1.04em 0 .24em;text-align:center}
+.crossStrip em{font:italic 1em Georgia,serif;color:#d9edda}
+.crossStrip li{padding:.36em 0}
+.crossStrip li b{display:block;font:700 2em/1.3 var(--sans)}
+.crossStrip .counted b{color:#ffedb0}
+.crossStrip .used{background:#ffda86;color:#103d3c;border-radius:.29em}
+.crossStrip .used em,.crossStrip .used b{color:#103d3c}
+.crossStrip .against{background:#ffc8b7}
+.bracket{width:85.714%;height:1.02em;margin:.2em auto 1em}
+.bracket span{display:block;height:100%;border:solid #ffda86;border-width:0 2px 2px;transform-origin:left center}
+.chalk .propExtra{margin-top:.56em}
+.melody{background:linear-gradient(153deg,#153f43,#132c38);color:#fff7df;border:1px solid #c3e5cd80}
+.melody .extraLine{justify-content:flex-start}
+.staffSong{display:grid;grid-template-columns:repeat(4,1fr);justify-items:center;background:repeating-linear-gradient(to bottom,#d5ecce44 0 1px,transparent 1px 32%);margin:2.2em .2em 1.45em}
+.staffSong i{display:grid;place-items:center;border-radius:50%;font:italic 700 1.62em Georgia,serif;width:2.1em;height:2.1em;color:#183a3b;background:#ffe3ac;box-shadow:0 0 0 4px #193941}
+.staffSong i:nth-child(2){translate:0 -.44em}
+.staffSong i:nth-child(3){translate:0 -1.02em}
+.staffSong i:nth-child(4){translate:0 -.64em}
+.staffSong .correct{background:#9ee4bd}
+.staffSong .incorrect{background:#ff9e8d}
+.pluck{grid-template-columns:repeat(4,minmax(0,1fr))}
+.pluck button{background:#eff7dc;justify-content:space-around;min-height:3.8em;border:0;border-bottom:4px solid #a8bca8;gap:0}
+.pluck button:hover{background:#ffdda7}
+.pluck button:active{transform:translateY(3px)}
+.pluck b{font-size:1.24em}.pluck span{font:italic 1em Georgia,serif;color:#435d57}
+.courtEdge{height:clamp(90px,20vh,320px);position:relative;border-radius:.2em;overflow:hidden;margin:0 0 1.1em}
+.courtEdge img,.snapshot img{display:block;object-fit:cover;width:100%;height:100%}
+.courtEdge b{position:absolute;bottom:0;left:0;background:#0c3334ec;color:#fff8e4;padding:.32em .78em;font-size:.9em}
+.windowMeter{container-type:inline-size;height:1.62em;position:relative;border-radius:.3em;background:#dce0ce;margin:1.44em .18em}
+.windowMeter b{position:absolute;top:0;height:100%;background:repeating-linear-gradient(110deg,#168061 0 5px,#12694f 5px 9px)}
+.windowMeter i{position:absolute;left:0;top:-.37em;width:0;height:2.36em;pointer-events:none}
+.windowMeter i:before{content:'';position:absolute;left:-.15em;top:0;height:100%;width:.3em;border-radius:.1em;background:#d7471d;box-shadow:0 0 0 2px #fffcee}
+.windowMeter i:after{content:'';position:absolute;inset:-.24em auto auto -.42em;border-top:.56em solid #c6441d;border-inline:.42em solid transparent}
+.hoop{overflow:clip}
+.hoop .extraLine{min-height:44px}
+.miniWeek{margin:0 0 1em}
+.miniWeek>div{display:grid;grid-template-columns:5.24em 1fr;line-height:1.45}
+.miniWeek dt,.miniWeek dd{margin:0;padding:.68em .58em}
+.miniWeek dt{background:#134d47;color:#fffbe6;font-weight:650;text-align:center}
+.miniWeek dd{border-bottom:1px solid #adc1ac}
+.miniWeek>div:nth-child(2) dd{background:#fce9b8}
+.miniWeek>div+div dt{border-top:1px solid #fff5dc52}
+.miniWeek>div:last-child dt{background:#e2ebd7;color:#334a40}
+.rowAsk{font-size:1em;font-weight:650;margin-bottom:.55em}
+.payslip{font-variant-numeric:tabular-nums;border-radius:0}
+.payslip:after{content:'';height:.52em;background:linear-gradient(-45deg,transparent .27em,#fffdf4 .27em) 0 0/.56em .56em repeat-x;position:absolute;top:100%;left:0;width:100%}
+.shiftStub{display:flex;justify-content:space-between;gap:.7em;border-top:2px solid #67917c;margin-top:1em;padding-block:.87em 1.1em}
+.shiftStub b,.shiftStub strong{font:700 2.12em/1.32 Georgia,var(--serif)}
+.shiftStub strong{font-size:1.36em}
+.shiftStub small{display:block;margin-bottom:.4em;font-size:.9em;color:#42685a}
+.shiftStub>div{display:flex;flex-direction:column;justify-content:space-between}
+.shiftStub>div:last-child b{color:#a04c27}
+.shiftStops>div{border-top:1px solid #b9c7b1;padding:.58em 0}
+.shiftStops b{color:#0b6a50}.shiftStops b.late{color:#a54624}
+.snapshot{padding-top:1.22em}
+.snapshot img{height:clamp(94px,22vh,330px);object-position:50% 39%}
+.snapshot figcaption{font-family:var(--serif);font-size:1.12em;line-height:1.58;margin:.86em 0;min-height:3.16em}
+.messenger{background:#f2f3e8}
+.replyPair{margin-top:1em}
+.replyPair>div{display:grid;grid-template-columns:3em 1fr;gap:1em;padding:.38em 0}
+.replyPair img,.replyPair span{width:3em;height:3em;border-radius:50%;object-fit:cover;object-position:48% center}
+.replyPair span{display:grid;place-items:center;background:#165551;color:#ffedb5}
+.replyPair small{font-size:.83em;color:#486657}
+.replyPair p{padding:.62em .93em;background:#d1e8ce;margin:.16em 0 0;border-radius:0 .66em .66em .66em}
+.replyPair>div+div p{background:#ffe5ae;font-weight:650}
+.clueList{list-style:none;padding:0;margin:.87em 0}
+.clueList li{display:grid;grid-template-columns:3.62em 2.72em 5em 1fr;gap:.3em;border-bottom:1px solid #d9d9c6;padding:.76em .47em;align-items:center}
+.clueList .evidence{background:#ffebbe}
+.clueList span:first-child{font-weight:700;color:#884021}
+.clueList span:last-child{font-weight:630}
+.routePair{display:grid;grid-template-columns:1fr 1fr;gap:.44em;margin-block:.72em .36em}
+.routePair small{font-size:1em}
+.stations{grid-template-columns:1fr 1fr}
+.stations button:nth-child(2){grid-area:2/1}
+.stations button:nth-child(3){grid-area:1/2}
+.letterBox article{background:repeating-linear-gradient(#fdedc7 0 calc(1.88em - 1px),#e7d2a0 calc(1.88em - 1px) 1.88em);padding:1em 1.16em;margin-top:1.1em;color:#553f2c}
+.letterBox article small{font-size:.86em}
+.letterBox article h3{font-size:1.32em;line-height:1.75;letter-spacing:.12em}
+.letterBox article p{line-height:1.75;min-height:3.5em}
+.letterBox .observation{min-height:0}
+#teachingNotes{width:min(960px,94vw);font-size:clamp(16px,1.35vw,22px);scroll-padding-top:5em}
+#teachBody{padding:1.12em 2em 1.8em}
+.teacherText{line-height:1.75}
+.teacherText h3{font-size:1.09em;line-height:1.52;margin:1.22em 0 .35em;color:#984321}
+.teacherText h3:first-child{margin-top:0}
+.teacherText h3 small{font:500 .82em var(--sans);color:#406057}
+.teacherText .boundary{border-left:3px solid #b86037;margin-top:1em;padding-left:.9em}
+.teacherText .boundary strong{display:block}
+.teacherText details{padding:.57em 0;margin:.75em 0;border-block:1px solid #abc3ac}
+.teacherText summary{cursor:pointer;line-height:2.66em;color:#0f5a4a;font-weight:700}
+.teacherText summary:hover{text-decoration:underline}
+.entryRef{font-size:.91em;line-height:1.62;overflow-wrap:anywhere}
+.entryRef+.entryRef{margin-top:.76em}
+.entryRef a{display:inline;white-space:normal;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.15em;color:#185743}
+.entryRef a:hover{color:#8b3517}
+@media (prefers-reduced-motion:no-preference){
+ .bracket span{transition:transform .38s ease}
+}
+.motionOff .bracket span{transition:none}
+
+@media screen and (orientation:landscape) and (min-width:905px) and (max-height:730px){
+ .learnPage .learnText h2{font-size:clamp(32px,6.66vh,54px)}
+ .learnPage .learnDefinition{line-height:1.59;margin:.85em 0}
+ .studyLine{margin-top:.85em}
+ .prop{padding:1.05em 1.21em}
+ .propTitle{margin-bottom:.74em;padding-bottom:.59em}
+ .propCaption{margin-bottom:.28em}
+ .prop .observation{min-height:3.68em;margin-top:.72em;padding-top:.51em}
+ .propCaption>span{font-size:1.02em}
+ .propCaption button{min-height:39px}
+ .courtEdge{height:16.2vh}
+ .snapshot img{height:18.6vh}
+ .clueList li{padding:.49em .34em}
+ .lensLists button{padding-block:.38em}
+ .extraLine{margin-top:.46em}
+ .letterBox article{margin-top:.72em}
+ .agenda .miniWeek dt,.agenda .miniWeek dd{padding-block:.51em}
+ .chalk .propExtra{margin-top:.24em}
+ #psychAtlas h2{margin-bottom:.43em}
+}
+@media screen and (max-width:930px){
+ #programs button{font-size:13px}
+ #seminarChapters{flex-wrap:wrap}
+ #seminarChapters button{font-size:13px;min-height:44px}
+ #seminarChapters i{display:none}
+ .learnPage .inner.learnSpread{width:min(100%,670px);grid-template-columns:100%;gap:1.38em;max-width:none;margin:auto}
+ .learnPage .learnText h2{font-size:clamp(29px,6vw,46px)}
+ .learnPage .learnDefinition{margin-block:.86em;line-height:1.65;font-size:1.01em}
+ .learnPage .eyebrow{margin-bottom:.41em}
+ .learnPage .learnDemo{font-size:clamp(15px,2.55vw,18px);max-width:none}
+ .learnPage .studyLine{margin-top:.46em;gap:0 .85em}
+ .studyLine cite{font-size:.9em}
+ .askClass{line-height:1.55}
+ .propCaption{margin-bottom:.3em}
+ .lensLists{gap:.77em;grid-template-columns:100%}
+ #psychAtlas h2{font-size:clamp(25px,5.6vw,36px);line-height:1.35}
+ .lensLists h3{font-size:1.03em}
+ .lensLists button{font-size:.94em;padding:.49em .15em;gap:.36em}
+}
+@media screen and (max-width:700px){
+ #programs{display:grid;grid-template-columns:repeat(3,1fr);gap:.26em;margin-inline:.76em}
+ #programs button{font-size:13px;padding:.32em .2em}
+ #seminarChapters{display:flex;flex-wrap:wrap;margin-inline:.72em}
+ #seminarChapters button{font-size:13px;padding-inline:.27em;min-height:44px;flex:1 1 22%}
+ #seminarChapters button:last-child{grid-column:auto}
+ #seminarChapters button i{display:none}
+ #indexBox.longProgram #thumbs{grid-template-columns:1fr 1fr}
+ #coverStudy{gap:.36em;font-size:13px;letter-spacing:0}
+ #teachBody{padding:1.2em 1em}
+ #teachingNotes header h2{font-size:1.02em}
+ #teachingNotes [data-dismiss]{min-width:41px}
+ .prop{padding:1.04em .94em}
+ .probeChoices{gap:.36em}
+ .probeChoices button{padding:.47em .29em;font-size:.97em;gap:.31em}
+ .probeChoices:not(.vertical,.stations,.pluck) i{display:none}
+ .prop .propExtra{padding:.42em .69em}
+ .redMark span{display:block;margin:0}
+ .redMark b{font-size:3em}
+ .extraLine{gap:.45em}
+ .clueList li{grid-template-columns:3.2em 2.35em auto;padding:.34em;gap:.05em .46em}
+ .clueList span:last-child{grid-column:3}
+ .shiftStub b{font-size:1.45em}.shiftStub strong{font-size:1.03em}
+ .shiftStops>div{padding-block:.5em}
+ .replyPair>div{gap:.6em}
+ .staffSong i{font-size:1.32em}
+ .stations button{font-size:.91em}
+ .snapshot img{height:32vw}
+ .courtEdge{height:33vw}
+ .extraLine small{font-size:.81em}
+ .observation{min-height:0}
+ .letterBox article{padding:.65em .78em}
+ .teacherText summary{min-height:44px}
+}
+@media screen and (orientation:landscape) and (max-height:530px) and (min-width:650px){
+ .learnPage .inner.learnSpread{grid-template-columns:44fr 56fr;gap:2.4vw;width:100%}
+ .learnPage .learnText h2{font-size:clamp(22px,3.2vw,34px)}
+ .learnPage .learnDemo,.learnPage .learnText{font-size:14px}
+ .prop{padding:.82em}
+ .prop .probeChoices button{min-height:40px}
+ .propCaption{margin-bottom:.22em}
+ .lensLists{grid-template-columns:1fr 1fr;gap:2vw;font-size:14px}
+ .courtEdge,.snapshot img{height:23vh}
+}
+@media print{
+ #coverStudy,#openCourseStudy,.studyLine button,.propCaption button,.propExtra,.atlasNote{display:none!important}
+ .learnPage{--type:1.33vw}
+ .learnPage .learnText h2{font-size:3.71vw}
+ .courtEdge,.snapshot img{height:11vw}
+ .prop button,.lensLists button{min-height:2.35em}
+ .prop{padding:1.23em 1.46em}
+ .learnSpread{grid-template-columns:46fr 54fr;gap:4vw}
+ .learnPage .studyLine cite{font-size:1.05em}
+ .learnDemo .propCaption{margin-bottom:1em}
+ .lensLists button{padding-block:.54em}
+ .prop .observation{min-height:3.5em}
+}
+
+@media screen and (min-width:931px){
+ #indexBox.longProgram{width:min(91vw,140vh)}
+ #seminarChapters button{font-size:clamp(13px,min(1.24vw,2.13vh),23px);gap:.31em;padding-inline:.16em}
+ #programs{margin-block:.61em .38em}
+ #indexBox #programs button{font-size:clamp(13px,min(1.28vw,2.22vh),24px);padding:.28em .17em}
+}
+@media screen and (min-width:931px) and (max-height:690px){
+ #indexBox.longProgram #thumbs img{height:10vh}
+ #indexBox #thumbs{padding-block:.43em .31em}
+ #indexBox #seminarChapters{margin-top:.22em}
+ #indexBox #programs{margin-block:.28em}
+ #indexBox #runHint{font-size:13px}
+ #indexBox .keyHelp{font-size:12px}
+}
+@media screen and (max-width:400px){
+ #coverStudy{font-size:clamp(12px,3.24vw,13px)}
+ #indexBox #programs button{font-size:12px}
+ .propCaption{gap:.4em}
+ .propCaption>span{font-size:1em}
+ .propCaption button{font-size:.9em}
+}
+@media screen and (max-width:357px){
+ .cover .screenings .filmLanguage{display:none}
+ #coverStudy span{display:none}
+ .lensLists button{letter-spacing:0;font-size:13px}
+ .lensLists span{font-size:12px}
+ .propCaption>span{font-size:14px;letter-spacing:0}
+ .propCaption button svg{display:none}
+ .miniWeek>div{grid-template-columns:4.13em 1fr}
+ .miniWeek dt,.miniWeek dd{padding-inline:.38em}
+ .probeChoices button{letter-spacing:0}
+ .probeChoices.vertical button{font-size:14px}
+}
+@media screen and (max-width:930px){
+ .learnPage .inner.learnSpread{padding-bottom:.8em}
+ .learnPage .prop{scroll-margin:calc(var(--top) + 1em) 0 calc(var(--foot) + 1em)}
+}
+@media print{.learnPage .learnDefinition{font-size:1.1em}.learnPage .learnDemo{font-size:1.38vw}}
+.overviewIntro{display:flex;align-items:center;gap:.56em 1em;justify-content:space-between;flex-wrap:wrap}
+.overviewIntro .eyebrow{margin:0}
+#openCourseStudy{font-size:var(--small);margin-top:0;min-height:44px}
+@media screen and (max-width:560px){
+ .overviewIntro{gap:0}
+ .overviewIntro .eyebrow{font-size:13px;letter-spacing:.03em}
+ #openCourseStudy{font-size:13px}
+}
+
+.teacherText .crossRead{margin-top:-.75em;border-top:0}
+.teacherText .crossRead summary{line-height:1.62;padding-block:.54em;color:#8d3f22}
+.teacherText .crossRead small,.teacherText .pairRef{line-height:1.68;display:block;margin-top:.6em;color:#416158;font-size:.96em}
+.teacherText .pairRef{color:#135548;text-decoration:underline;text-underline-offset:.21em;padding-block:.46em}
+
+
+/* The classroom book uses the presentation's ginkgo, Songti and inks. */
+:root {
+ --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",Georgia,serif;
+ --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans CJK SC",system-ui,sans-serif;
+ --wine:#963c20;--ink:#113e3a;--paper:#fbf8ee;--faded:#41615b;--rule:#c4cdb9;
+ --top:68px;--bar:0px;--foot:0px;--gold:#ffda86;
+ background:var(--paper);color:var(--ink);font:500 17px/1.72 var(--sans);
+ scroll-padding-top:calc(var(--top) + var(--bar) + 12px);
+}
+*{box-sizing:border-box}
+[hidden],.symbols{display:none!important}
+body,h1,h2,h3,p,figure{margin:0}
+button,a,summary{touch-action:manipulation;cursor:pointer;color:inherit}
+button{border:0;background:none;font:inherit;padding:0}
+button:disabled{opacity:.4;cursor:default}
+a{text-decoration:none}
+button,a,textarea,summary{outline-offset:3px}
+:focus-visible{outline:3px solid #c96832;outline-offset:3px}
+h1:focus,main:focus,h2:focus{outline:none}
+svg{display:block;flex:none;width:1.24em;height:1.24em;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8}
+.skip{position:fixed;z-index:99;top:-120px;left:1rem;padding:.5rem 1rem;background:white}
+.skip:focus{top:5px}
+.mast{position:sticky;top:0;background:#103e3b;z-index:10;color:#fff8e7}
+.mast>div,.bodyBook{width:min(96%,1580px);margin:auto}
+.mast>div,.wordmark,.topTools,.boxHeading,.byline,.colophon,.turn,.pocket,.flip,dialog header{display:flex;align-items:center;justify-content:space-between}
+.mast>div{height:var(--top)}
+.wordmark{gap:12px}
+.wordmark strong{font:800 21px var(--serif);letter-spacing:.14em}
+.wordmark svg{width:34px;height:34px;color:var(--gold);transform:rotate(-18deg)}
+.wordmark span{border-left:1px solid #aac4af80;padding-left:18px;margin-left:8px;font-size:16px;letter-spacing:.11em}
+.topTools{gap:8px}
+.topTools button,.pocket button,dialog header button{min-height:44px;display:flex;align-items:center;justify-content:center;gap:.36em;padding:.3em .9em;font-size:15px;font-weight:600;border-radius:4px}
+.topTools button:hover,.topTools [aria-pressed=true]#practice,dialog header button:hover{background:#29534f}
+.topTools #notebook{border:1px solid #f7eec88a;color:#ffe3a3}
+.bodyBook{display:grid;grid-template-columns:clamp(228px,18vw,280px) minmax(0,1fr);gap:clamp(24px,2.4vw,40px)}
+.rail{position:sticky;top:var(--top);align-self:start;max-height:calc(100dvh - var(--top));overflow-y:auto;scrollbar-width:thin;padding:16px 12px 2rem 0;border-right:1px solid var(--rule)}
+nav h2{font:800 19px/1.42 var(--serif);letter-spacing:.06em;display:flex;align-items:center;gap:14px;padding:.48em .5em .5em}
+nav a+h2{border-top:1px solid var(--rule);margin-top:.38em;padding-top:.7em}
+nav i{font:620 .71em var(--sans);color:var(--wine)}
+nav a[data-to]{display:flex;align-items:baseline;gap:.9em;padding:clamp(6px,.98vh,11px) 12px;border-left:3px solid transparent;line-height:1.34;min-height:44px}
+nav a[data-to]:hover{background:#eff0e2}
+nav a[aria-current=page]{background:#e1eada;border-left-color:#1f6552}
+nav a span{font:italic 18px Georgia,serif;color:var(--wine)}
+nav a b,nav a small{display:block;font-size:16px}
+nav a small{margin-top:4px;font-size:13px;color:var(--faded)}
+.pocket{display:none}
+main{padding:clamp(18px,2vw,34px) 0 2.4em;min-width:0}
+.scene{position:relative;isolation:isolate;display:grid;align-items:center;min-height:clamp(224px,20vw,306px);background:#123e3b;color:#fffbe9;overflow:hidden;border-radius:3px}
+.sceneArt{position:absolute;right:0;top:0;bottom:0;width:63%;height:100%;z-index:0;overflow:hidden;cursor:zoom-in}
+.sceneArt img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 47%}
+.sceneArt:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#123e3b 0%,#123e3bc4 12%,#123e3b00 47%)}
+.sceneArt:focus-visible{outline-offset:-5px}
+.sceneArt span{display:flex;gap:.44em;align-items:center;position:absolute;right:1.36em;bottom:1.22em;padding:.56em .85em;font-size:14px;color:white;background:#0e3635de;line-height:1.2;border-radius:4px}
+.sceneArt:hover span{background:#0c3334}
+.heading{pointer-events:none;z-index:1;padding:clamp(24px,2.15vw,44px) clamp(28px,3.2vw,60px)}
+.heading p{letter-spacing:.11em;font-weight:670;font-size:.86rem;color:#ffda86}
+h1{font:800 clamp(28px,3vw,52px)/1.3 var(--serif);margin:.27em 0 .33em;letter-spacing:.03em;text-wrap:balance}
+.heading div{font-size:1rem;margin-left:-.45em;letter-spacing:.075em}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:clamp(30px,3.1vw,62px);padding:clamp(23px,2.2vw,40px) .56vw 2em}
+.station,.analysis{min-width:0}
+.station{font-size:clamp(15px,1.19vw,18px)}
+@media screen and (min-width:1040px){
+ .station{position:sticky;top:min(calc(var(--top) + 20px),calc(100dvh - var(--panelHeight,0px) - 18px))}
+}
+.boxHeading{align-items:baseline}
+.boxHeading>b{color:var(--wine);letter-spacing:.08em;font-size:.94em}
+.boxHeading>b:before{content:"";width:1.5em;height:2px;background:#b3502c;display:inline-block;vertical-align:middle;margin-right:.62em}
+.stageLink,.turn a,.reveal{display:inline-flex;align-items:center;gap:.4em;min-height:44px}
+.stageLink{color:#245d50;font-size:14px;padding-right:6px}
+.stageLink:hover,.turn a:hover,#journal a:hover{text-decoration:underline;text-underline-offset:.2em}
+.stageLink svg{transform:rotate(-40deg)}
+.leadQuestion{font:800 clamp(20px,1.61vw,26px)/1.55 var(--serif);margin:.1em 0 1em}
+.station .prop{padding:1.12em 1.24em}
+.station .prop .probeChoices button,.station .prop .propExtra{min-height:44px}
+.station .prop .probeChoices button{padding:.5em .36em;gap:.29em}
+.station .probeChoices.vertical button{gap:.78em;padding-left:.79em}
+.station .clueList li{padding:.69em .32em;grid-template-columns:3.25em 2.4em 4.38em 1fr}
+.station .letterBox article p{font-size:1em}
+.station .windowMeter{container-type:inline-size}
+.station .hoop small{text-align:right}
+.station .redMark span{margin-right:.34em}
+.station .courtEdge,.station .snapshot img{height:clamp(116px,13vw,218px)}
+.station .snapshot figcaption{min-height:0}
+.analysis{font-size:clamp(16px,1.27vw,19px);line-height:1.81;text-wrap:pretty}
+.byline{align-items:baseline;flex-wrap:wrap;gap:.16em .78em}
+.byline h2,.sideTag{font:800 clamp(24px,2.1vw,36px)/1.48 var(--serif)}
+.byline i{font:italic 1em/1.44 Georgia,var(--serif);color:#81522e}
+.definition{font-weight:650;line-height:1.82;padding:.56em 0 1em;border-bottom:1px solid var(--rule);margin-bottom:1.2em}
+.readerCase .teacherText h3{display:flex;align-items:baseline;flex-wrap:wrap;gap:.58em}
+.teacherText summary{line-height:1.55;padding-block:.48em}
+.teacherText details p{padding:.3em 0}
+.letterBox h3{margin:0}
+.readerCase .teacherText .boundary{padding:.87em 1.08em;border-left-width:3px;background:#f2ebdb;font-size:.96em}
+.teacherText h3 small{line-height:1.6}
+.teacherText .entryRef{font-size:.9em}
+.lock,.covered .reading{display:none}
+.covered .lock{display:block;padding-top:.52em}
+.lock p+p{margin-top:1.22em}
+.reveal{background:#125349;color:#fff7de;padding:.66em 1.06em;margin-top:.9em;border-radius:4px;font-weight:660}
+.reveal:hover{background:#0e423b}
+.record{margin:1.28em 0 0;border-top:1px solid var(--rule);padding-top:.23em}
+.record summary,.follow summary{font-weight:660;min-height:44px;line-height:1.6;padding:.66em 0;color:#185644}
+.follow small{font-size:.87em;margin-right:.85em;color:var(--wine)}
+.record summary:hover,.follow summary:hover{color:var(--wine)}
+.recordTip,.colophon{font-size:14px;color:#4c635a}
+.jot{margin-top:.81em}
+.jot label{display:block;font-size:.9em;color:var(--faded);font-weight:670}
+.jot textarea{display:block;width:100%;font:500 16px/1.6 var(--sans);resize:vertical;background:#fffef7;color:var(--ink);border:1px solid #7e9485;padding:.66em .83em;margin:.28em 0 .74em;border-radius:4px;min-height:5em}
+.jot textarea::placeholder{color:#5a6f65}
+.follow{border-top:1px solid var(--rule);margin-top:1.36em}
+.turn{border-block:1px solid var(--rule);padding:.46em .56vw;gap:.7em}
+.turn a{font-weight:680}
+.turn span svg,.flip button:first-child svg{transform:rotate(180deg)}
+.turn>a{text-align:right}
+.colophon{padding:.96em .56vw;flex-wrap:wrap;gap:.4em}
+body:has(dialog[open]){overflow:hidden}
+dialog{color:var(--ink);background:var(--paper);padding:0;width:min(680px,94vw);max-width:95vw;max-height:91dvh;border:0;border-radius:5px;overscroll-behavior:contain;box-shadow:0 12px 66px #0003}
+dialog::backdrop{background:#091e20c9}
+dialog header{position:sticky;top:0;z-index:2;padding:8px 14px 8px 24px;background:var(--ink);color:#fff9e8}
+dialog header h2{font-size:19px}
+dialog nav{padding:10px 18px 24px}
+#zoom{width:min(1240px,94vw)}
+#zoom img{display:block;width:100%;max-height:67dvh;object-fit:contain;background:#0b2f30}
+#zoom figcaption{padding:.8em 1.4em}
+.entries{padding:1em 1.42em 1.6em;font-size:16px}
+#journalRows{border-top:1px solid var(--rule);margin-top:1em;padding-top:1em;word-break:break-word}
+#journalRows>div{margin-bottom:1em}
+#journalRows p{white-space:pre-line}
+#journalRows a{color:#0f5c51;font-weight:670;display:inline-block;line-height:44px}
+@media screen and (min-width:1040px) and (max-width:1300px){
+ .bodyBook{grid-template-columns:205px minmax(0,1fr);gap:22px}
+ .rail{padding-right:8px}
+ .rail nav a[data-to]{gap:.59em;padding-inline:6px}
+ .rail nav a b{font-size:15px}
+ .rail nav a small{font-size:12px}
+ .split{gap:24px}
+ .station .prop{padding:1.05em .88em}
+ .station .prop .probeChoices:not(.vertical,.stations,.pluck) i{display:none}
+ .station .clueList li{grid-template-columns:3.2em 2.35em auto;gap:.08em .4em}
+ .station .clueList span:last-child{grid-column:3}
+}
+@media screen and (min-width:1040px) and (max-height:722px){
+ .rail{padding-top:10px}
+ .rail nav a[data-to]{padding-block:6px;min-height:41px;align-items:center}
+ .rail nav a small{display:none}
+}
+@media (max-width:1039px){
+ :root{--top:60px;--bar:54px}
+ .mast>div,.bodyBook{width:min(93%,760px)}
+ .wordmark{gap:9px}
+ .wordmark span{font-size:14px;letter-spacing:.04em;padding-left:12px;margin-left:2px}
+ .wordmark strong{font-size:19px}
+ .bodyBook{display:block}
+ .rail{display:none}
+ main{padding-top:0}
+ .pocket{display:flex;position:sticky;top:var(--top);z-index:8;background:var(--paper);height:var(--bar);border-bottom:1px solid var(--rule);margin-bottom:14px;gap:.35em}
+ .pocket button{padding:.26em .5em;font-size:15px}
+ .pocket #contents{padding-left:0}
+ .pocket .flip button{width:44px}
+ #current{font-weight:680;text-align:center;font-size:15px;line-height:1.34}
+ .heading{padding:28px}
+ h1{font-size:clamp(27px,4.4vw,38px)}
+ .split{grid-template-columns:100%;padding-top:20px;gap:28px}
+ .station,.analysis{font-size:17px}
+ .station .courtEdge,.station .snapshot img{height:clamp(128px,34vw,254px)}
+ .station .clueList li{grid-template-columns:3.25em 2.4em 4.6em 1fr}
+ .station .clueList span:last-child{grid-column:auto}
+ .byline h2,.sideTag{font-size:26px}
+}
+@media (max-width:719px){
+ .wordmark{display:grid;grid-template-columns:auto auto;gap:0 .4em}
+ .wordmark svg{grid-row:1/3}
+ .wordmark span{border:0;padding:0;margin:1px 0 0;line-height:1.22;font-size:11px;color:#e7efd9;letter-spacing:.04em}
+ .topTools{gap:1px}
+ .topTools button{font-size:14px;padding:.21em .64em}
+ .wordmark strong{letter-spacing:.06em;font-size:18px}
+ .wordmark svg{width:27px;height:27px}
+ .scene{min-height:205px}
+ .heading{padding:21px 18px}
+ .heading div{font-size:15px;letter-spacing:.03em;max-width:82%}
+ .heading p{font-size:14px}
+ .sceneArt{width:70%}
+ .sceneArt img{object-position:47% 50%}
+ .sceneArt:after{background:linear-gradient(90deg,#123e3b 0%,#123e3bba 28%,#123e3b18 80%),linear-gradient(0deg,#041e21b5,transparent 78%)}
+ .sceneArt span{right:10px;bottom:10px;font-size:13px}
+ .station .prop{padding:1.05em 1em}
+ .turn{font-size:15px}
+ .turn span{flex:none}
+ .turn a{gap:.22em}
+ .colophon{font-size:13px}
+}
+@media (max-width:480px){
+ :root{--top:54px;--bar:52px}
+ .wordmark{gap:0 5px}
+ .wordmark strong{font-size:17px}
+ #current{font-size:14px}
+ .heading h1{font-size:clamp(23px,6.35vw,28px);text-shadow:0 1px 6px #082728c7}
+ .scene{min-height:186px}
+ .heading{padding:18px 13px}
+ .heading div{font-size:14px;letter-spacing:0;max-width:77%}
+ .heading p{font-size:13px}
+ .sceneArt span{right:7px;bottom:9px;padding:.51em .62em}
+ .split{gap:22px;padding-inline:.26vw;padding-top:12px}
+ .station{font-size:15px}
+ .analysis{font-size:16px}
+ .station .prop{padding:1em .81em}
+ .station .clueList li{grid-template-columns:3.2em 2.35em auto;gap:.04em .4em}
+ .station .clueList span:last-child{grid-column:3}
+ .leadQuestion{font-size:20px;margin-bottom:.78em}
+ .byline h2,.sideTag{font-size:23px}
+ .topTools button{padding-inline:.48em}
+ .teacherText .entryRef{font-size:15px}
+}
+@media (max-width:366px) {
+ .wordmark svg{display:none}
+ .wordmark{display:block}.wordmark strong,.wordmark span{display:block}
+ .wordmark span{letter-spacing:0}
+ .wordmark strong{letter-spacing:0;font-size:16px}
+ .topTools button{padding-inline:5px;font-size:13px}
+ .station .prop{padding:.9em .71em}
+ .pocket button{gap:4px;font-size:14px}
+ .pocket .flip button{width:39px}
+ .stageLink{font-size:13px}
+ .turn a{font-size:14px}
+ .sceneArt span{right:6px;bottom:7px;font-size:12px}
+ .station .clueList li{padding-inline:.1em}
+}
+@media (max-height:495px) and (max-width:1039px){
+ .mast{position:relative}
+ .pocket{top:0}
+ :root{--top:0px;--bar:48px}
+ .mast>div{height:51px}
+}
+@media print{
+ @page{size:A4;margin:14mm}
+ :root{font-size:11pt}
+ body{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .mast,.rail,.pocket,.colophon,.stageLink,.propExtra,.record,.jot,.turn,.sceneArt span,dialog,.follow{display:none!important}
+ .bodyBook{width:100%;display:block}
+ main{padding:0}
+ .scene{min-height:135px}
+ .heading{padding:18px 24px}
+ .heading h1{font-size:21pt}
+ .split{display:block}
+ .station,.analysis{font-size:11pt}
+ .station{margin-bottom:1.2em;break-inside:avoid}
+ .station .prop{box-shadow:none;border:1px solid #abcab6}
+ .teacherText h3{break-after:avoid}
+ p,.teacherText details{break-inside:avoid}
+}
+
+
+.returnReport{display:flex;align-items:center;justify-content:space-between;gap:.6em;color:#124940;background:#f5e8c3;border-left:3px solid #b76b31;padding:.55em .85em;min-height:44px;margin-bottom:.5em;font-weight:650;font-size:15px}
+.returnReport svg{width:20px;height:20px;flex:none}
+.returnReport:hover,.returnReport:focus-visible{background:#f4d68f;color:#103e3b}
+.toReportMobile{display:none}
+@media screen and (max-width:1039px){.toReportMobile{display:flex;margin:.8em 0 0}}
+@media print{.returnReport{display:none}}
+</style><link rel="canonical" href="https://luyi210.github.io/wangchuan-campus/study/">
+<link rel="icon" type="image/svg+xml" href="../media/25080276615600cf03.svg">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="结合校园故事研读学生发展与学习心理案例。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="学生发展与学习心理 · 案例附录 · 九月之后">
+<meta property="og:description" content="结合校园故事研读学生发展与学习心理案例。">
+<meta property="og:url" content="https://luyi210.github.io/wangchuan-campus/study/">
+<meta property="og:image" content="https://luyi210.github.io/wangchuan-campus/media/1dbb3388741d673670.jpg">
+<link rel="stylesheet" href="../media/cef8b45790d80aaafc.css"></head>
+<body>
+<svg class="symbols" aria-hidden="true"><symbol id="ginkgo" viewBox="0 0 56 56"><path fill="currentColor" stroke="none" d="M27 54C29 33 20 27 5 23Q-1 19 5 16Q4 10 10 11Q9 6 16 7Q19 1 24 4L28 19 29 3Q36 1 38 6Q47 2 46 11Q53 10 51 16Q57 21 48 24Q30 27 29 54Z"/><path stroke="#a87433" stroke-width=".9" d="m28 43-8-22-9-6m17 28 8-22 9-7m-17 29 3-21 4-13m-7 34-2-17-6-16"/></symbol></svg>
+<a class="skip" href="#work">跳到当前案例</a>
+<header class="mast">
+  <div>
+    <div class="wordmark"><a class="webHome" aria-label="返回《九月之后》首页" title="返回首页" href="../"><svg aria-hidden="true" viewBox="0 0 56 56"><use href="#ginkgo"/></svg> <strong>九月之后</strong></a><span>学生发展与学习心理 · 案例附录</span></div>
+    <div class="topTools">
+      <button id="practice" aria-pressed="false" aria-label="先作答，隐藏解读">先作答</button>
+      <button id="motion" aria-pressed="true" aria-label="开关动效">动效开</button>
+      <button id="notebook">手记<span></span></button>
+    </div>
+  </div>
+</header>
+<div class="bodyBook">
+  <aside class="rail">
+    <a class="returnReport" href="../report/#complete-1" target="_blank" rel="noopener">打开完整汇报 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a>
+    <nav id="chapters" aria-label="十个案例"><h2><i>上篇</i>怎样学习</h2>
+  <a href="#case-1" data-to="1"><span>01</span><div><b>成就归因</b><small>小测后，去明德楼答疑</small></div></a><a href="#case-2" data-to="2"><span>02</span><div><b>反馈的层次</b><small>单摆实测与补测纠错</small></div></a><a href="#case-3" data-to="3"><span>03</span><div><b>自我效能感</b><small>林屿的四拍练习</small></div></a><a href="#case-4" data-to="4"><span>04</span><div><b>学习支架</b><small>第一天的出手时机</small></div></a><a href="#case-5" data-to="5"><span>05</span><div><b>自我调节学习</b><small>四份邀请，两小时</small></div></a><h2><i>下篇</i>怎样成长</h2>
+  <a href="#case-6" data-to="6"><span>06</span><div><b>情境期望—价值理论</b><small>做饮料、分拣与摆摊</small></div></a><a href="#case-7" data-to="7"><span>07</span><div><b>自我决定理论</b><small>暗房显影与第 328 张照片</small></div></a><a href="#case-8" data-to="8"><span>08</span><div><b>学校归属感</b><small>写在纸巾上的路</small></div></a><a href="#case-9" data-to="9"><span>09</span><div><b>元认知监控</b><small>四份证词，四条记录</small></div></a><a href="#case-10" data-to="10"><span>10</span><div><b>同一性发展</b><small>离校前的两站与一封信</small></div></a></nav>
+  </aside>
+  <main id="work" tabindex="-1">
+    <nav class="pocket" aria-label="切换案例">
+      <button id="contents" aria-label="打开案例目录"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg> 目录</button>
+      <div id="current"></div>
+      <div class="flip"><button id="earlier" aria-label="上一例"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></button><button id="later" aria-label="下一例"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></button></div>
+    </nav>
+    <a class="returnReport toReportMobile" href="../report/#complete-1" target="_blank" rel="noopener">打开完整汇报 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a>
+    <article class="readerCase learnPage" id="case-1" data-study="31" >
+    <header class="scene">
+      <button type="button" class="sceneArt" aria-label="放大《学霸失格》游戏画面"><img data-art="grade" alt="小测后，先把目光从右上角的分数移回那道错题。" width="960" height="540" loading="eager"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6m0 6v6h-6M3 15v6h6"/></svg> 实机图</span></button>
+      <div class="heading">
+        <p>01　/　怎样学习</p>
+        <h1 tabindex="-1">同样是 47 分，<br>下一步会一样吗？</h1>
+        <div>《学霸失格》</div>
+      </div>
+    </header>
+    <div class="split">
+      <div class="station">
+        <div class="boxHeading"><b>动手试一试</b><a class="stageLink" href="../report/#complete-10" title="跳到 48 页完整汇报" target="_blank" rel="noopener">主讲第 10 页 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a></div>
+        <p class="leadQuestion">你准备带着哪一句话去答疑？</p>
+        <div class="prop exam">
+    <div class="propTitle"><b>明德楼 101</b><small>概念补测前</small></div>
+    <div class="redMark"><div><span>第一次小测</span><b>47</b> 分</div><div>程远　93 分<br>错题　单摆周期</div></div>
+    <div class="probeChoices vertical"><button type="button" data-act="0" data-label="我天生学不好物理" aria-pressed="false"><i>A</i><span>我天生学不好物理</span></button><button type="button" data-act="1" data-label="我在第二次过线时就停了表" aria-pressed="false"><i>B</i><span>我在第二次过线时就停了表</span></button><button type="button" data-act="2" data-label="后排看不清过线方向" aria-pressed="false"><i>C</i><span>后排看不清过线方向</span></button></div>
+    <p class="observation" aria-live="polite" aria-atomic="true"></p></div>
+        <details class="record">
+          <summary>记下这次选择的理由</summary>
+          <div class="jot"><label for="before-1">我的第一反应</label><textarea id="before-1" autocomplete="off" spellcheck="false" data-key="before" rows="2" maxlength="1200" placeholder="我想……因为我刚才看到……"></textarea></div>
+          <p class="recordTip">只保留在当前网页内，切换案例不会丢失。关页前可导出文字。</p>
+        </details>
+      </div>
+      <div class="analysis">
+        <div class="lock">
+          <p class="sideTag">先替角色做一次决定</p>
+          <p>角色得了 47 分，室友程远得了 93 分。《学霸失格》让玩家配对概念、重做单摆实验，再做补测。这里把面对同一张卷子时的三种解释写成课堂台词。</p>
+          <p>试着把刚才的想法说给同伴听。换一个条件，你会改变判断吗？</p>
+          <button class="reveal">读心理学解读 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="reading">
+          <div class="byline"><h2>成就归因</h2><i>Weiner · 1985</i></div>
+          <p class="definition">解释一次失利时，人会考虑原因在自己还是环境、是否稳定、能否由自己控制。觉得原因会一直存在，可能降低下一次的成功预期。</p>
+          <div class="teacherText"><h3>游戏里发生了什么</h3><p>角色得了 47 分，室友程远得了 93 分。《学霸失格》让玩家配对概念、重做单摆实验，再做补测。这里把面对同一张卷子时的三种解释写成课堂台词。</p><h3>为什么这样设计</h3><p>韦纳把原因分成三个维度，分别是归因位置、稳定性和可控性。把“我”当作原因，和“我能控制原因”是两回事。把失败归给永远不变的能力，可能让人预期下次还会失败。具体到一次做法，就可以设计检验。外部条件也可能确实妨碍学习，教师要允许学生提出证据。</p>
+   <h3>请两位同学试一次</h3><p>请两位同学轮流当助教。第一轮只听“我不行”，第二轮听“我第二次过线就停了”。让助教各说下一句，比较哪句话给出了可操作的信息。</p><h3>听什么，记什么</h3><p>听解释里有没有可查的原因、求助对象和验证办法。例如请许之行只看自己停表的时机。</p>
+   <p class="boundary"><strong>解释到哪一步</strong>分数无法直接说明能力或努力程度。选了一句积极的话，也不足以推断学生平时的归因方式。</p>
+   <h3>换到高中生活</h3><p>英语听写错了半页。请说出一个你要核对的原因，以及下一次怎样验证。</p><div class="jot"><label for="after-1">换题后，我会这样做</label><textarea id="after-1" autocomplete="off" spellcheck="false" data-key="after" rows="2" maxlength="1200" placeholder="换一个真实场景，写下自己的做法和依据。"></textarea></div><details><summary>一种可能的回答</summary><p>我总在连读处漏词。请同桌先按正常语速念一句，我标出断开的地方，再和原文对照。</p></details>
+   <details class="crossRead"><summary>都说第二次就停了，老师还要问什么？</summary><p>“为什么这次没量准”让我们听见学生的解释。接着请他指给同伴看，哪一次过线才该停表。说清失误的原因以后，还需要知道下一步怎么改，才能再做一次。</p><a class="pairRef" href="#case-2">去看《学霸失格》 · 反馈的层次 →</a></details>
+   <h3>研究依据 <small>联网可打开原文或题录</small></h3><p class="entryRef"><strong>B. Weiner (1985).</strong> An attributional theory of achievement motivation and emotion. <cite>Psychological Review, 92(4), 548–573</cite>. <a href="https://eric.ed.gov/?id=EJ324684" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="查看 An attributional theory of achievement motivation and emotion 的原始文献，联网打开">DOI 10.1037/0033-295X.92.4.548 ↗</a></p></div>
+          <details class="follow"><summary><small>答辩追问</small>归因训练会不会把压力都推给学生？</summary><p>要给环境解释留下位置。先辨认能核对的因素，再区分自己能试的策略和学校可以提供的支持。</p></details>
+        </div>
+      </div>
+    </div>
+    <footer class="turn">
+      <span>01　/　10</span>
+      <a href="#case-2">下一例　反馈的层次 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a>
+    </footer>
+  </article><article class="readerCase learnPage" id="case-2" data-study="32" hidden>
+    <header class="scene">
+      <button type="button" class="sceneArt" aria-label="放大《学霸失格》游戏画面"><img data-art="day_lab" alt="明德楼 101 的秒表。看位置，也看摆球过线的方向。" width="960" height="540" loading="lazy"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6m0 6v6h-6M3 15v6h6"/></svg> 实机图</span></button>
+      <div class="heading">
+        <p>02　/　怎样学习</p>
+        <h1 tabindex="-1">只告诉我“错了”，<br>我该改哪一步？</h1>
+        <div>《学霸失格》</div>
+      </div>
+    </header>
+    <div class="split">
+      <div class="station">
+        <div class="boxHeading"><b>动手试一试</b><a class="stageLink" href="../report/#complete-12" title="跳到 48 页完整汇报" target="_blank" rel="noopener">主讲第 12 页 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a></div>
+        <p class="leadQuestion">如果从第 1 次开始计时，怎样量两个周期？</p>
+        <div class="prop chalk">
+    <div class="propTitle"><b>同向过线</b><small>课堂慢放</small></div>
+    <div id="swingGoal">从第 1 次开始，量两个周期</div>
+    <ol class="crossStrip" aria-label="七次经过中线"><li><em>1</em><b>→</b></li><li><em>2</em><b>←</b></li><li><em>3</em><b>→</b></li><li><em>4</em><b>←</b></li><li><em>5</em><b>→</b></li><li><em>6</em><b>←</b></li><li><em>7</em><b>→</b></li></ol>
+    <div class="bracket"><span></span></div>
+    <div class="probeChoices "><button type="button" data-act="0" data-label="看结果" aria-pressed="false"><i>A</i><span>看结果</span></button><button type="button" data-act="1" data-label="看方法" aria-pressed="false"><i>B</i><span>看方法</span></button><button type="button" data-act="2" data-label="自己核对" aria-pressed="false"><i>C</i><span>自己核对</span></button></div>
+    <p class="observation" aria-live="polite" aria-atomic="true"></p><button class="propExtra" data-tool="switch" data-assist>换成三圈</button></div>
+        <details class="record">
+          <summary>记下这次选择的理由</summary>
+          <div class="jot"><label for="before-2">我的第一反应</label><textarea id="before-2" autocomplete="off" spellcheck="false" data-key="before" rows="2" maxlength="1200" placeholder="我想……因为我刚才看到……"></textarea></div>
+          <p class="recordTip">只保留在当前网页内，切换案例不会丢失。关页前可导出文字。</p>
+        </details>
+      </div>
+      <div class="analysis">
+        <div class="lock">
+          <p class="sideTag">先替角色做一次决定</p>
+          <p>完整汇报第 11 页可先体验这个场景。在三维实验台上，第一回向右过线就按表。提前停下，屏幕会提示检查方向。再做补测，试着找出相隔两个周期的起止点，最后换成三圈。</p>
+          <p>试着把刚才的想法说给同伴听。换一个条件，你会改变判断吗？</p>
+          <button class="reveal">读心理学解读 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="reading">
+          <div class="byline"><h2>反馈的层次</h2><i>Hattie &amp; Timperley · 2007</i></div>
+          <p class="definition">反馈可以指向任务结果、解题过程和自我检查。目标越清楚，学生越容易把当前的差距变成下一次可执行的动作。</p>
+          <div class="teacherText"><h3>游戏里发生了什么</h3><p>完整汇报第 11 页可先体验这个场景。在三维实验台上，第一回向右过线就按表。提前停下，屏幕会提示检查方向。再做补测，试着找出相隔两个周期的起止点，最后换成三圈。</p><h3>为什么这样设计</h3><p>反馈要回答目标在哪里、目前偏在哪里、下一步怎么办。模型区分任务、过程、自我调节和针对个人的反馈。知道结果能判断正误，解释过程能换策略，自我调节层的反馈帮助学生自己发现偏差。只评价人“很聪明”，几乎没交代怎样改。</p>
+   <h3>请两位同学试一次</h3><p>先给出“测短了”，等一位同学说改法。再显示方向。最后遮住说明，改问测三圈从第 1 次应该停在哪一次，要求说出平均周期的算法。</p><h3>听什么，记什么</h3><p>学生能否自己数间隔，并解释起点和终点为什么都要向右。新题应选第 7 次，总时间除以 3。</p>
+   <p class="boundary"><strong>解释到哪一步</strong>这张图是等间隔的过线记录。找对编号只验证理解了一部分，实际操作的反应误差还需要秒表实测。</p>
+   <h3>换到高中生活</h3><p>从第 2 次向左过线开始，量两个周期，最早何时停？如果总时间是 4.2 秒，周期是多少？</p><div class="jot"><label for="after-2">换题后，我会这样做</label><textarea id="after-2" autocomplete="off" spellcheck="false" data-key="after" rows="2" maxlength="1200" placeholder="换一个真实场景，写下自己的做法和依据。"></textarea></div><details><summary>一种可能的回答</summary><p>第 6 次同样向左过线时停。两次完整往复共 4.2 秒，平均周期为 2.1 秒。</p></details>
+   <details class="crossRead"><summary>知道怎么改，为什么还不愿再试？</summary><p>学生可能已经知道要等到第五次，却仍认为这次考差证明自己没天分。可以先请他解释那张 47 分的卷子，再给同向过线的提示，分别记录他的解释和操作。</p><a class="pairRef" href="#case-1">去看《学霸失格》 · 成就归因 →</a></details>
+   <h3>研究依据 <small>联网可打开原文或题录</small></h3><p class="entryRef"><strong>J. Hattie &amp; H. Timperley (2007).</strong> The power of feedback. <cite>Review of Educational Research, 77(1), 81–112</cite>. <a href="https://assess.ucr.edu/sites/default/files/2019-02/hattietimperley_2007.pdf#page=23" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="查看 The power of feedback 的原始文献，联网打开">DOI 10.3102/003465430298487 ↗</a></p></div>
+          <details class="follow"><summary><small>答辩追问</small>记住第 5 个点就算学会了吗？</summary><p>换一个计时起点，或把两圈换成三圈。学生要自己找同向终点、解释总时间的除数，再去实验台操作。</p></details>
+        </div>
+      </div>
+    </div>
+    <footer class="turn">
+      <span><a href="#case-1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg> 上一例</a></span>
+      <a href="#case-3">下一例　自我效能感 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a>
+    </footer>
+  </article><article class="readerCase learnPage" id="case-3" data-study="33" hidden>
+    <header class="scene">
+      <button type="button" class="sceneArt" aria-label="放大《消失的第八小节》游戏画面"><img data-art="lessontrial" alt="同一段四拍可以先试玩、分拍练习，再进入正式演奏。" width="960" height="540" loading="lazy"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6m0 6v6h-6M3 15v6h6"/></svg> 实机图</span></button>
+      <div class="heading">
+        <p>03　/　怎样学习</p>
+        <h1 tabindex="-1">看懂他弹，<br>我就敢接吗？</h1>
+        <div>《消失的第八小节》</div>
+      </div>
+    </header>
+    <div class="split">
+      <div class="station">
+        <div class="boxHeading"><b>动手试一试</b><a class="stageLink" href="../report/#complete-15" title="跳到 48 页完整汇报" target="_blank" rel="noopener">主讲第 15 页 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a></div>
+        <p class="leadQuestion">如果撤去数字谱，你有多大把握再来一次？</p>
+        <div class="prop melody">
+    <div class="propTitle"><b>跟林屿学四拍</b><small>音序练习</small></div>
+    <div class="fretRoll"><div class="staffSong"><i aria-label="第 1 拍"></i><i aria-label="第 2 拍"></i><i aria-label="第 3 拍"></i><i aria-label="第 4 拍"></i></div></div>
+    <div class="probeChoices pluck"><button data-act="0" data-label="琴弦 1" aria-label="弹第 1 弦"><b>1</b><span>D</span></button><button data-act="1" data-label="琴弦 2" aria-label="弹第 2 弦"><b>2</b><span>F♯</span></button><button data-act="2" data-label="琴弦 3" aria-label="弹第 3 弦"><b>3</b><span>A</span></button><button data-act="3" data-label="琴弦 4" aria-label="弹第 4 弦"><b>4</b><span>C♯</span></button></div>
+    <p class="observation" aria-live="polite" aria-atomic="true"></p><div class="extraLine"><button class="propExtra" data-tool="hide" data-assist>遮谱重弹</button><button class="propExtra" data-tool="reset" data-assist>重来</button><button class="propExtra" data-tool="sound" data-assist>静音</button></div></div>
+        <details class="record">
+          <summary>记下这次选择的理由</summary>
+          <div class="jot"><label for="before-3">我的第一反应</label><textarea id="before-3" autocomplete="off" spellcheck="false" data-key="before" rows="2" maxlength="1200" placeholder="我想……因为我刚才看到……"></textarea></div>
+          <p class="recordTip">只保留在当前网页内，切换案例不会丢失。关页前可导出文字。</p>
+        </details>
+      </div>
+      <div class="analysis">
+        <div class="lock">
+          <p class="sideTag">先替角色做一次决定</p>
+          <p>完整汇报第 14 页可先体验这个场景。琴房里，林屿先弹四个音。四拍练习支持重听和分拍。这里沿用同一份琴谱，提供看谱、记谱和无提示复弹的短练习，不计故事成绩。</p>
+          <p>试着把刚才的想法说给同伴听。换一个条件，你会改变判断吗？</p>
+          <button class="reveal">读心理学解读 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="reading">
+          <div class="byline"><h2>自我效能感</h2><i>Bandura · 1977</i></div>
+          <p class="definition">自我效能感是对自己能否完成某项具体任务的判断。看别人做到提供示范，自己接住四拍又提供了不同的依据。</p>
+          <div class="teacherText"><h3>游戏里发生了什么</h3><p>完整汇报第 14 页可先体验这个场景。琴房里，林屿先弹四个音。四拍练习支持重听和分拍。这里沿用同一份琴谱，提供看谱、记谱和无提示复弹的短练习，不计故事成绩。</p><h3>为什么这样设计</h3><p>班杜拉讨论了亲身完成、观察他人、言语劝导以及身体感受等信息来源。看到同伴做成可以形成预期，亲自做成会给“我会不会”另一份证据。两者都不保证迁移到更难的演出。</p>
+   <h3>请两位同学试一次</h3><p>先请学生用手势报一次把握。看谱试弹，按“遮谱重弹”再试，再报一次把握。把“弹对几个音”和“下次有多大把握”写成两列。</p><h3>听什么，记什么</h3><p>听学生能否说出改变预期的依据，例如最后两音总会颠倒，拆开练过后才接得上。也接受把握没有变化的回答。</p>
+   <p class="boundary"><strong>解释到哪一步</strong>本页只核对音序，不测节奏。猜对一轮或自报很有把握，都不能单独证明正式演奏能力或整体自信提高。</p>
+   <h3>换到高中生活</h3><p>第一次要做一分钟英文介绍，哪一步成功经验会让你愿意在全班面前再试？</p><div class="jot"><label for="after-3">换题后，我会这样做</label><textarea id="after-3" autocomplete="off" spellcheck="false" data-key="after" rows="2" maxlength="1200" placeholder="换一个真实场景，写下自己的做法和依据。"></textarea></div><details><summary>一种可能的回答</summary><p>先看提纲讲给同桌听，再收起提纲讲出开头两句。我能独立接下去时，再申请上台。</p></details>
+   <details class="crossRead"><summary>撤掉琴谱和缩回绿区，各要看什么？</summary><p>遮谱后先问“有几成把握”，再听他能否独立弹出四个音。篮球场上则要看给过多少帮助、何时收回、收回后能否判断。前者追问学生的预期，后者追问教师怎样调整支持。</p><a class="pairRef" href="#case-4">去看《半场之约》 · 学习支架 →</a></details>
+   <h3>研究依据 <small>联网可打开原文或题录</small></h3><p class="entryRef"><strong>A. Bandura (1977).</strong> Self-efficacy: Toward a unifying theory of behavioral change. <cite>Psychological Review, 84(2), 191–215</cite>. <a href="https://pubmed.ncbi.nlm.nih.gov/847061/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="查看 Self-efficacy: Toward a unifying theory of behavioral change 的原始文献，联网打开">DOI 10.1037/0033-295X.84.2.191 ↗</a></p></div>
+          <details class="follow"><summary><small>答辩追问</small>怎样区分会弹和觉得自己会弹？</summary><p>用同一段目标，让学生先预估把握，再记录独立复弹表现。把握可能变了，表现也可能暂时不变。</p></details>
+        </div>
+      </div>
+    </div>
+    <footer class="turn">
+      <span><a href="#case-2"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg> 上一例</a></span>
+      <a href="#case-4">下一例　学习支架 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a>
+    </footer>
+  </article><article class="readerCase learnPage" id="case-4" data-study="34" hidden>
+    <header class="scene">
+      <button type="button" class="sceneArt" aria-label="放大《半场之约》游戏画面"><img data-art="courtShot" alt="在半场先配合传球，再等指针进入绿区出手。图里是传球阶段。" width="960" height="540" loading="lazy"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6m0 6v6h-6M3 15v6h6"/></svg> 实机图</span></button>
+      <div class="heading">
+        <p>04　/　怎样学习</p>
+        <h1 tabindex="-1">球终于进了，<br>可以收掉提示吗？</h1>
+        <div>《半场之约》</div>
+      </div>
+    </header>
+    <div class="split">
+      <div class="station">
+        <div class="boxHeading"><b>动手试一试</b><a class="stageLink" href="../report/#complete-13" title="跳到 48 页完整汇报" target="_blank" rel="noopener">主讲第 13 页 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a></div>
+        <p class="leadQuestion">你怎样区分“这球进了”和“学会了”？</p>
+        <div class="prop hoop">
+    <div class="courtEdge"><img data-art="courtShot" loading="lazy" alt="与程远在篮球场配合传球" width="640" height="360"><b>西区篮球场　/　投篮试练</b></div>
+    <div class="windowMeter" role="img" aria-label="投篮时机"><b></b><i></i></div>
+    <div class="probeChoices "><button type="button" data-act="0" data-label="原绿区" aria-pressed="false"><i>A</i><span>原绿区</span></button><button type="button" data-act="1" data-label="两次失手后" aria-pressed="false"><i>B</i><span>两次失手后</span></button><button type="button" data-act="2" data-label="独立试投" aria-pressed="false"><i>C</i><span>独立试投</span></button></div><p class="observation" aria-live="polite" aria-atomic="true"></p>
+    <div class="extraLine"><button class="propExtra" data-tool="try" data-assist>开始移动</button><button class="propExtra" data-tool="check" data-assist>判断</button><small>同一次出手，按游戏规则判断</small></div></div>
+        <details class="record">
+          <summary>记下这次选择的理由</summary>
+          <div class="jot"><label for="before-4">我的第一反应</label><textarea id="before-4" autocomplete="off" spellcheck="false" data-key="before" rows="2" maxlength="1200" placeholder="我想……因为我刚才看到……"></textarea></div>
+          <p class="recordTip">只保留在当前网页内，切换案例不会丢失。关页前可导出文字。</p>
+        </details>
+      </div>
+      <div class="analysis">
+        <div class="lock">
+          <p class="sideTag">先替角色做一次决定</p>
+          <p>《半场之约》的第一轮投篮可以主动慢放，失手后命中区会变宽。下方用游戏的判定函数模拟同一次出手，保持出手位置不变，比较帮助条件。</p>
+          <p>试着把刚才的想法说给同伴听。换一个条件，你会改变判断吗？</p>
+          <button class="reveal">读心理学解读 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="reading">
+          <div class="byline"><h2>学习支架</h2><i>van de Pol 等 · 2010</i></div>
+          <p class="definition">支架随学习者当下的困难调整。等学生能自己判断，再逐步减少帮助，把控制权交还给学生。</p>
+          <div class="teacherText"><h3>游戏里发生了什么</h3><p>《半场之约》的第一轮投篮可以主动慢放，失手后命中区会变宽。下方用游戏的判定函数模拟同一次出手，保持出手位置不变，比较帮助条件。</p><h3>为什么这样设计</h3><p>研究者把按需要调整、逐渐撤除、转移责任看作支架的关键特征。游戏已经实现慢速和容错，后两步由课堂补上。教师先看错误出在时机还是规则理解，再决定提供什么提示。</p>
+   <h3>请两位同学试一次</h3><p>请听众先看同一个标记为什么会从区外变到区内。再回到原判定区，给学生一次独立的出手机会。请他用自己的话讲清在观察什么。</p><h3>听什么，记什么</h3><p>撤掉慢速和放宽条件后，能否解释何时出手，并在几次新尝试里调整。记录需要哪种帮助，而非只记进球数。</p>
+   <p class="boundary"><strong>解释到哪一步</strong>判定区变宽会直接改变结果。独立复测是这次答辩增加的课堂操作，游戏本身没有自动诊断学生能力。</p>
+   <h3>换到高中生活</h3><p>同学会照着完整范例解题。你准备先拿掉哪一处提示，怎样判断要不要补回来？</p><div class="jot"><label for="after-4">换题后，我会这样做</label><textarea id="after-4" autocomplete="off" spellcheck="false" data-key="after" rows="2" maxlength="1200" placeholder="换一个真实场景，写下自己的做法和依据。"></textarea></div><details><summary>一种可能的回答</summary><p>只留受力图，先让他自己列式。若漏掉一个力就请他检查接触面，能独立列式后再撤图。</p></details>
+   <details class="crossRead"><summary>同样进一球，两个人的把握会一样吗？</summary><p>一人知道判定区变宽了，另一人以为自己的动作更准了。请两人各自预测下一次能否在标准条件下投进，再独立试一次。把预测和结果分开记录，才能看见两种不同的判断。</p><a class="pairRef" href="#case-3">去看《消失的第八小节》 · 自我效能感 →</a></details>
+   <h3>研究依据 <small>联网可打开原文或题录</small></h3><p class="entryRef"><strong>J. van de Pol, M. Volman &amp; J. Beishuizen (2010).</strong> Scaffolding in teacher–student interaction: A decade of research. <cite>Educational Psychology Review, 22, 271–296</cite>. <a href="https://doi.org/10.1007/s10648-010-9127-6" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="查看 Scaffolding in teacher–student interaction: A decade of research 的原始文献，联网打开">DOI 10.1007/s10648-010-9127-6 ↗</a></p></div>
+          <details class="follow"><summary><small>答辩追问</small>给绿区放宽，怎么避免只让人过关？</summary><p>先固定出手位置看帮助怎样改变结果，再把条件调回标准。请学生独立试几次，讲出判断时机的依据。</p></details>
+        </div>
+      </div>
+    </div>
+    <footer class="turn">
+      <span><a href="#case-3"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg> 上一例</a></span>
+      <a href="#case-5">下一例　自我调节学习 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a>
+    </footer>
+  </article><article class="readerCase learnPage" id="case-5" data-study="35" hidden>
+    <header class="scene">
+      <button type="button" class="sceneArt" aria-label="放大《周三的空课》游戏画面"><img data-art="weekShift" alt="第一项活动结束后，游戏给玩家一次重新考虑目标的机会。" width="960" height="540" loading="lazy"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6m0 6v6h-6M3 15v6h6"/></svg> 实机图</span></button>
+      <div class="heading">
+        <p>05　/　怎样学习</p>
+        <h1 tabindex="-1">第一小时过去了，<br>还按原计划走吗？</h1>
+        <div>《周三的空课》</div>
+      </div>
+    </header>
+    <div class="split">
+      <div class="station">
+        <div class="boxHeading"><b>动手试一试</b><a class="stageLink" href="../report/#complete-22" title="跳到 48 页完整汇报" target="_blank" rel="noopener">主讲第 22 页 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a></div>
+        <p class="leadQuestion">哪一条新信息，让你愿意改动第二小时？</p>
+        <div class="prop agenda">
+    <div class="propTitle"><b>周三 · 课表之外</b><small>课堂重排</small></div>
+    <dl class="miniWeek"><div><dt>16:00</dt><dd></dd></div><div><dt>17:00</dt><dd></dd></div><div><dt>未赴约</dt><dd></dd></div></dl>
+    <p class="rowAsk">第二小时，你想换成哪一项？</p><div class="probeChoices "><button type="button" data-act="0" data-label="答疑" aria-pressed="false"><i>A</i><span>答疑</span></button><button type="button" data-act="1" data-label="球约" aria-pressed="false"><i>B</i><span>球约</span></button><button type="button" data-act="2" data-label="排练" aria-pressed="false"><i>C</i><span>排练</span></button></div><p class="observation" aria-live="polite" aria-atomic="true"></p></div>
+        <details class="record">
+          <summary>记下这次选择的理由</summary>
+          <div class="jot"><label for="before-5">我的第一反应</label><textarea id="before-5" autocomplete="off" spellcheck="false" data-key="before" rows="2" maxlength="1200" placeholder="我想……因为我刚才看到……"></textarea></div>
+          <p class="recordTip">只保留在当前网页内，切换案例不会丢失。关页前可导出文字。</p>
+        </details>
+      </div>
+      <div class="analysis">
+        <div class="lock">
+          <p class="sideTag">先替角色做一次决定</p>
+          <p>完整汇报第 21 页可先体验这个场景。游戏让玩家在答疑、球约、试排练和替班之间安排两小时。先定一个愿望，做完一项可以重排目标，周四再从拿到的两样资源中选开场。沿用课表里排好的第一小时，比较第二小时的三种安排。单独打开专题时，第一小时默认在驿站替班。</p>
+          <p>试着把刚才的想法说给同伴听。换一个条件，你会改变判断吗？</p>
+          <button class="reveal">读心理学解读 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="reading">
+          <div class="byline"><h2>自我调节学习</h2><i>Zimmerman · 2002</i></div>
+          <p class="definition">自我调节是一个循环。先定目标和策略，执行中监测进度，事后评价结果，再把经验带到下一轮计划。</p>
+          <div class="teacherText"><h3>游戏里发生了什么</h3><p>完整汇报第 21 页可先体验这个场景。游戏让玩家在答疑、球约、试排练和替班之间安排两小时。先定一个愿望，做完一项可以重排目标，周四再从拿到的两样资源中选开场。沿用课表里排好的第一小时，比较第二小时的三种安排。单独打开专题时，第一小时默认在驿站替班。</p><h3>为什么这样设计</h3><p>齐默曼区分前瞻、表现和自我反思。选一件事只是起点。学生说出原来的目标、执行中发现的差距、下次准备怎样调整，才让这一循环可观察。时间管理是其中一个载体。</p>
+   <h3>请两位同学试一次</h3><p>让同学先说想保住什么，再报出第一小时拿到的资源。替换第二小时，保留两张课表比较。请他说出改动前后的理由，允许坚持原计划。</p><h3>听什么，记什么</h3><p>回答里能否听到“我原想……做完发现……所以下次……”三步。若只是照着得分提示换选项，还需要追问。</p>
+   <p class="boundary"><strong>解释到哪一步</strong>本页假设两项挑战都已完成。不同安排可服务不同目标。改选次数无法代表调节能力，课堂比较也不会改写原来的四年手记。</p>
+   <h3>换到高中生活</h3><p>离小组报告还有两小时。你已经查到资料，却还没向同伴讲过一次。第二小时怎么安排？</p><div class="jot"><label for="after-5">换题后，我会这样做</label><textarea id="after-5" autocomplete="off" spellcheck="false" data-key="after" rows="2" maxlength="1200" placeholder="换一个真实场景，写下自己的做法和依据。"></textarea></div><details><summary>一种可能的回答</summary><p>我想让同伴听懂图表。第一轮发现他读反了横轴，下一小时先请他复述，再决定要不要补图例。</p></details>
+   <details class="crossRead"><summary>课表完全一样，调节过程也一样吗？</summary><p>一人原来就想赚到打印费，另一人先想排练，发现经费不足才去驿站。先问各自看重什么，再问他们何时改变计划、依据是什么。用同一张课表可以讨论两类不同的问题。</p><a class="pairRef" href="#case-6">去看《余额仅剩 37 元》 · 情境期望—价值理论 →</a></details>
+   <h3>研究依据 <small>联网可打开原文或题录</small></h3><p class="entryRef"><strong>B. J. Zimmerman (2002).</strong> Becoming a self-regulated learner: An overview. <cite>Theory Into Practice, 41(2), 64–70</cite>. <a href="https://doi.org/10.1207/S15430421TIP4102_2" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="查看 Becoming a self-regulated learner: An overview 的原始文献，联网打开">DOI 10.1207/S15430421TIP4102_2 ↗</a></p></div>
+          <details class="follow"><summary><small>答辩追问</small>排课和自我调节之间还差什么？</summary><p>至少要能说出起初的目标、执行中看见的新信息和下一轮打算。相同课表可能对应不同的调节过程。</p></details>
+        </div>
+      </div>
+    </div>
+    <footer class="turn">
+      <span><a href="#case-4"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg> 上一例</a></span>
+      <a href="#case-6">下一例　情境期望—价值理论 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a>
+    </footer>
+  </article><article class="readerCase learnPage" id="case-6" data-study="36" hidden>
+    <header class="scene">
+      <button type="button" class="sceneArt" aria-label="放大《余额仅剩 37 元》游戏画面"><img data-art="day_doors" alt="松园驿站。四件包裹交班时已经三点，错过合影仍能赶上画展。" width="960" height="540" loading="lazy"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6m0 6v6h-6M3 15v6h6"/></svg> 实机图</span></button>
+      <div class="heading">
+        <p>06　/　怎样成长</p>
+        <h1 tabindex="-1">多挣 6 元，<br>值得晚走两小时吗？</h1>
+        <div>《余额仅剩 37 元》</div>
+      </div>
+    </header>
+    <div class="split">
+      <div class="station">
+        <div class="boxHeading"><b>动手试一试</b><a class="stageLink" href="../report/#complete-26" title="跳到 48 页完整汇报" target="_blank" rel="noopener">主讲第 26 页 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a></div>
+        <p class="leadQuestion">如果你已经答应参加合影，排序会变吗？</p>
+        <div class="prop payslip">
+    <div class="propTitle"><b>当日工单</b><small>三份工作，任选一份</small></div>
+    <div class="probeChoices "><button type="button" data-act="0" data-label="咖啡角" aria-pressed="false"><i>A</i><span>咖啡角</span></button><button type="button" data-act="1" data-label="驿站" aria-pressed="false"><i>B</i><span>驿站</span></button><button type="button" data-act="2" data-label="旧物摊" aria-pressed="false"><i>C</i><span>旧物摊</span></button></div>
+    <div class="shiftStub"><div><small>收工</small><b></b></div><div><small>任务</small><strong></strong></div><div><small>工钱</small><b></b></div></div>
+    <div class="shiftStops"><div>14:20　班级合影<b></b></div><div>15:20　画展最后入场<b></b></div></div>
+    <p class="observation" aria-live="polite" aria-atomic="true"></p></div>
+        <details class="record">
+          <summary>记下这次选择的理由</summary>
+          <div class="jot"><label for="before-6">我的第一反应</label><textarea id="before-6" autocomplete="off" spellcheck="false" data-key="before" rows="2" maxlength="1200" placeholder="我想……因为我刚才看到……"></textarea></div>
+          <p class="recordTip">只保留在当前网页内，切换案例不会丢失。关页前可导出文字。</p>
+        </details>
+      </div>
+      <div class="analysis">
+        <div class="lock">
+          <p class="sideTag">先替角色做一次决定</p>
+          <p>亲手调三杯饮料、核对四个柜号，或给旧物找买家。咖啡角挣 18 元、16:05 收工。驿站 15 元、15:00。旧物摊 12 元、14:00。合影在 14:20，画展 15:20 停止入场。</p>
+          <p>试着把刚才的想法说给同伴听。换一个条件，你会改变判断吗？</p>
+          <button class="reveal">读心理学解读 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="reading">
+          <div class="byline"><h2>情境期望—价值理论</h2><i>Eccles &amp; Wigfield · 2020</i></div>
+          <p class="definition">做选择时，人会估计自己能不能完成、完成它有多重要，也会考虑投入和放弃的机会。同一份工作对不同人的价值可能不同。</p>
+          <div class="teacherText"><h3>游戏里发生了什么</h3><p>亲手调三杯饮料、核对四个柜号，或给旧物找买家。咖啡角挣 18 元、16:05 收工。驿站 15 元、15:00。旧物摊 12 元、14:00。合影在 14:20，画展 15:20 停止入场。</p><h3>为什么这样设计</h3><p>成功期望指“我估计自己做得怎样”。主观价值可能来自乐趣、身份认同和实际用途，成本包含投入、担忧和放掉的其他机会。这里的工资和截止时间由程序计算，把握与重要程度要问学生本人。</p>
+   <h3>请两位同学试一次</h3><p>第一轮替急着付材料费的同学选。第二轮换成答应替全班掌镜的人。每个人都先说最熟悉哪项任务，再把一项得失说清。两轮保持工作规则不变。</p><h3>听什么，记什么</h3><p>学生能否同时谈把握、看重的结果和至少一个机会成本。“我更会分拣，也想赶画展，愿意少拿三元”是一个可讨论的理由。</p>
+   <p class="boundary"><strong>解释到哪一步</strong>画展来得及去，仍须亲自选择参加。不能从工资倒推出学生的动机，也不要求同学披露家庭经济情况。</p>
+   <h3>换到高中生活</h3><p>社团招新和补习同一晚。说出你对两项活动的把握、各自价值，以及选一项会失去什么。</p><div class="jot"><label for="after-6">换题后，我会这样做</label><textarea id="after-6" autocomplete="off" spellcheck="false" data-key="after" rows="2" maxlength="1200" placeholder="换一个真实场景，写下自己的做法和依据。"></textarea></div><details><summary>一种可能的回答</summary><p>我能独立看完这章例题，但不确定能否独自进社团。想先和组员见面，就得接受晚些才能问老师。</p></details>
+   <details class="crossRead"><summary>想留出看展的时间，后来真做到了吗？</summary><p>请角色先解释为什么愿意少赚三元。再把时间拨到 15:00，距离最后入场还有二十分钟。请学生说出此刻要核对什么，赶不上又怎样改计划。前一问看价值和成本，后一问看执行与调整。</p><a class="pairRef" href="#case-5">去看《周三的空课》 · 自我调节学习 →</a></details>
+   <h3>研究依据 <small>联网可打开原文或题录</small></h3><p class="entryRef"><strong>J. S. Eccles &amp; A. Wigfield (2020).</strong> From expectancy-value theory to situated expectancy-value theory: A developmental, social cognitive, and sociocultural perspective on motivation. <cite>Contemporary Educational Psychology, 61, 101859</cite>. <a href="https://doi.org/10.1016/j.cedpsych.2020.101859" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="查看 From expectancy-value theory to situated expectancy-value theory: A developmental, social cognitive, and sociocultural perspective on motivation 的原始文献，联网打开">DOI 10.1016/j.cedpsych.2020.101859 ↗</a></p></div>
+          <details class="follow"><summary><small>答辩追问</small>为什么不比较哪一份工作最划算？</summary><p>工资和截止时间是共同约束。做成的把握、想保住的机会和主观成本因人而异。先固定规则，再换目标。</p></details>
+        </div>
+      </div>
+    </div>
+    <footer class="turn">
+      <span><a href="#case-5"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg> 上一例</a></span>
+      <a href="#case-7">下一例　自我决定理论 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a>
+    </footer>
+  </article><article class="readerCase learnPage" id="case-7" data-study="37" hidden>
+    <header class="scene">
+      <button type="button" class="sceneArt" aria-label="放大《合照里少了一个人》游戏画面"><img data-art="camera" alt="镜湖摄影展。是否展出、由谁掌镜，和能否调好曝光是不同的问题。" width="960" height="540" loading="lazy"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6m0 6v6h-6M3 15v6h6"/></svg> 实机图</span></button>
+      <div class="heading">
+        <p>07　/　怎样成长</p>
+        <h1 tabindex="-1">第 328 张照片，<br>由谁决定？</h1>
+        <div>《合照里少了一个人》</div>
+      </div>
+    </header>
+    <div class="split">
+      <div class="station">
+        <div class="boxHeading"><b>动手试一试</b><a class="stageLink" href="../report/#complete-28" title="跳到 48 页完整汇报" target="_blank" rel="noopener">主讲第 28 页 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a></div>
+        <p class="leadQuestion">如果夏芃愿意掌镜，却不想入镜，你怎么邀请她？</p>
+        <div class="prop snapshot">
+    <figure><img data-art="camera" loading="lazy" alt="摄影师夏芃的镜湖摄影展" width="640" height="360"><figcaption>“你要展的那一张，可以先让我看吗？”</figcaption></figure>
+    <div class="probeChoices "><button type="button" data-act="0" data-label="私人相册" aria-pressed="false"><i>A</i><span>私人相册</span></button><button type="button" data-act="1" data-label="合影参展" aria-pressed="false"><i>B</i><span>合影参展</span></button><button type="button" data-act="2" data-label="她拍镜湖" aria-pressed="false"><i>C</i><span>她拍镜湖</span></button></div><p class="observation" aria-live="polite" aria-atomic="true"></p></div>
+        <details class="record">
+          <summary>记下这次选择的理由</summary>
+          <div class="jot"><label for="before-7">我的第一反应</label><textarea id="before-7" autocomplete="off" spellcheck="false" data-key="before" rows="2" maxlength="1200" placeholder="我想……因为我刚才看到……"></textarea></div>
+          <p class="recordTip">只保留在当前网页内，切换案例不会丢失。关页前可导出文字。</p>
+        </details>
+      </div>
+      <div class="analysis">
+        <div class="lock">
+          <p class="sideTag">先替角色做一次决定</p>
+          <p>夏芃替大家拍了 327 张照片。玩家拼样片、调曝光、按住显影，随后在私人相册、三人参展和由她掌镜拍湖之间选择。结局由具体约定决定。</p>
+          <p>试着把刚才的想法说给同伴听。换一个条件，你会改变判断吗？</p>
+          <button class="reveal">读心理学解读 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="reading">
+          <div class="byline"><h2>自我决定理论</h2><i>Ryan &amp; Deci · 2000</i></div>
+          <p class="definition">自主感关乎我是否认同自己的行动，胜任感关乎我能否有效完成它，关系需要关乎我能否与人相连。三个需要可以同时存在。</p>
+          <div class="teacherText"><h3>游戏里发生了什么</h3><p>夏芃替大家拍了 327 张照片。玩家拼样片、调曝光、按住显影，随后在私人相册、三人参展和由她掌镜拍湖之间选择。结局由具体约定决定。</p><h3>为什么这样设计</h3><p>选择按钮的数量无法直接说明自主。关键在于能否理解、认同并表达自己的意愿。曝光反馈可以让人体验胜任，商量用途可以支持关系。请把玩家的操作体验与故事人物的感受分开。</p>
+   <h3>请两位同学试一次</h3><p>先让一位同学替摄影师发言，另一位扮演邀请人。先问用途和意愿，再按快门。保持选择相同，把邀请从“大家都上了”改成“你想怎么参加”，听同学如何描述差别。</p><h3>听什么，记什么</h3><p>有没有征询对方、给出拒绝或替代的余地，同时谈到共同活动？也可以问操作者在哪一步感到自己更会使用相机。</p>
+   <p class="boundary"><strong>解释到哪一步</strong>同意合影、愿意掌镜和愿意公开作品是不同的约定。界面中的同意情节不足以证明现实中的自主感提高。</p>
+   <h3>换到高中生活</h3><p>小组要公开展示作品，有同学不愿露脸。怎样让他保留参与感和决定权？</p><div class="jot"><label for="after-7">换题后，我会这样做</label><textarea id="after-7" autocomplete="off" spellcheck="false" data-key="after" rows="2" maxlength="1200" placeholder="换一个真实场景，写下自己的做法和依据。"></textarea></div><details><summary>一种可能的回答</summary><p>请他选配音、摄影或台前介绍，先一起看样片。参加拍摄和同意发布分开确认。</p></details>
+   <details class="crossRead"><summary>愿意帮忙拍照，就一定觉得自己是班里的一员吗？</summary><p>夏芃可能喜欢掌镜，也可能仍然觉得自己被留在合影之外。先问她是否能自己决定参与方式，再请她描述同伴怎样回应、有没有感到被接纳。两件事需要分别听她说。</p><a class="pairRef" href="#case-8">去看《第一顿饭与大二迎新》 · 学校归属感 →</a></details>
+   <h3>研究依据 <small>联网可打开原文或题录</small></h3><p class="entryRef"><strong>R. M. Ryan &amp; E. L. Deci (2000).</strong> Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. <cite>American Psychologist, 55(1), 68–78</cite>. <a href="https://pubmed.ncbi.nlm.nih.gov/11392867/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="查看 Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being 的原始文献，联网打开">DOI 10.1037/0003-066X.55.1.68 ↗</a></p></div>
+          <details class="follow"><summary><small>答辩追问</small>有三个选项就能支持自主吗？</summary><p>还要看角色能否认同选择、表达意愿和拒绝。比较同一张参展照在两种邀请方式下的感受。</p></details>
+        </div>
+      </div>
+    </div>
+    <footer class="turn">
+      <span><a href="#case-6"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg> 上一例</a></span>
+      <a href="#case-8">下一例　学校归属感 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a>
+    </footer>
+  </article><article class="readerCase learnPage" id="case-8" data-study="38" hidden>
+    <header class="scene">
+      <button type="button" class="sceneArt" aria-label="放大《第一顿饭与大二迎新》游戏画面"><img data-art="taste" alt="第一食堂里，程远说起突然没人催促的不安。三种回应都能把故事带到明天。" width="960" height="540" loading="lazy"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6m0 6v6h-6M3 15v6h6"/></svg> 实机图</span></button>
+      <div class="heading">
+        <p>08　/　怎样成长</p>
+        <h1 tabindex="-1">没说出心事，<br>也能被接住吗？</h1>
+        <div>《第一顿饭与大二迎新》</div>
+      </div>
+    </header>
+    <div class="split">
+      <div class="station">
+        <div class="boxHeading"><b>动手试一试</b><a class="stageLink" href="../report/#complete-19" title="跳到 48 页完整汇报" target="_blank" rel="noopener">主讲第 19 页 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a></div>
+        <p class="leadQuestion">换成你是小满，你更愿意接受哪种帮助？</p>
+        <div class="prop messenger">
+    <div class="propTitle"><b>第一食堂</b><small>入学第一晚</small></div>
+    <div class="probeChoices "><button type="button" data-act="0" data-label="我也怕" aria-pressed="false"><i>A</i><span>我也怕</span></button><button type="button" data-act="1" data-label="画路线" aria-pressed="false"><i>B</i><span>画路线</span></button><button type="button" data-act="2" data-label="安静吃完" aria-pressed="false"><i>C</i><span>安静吃完</span></button></div>
+    <div class="replyPair"><div><img data-art="hall" loading="lazy" alt="程远" width="640" height="360"><div><small>程远　·　当晚</small><p></p></div></div>
+    <div><span>大二</span><div><small>带小满去</small><p></p></div></div></div>
+    <p class="observation" aria-live="polite" aria-atomic="true"></p></div>
+        <details class="record">
+          <summary>记下这次选择的理由</summary>
+          <div class="jot"><label for="before-8">我的第一反应</label><textarea id="before-8" autocomplete="off" spellcheck="false" data-key="before" rows="2" maxlength="1200" placeholder="我想……因为我刚才看到……"></textarea></div>
+          <p class="recordTip">只保留在当前网页内，切换案例不会丢失。关页前可导出文字。</p>
+        </details>
+      </div>
+      <div class="analysis">
+        <div class="lock">
+          <p class="sideTag">先替角色做一次决定</p>
+          <p>序章里程远说自己有些慌。玩家可以说自己也怕、一起写路线，或安静吃完。次日消息不同。大二若把第一晚的经历带去迎新，带小满去的地点也会不同。</p>
+          <p>试着把刚才的想法说给同伴听。换一个条件，你会改变判断吗？</p>
+          <button class="reveal">读心理学解读 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="reading">
+          <div class="byline"><h2>学校归属感</h2><i>Goodenow · 1993</i></div>
+          <p class="definition">学校归属感关乎学生是否觉得自己被接纳、受尊重、有人支持。安排一个同伴只是条件，互动带给当事人的感受还要听他自己说。</p>
+          <div class="teacherText"><h3>游戏里发生了什么</h3><p>序章里程远说自己有些慌。玩家可以说自己也怕、一起写路线，或安静吃完。次日消息不同。大二若把第一晚的经历带去迎新，带小满去的地点也会不同。</p><h3>为什么这样设计</h3><p>理解归属感要从当事人的感受出发。这段故事把可以感受到的支持具体化为一句回应、一个地点和一次可拒绝的邀请。先经历被帮助，再站到接新生的一侧，能让学生比较施助者和受助者的视角。</p>
+   <h3>请两位同学试一次</h3><p>请一位同学替程远回消息，另一位替小满说“我现在想不想接受”。再换角色。允许使用第三人称，不要求披露自己的孤独经历。</p><h3>听什么，记什么</h3><p>学生能否指出哪句回应让人觉得有位置，也能提出另一种不强迫倾诉的陪伴方式？记下他们的原话。</p>
+   <p class="boundary"><strong>解释到哪一步</strong>日记和来信是预设剧情。它们证明前后有联系，不能充当学生归属感的测量。原研究讨论在校青少年，本演示未施测量表。</p>
+   <h3>换到高中生活</h3><p>转学生在小组活动中一直没开口。请写一句他可以接受，也可以拒绝的邀请。</p><div class="jot"><label for="after-8">换题后，我会这样做</label><textarea id="after-8" autocomplete="off" spellcheck="false" data-key="after" rows="2" maxlength="1200" placeholder="换一个真实场景，写下自己的做法和依据。"></textarea></div><details><summary>一种可能的回答</summary><p>我们在做地图。你想一起找路、帮忙看图，还是先在旁边听一会儿？</p></details>
+   <details class="crossRead"><summary>欢迎新同学时，替她安排好一切会怎样？</summary><p>试着说两句话。“我带你去明德楼”和“要我陪你，还是把路线发给你？”都表达了关心。请小满谈谈是否感到有人支持，再问她能不能选自己愿意的方式。</p><a class="pairRef" href="#case-7">去看《合照里少了一个人》 · 自我决定理论 →</a></details>
+   <h3>研究依据 <small>联网可打开原文或题录</small></h3><p class="entryRef"><strong>C. Goodenow (1993).</strong> The psychological sense of school membership among adolescents: Scale development and educational correlates. <cite>Psychology in the Schools, 30(1), 79–90</cite>. <a href="https://onlinelibrary.wiley.com/doi/10.1002/1520-6807%28199301%2930%3A1%3C79%3A%3AAID-PITS2310300113%3E3.0.CO%3B2-X" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="查看 The psychological sense of school membership among adolescents: Scale development and educational correlates 的原始文献，联网打开">DOI 10.1002/1520-6807(199301)30:1&lt;79::AID-PITS2310300113&gt;3.0.CO;2-X ↗</a></p></div>
+          <details class="follow"><summary><small>答辩追问</small>怎么知道学生归属感增强了？</summary><p>目前不知道。先听学生如何理解同伴回应，后续若研究归属感，还需要适合目标群体的测量和持续观察。</p></details>
+        </div>
+      </div>
+    </div>
+    <footer class="turn">
+      <span><a href="#case-7"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg> 上一例</a></span>
+      <a href="#case-9">下一例　元认知监控 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a>
+    </footer>
+  </article><article class="readerCase learnPage" id="case-9" data-study="39" hidden>
+    <header class="scene">
+      <button type="button" class="sceneArt" aria-label="放大《谁动了毕业设计》游戏画面"><img data-art="day_found" alt="调查共享盘的记录。给四份证词连线之后，还要判断现有材料能证明什么。" width="960" height="540" loading="lazy"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6m0 6v6h-6M3 15v6h6"/></svg> 实机图</span></button>
+      <div class="heading">
+        <p>09　/　怎样成长</p>
+        <h1 tabindex="-1">我有多确定，<br>撤回键是谁按的？</h1>
+        <div>《谁动了毕业设计》</div>
+      </div>
+    </header>
+    <div class="split">
+      <div class="station">
+        <div class="boxHeading"><b>动手试一试</b><a class="stageLink" href="../report/#complete-33" title="跳到 48 页完整汇报" target="_blank" rel="noopener">主讲第 33 页 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a></div>
+        <p class="leadQuestion">如果只能增加一条记录，你最想查什么？</p>
+        <div class="prop ledger">
+    <div class="propTitle"><b>能证明的事</b><small>四条连线 · 访谈之前</small></div>
+    <ol class="clueList"><li><span>19:42</span><span>夏芃</span><span>相机原片</span><span>白板有反光</span></li><li><span>20:04</span><span>程远</span><span>版本差异</span><span>编辑公式栏</span></li><li><span>20:16</span><span>苏禾</span><span>未读消息</span><span>怎么只剩一半？</span></li><li><span>20:31</span><span>林屿</span><span>收件箱</span><span>收到两个附件</span></li></ol>
+    <div class="probeChoices "><button type="button" data-act="0" data-label="时间顺序" aria-pressed="false"><i>A</i><span>时间顺序</span></button><button type="button" data-act="1" data-label="谁撤回了" aria-pressed="false"><i>B</i><span>谁撤回了</span></button><button type="button" data-act="2" data-label="下一步" aria-pressed="false"><i>C</i><span>下一步</span></button></div><p class="observation" aria-live="polite" aria-atomic="true"></p></div>
+        <details class="record">
+          <summary>记下这次选择的理由</summary>
+          <div class="jot"><label for="before-9">我的第一反应</label><textarea id="before-9" autocomplete="off" spellcheck="false" data-key="before" rows="2" maxlength="1200" placeholder="我想……因为我刚才看到……"></textarea></div>
+          <p class="recordTip">只保留在当前网页内，切换案例不会丢失。关页前可导出文字。</p>
+        </details>
+      </div>
+      <div class="analysis">
+        <div class="lock">
+          <p class="sideTag">先替角色做一次决定</p>
+          <p>在实验室的板子上拖动线头，把四名同学连到相机原片、版本差异、未读消息和收件箱，再判断记录能证明什么。此处停在连线结束的时刻，后续访谈还没发生。</p>
+          <p>试着把刚才的想法说给同伴听。换一个条件，你会改变判断吗？</p>
+          <button class="reveal">读心理学解读 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="reading">
+          <div class="byline"><h2>元认知监控</h2><i>Flavell · 1979</i></div>
+          <p class="definition">元认知监控包括检查自己知道什么、凭什么相信，以及还缺哪一步核对。当证据不足时，改变判断或策略本身就有意义。</p>
+          <div class="teacherText"><h3>游戏里发生了什么</h3><p>在实验室的板子上拖动线头，把四名同学连到相机原片、版本差异、未读消息和收件箱，再判断记录能证明什么。此处停在连线结束的时刻，后续访谈还没发生。</p><h3>为什么这样设计</h3><p>任务要求判断“谁按了撤回”。能把时间排对，是对材料的处理。问自己“这条记录足以支撑我的判断吗”，再决定去查日志还是询问当事人，是对自己认知过程的检查和调节。</p>
+   <h3>请两位同学试一次</h3><p>只给出四条记录。先请同学口头报一个把握程度，再请他指出支持推断的具体一行。若没有，保留待确认。接着讨论什么新证据会改变判断。</p><h3>听什么，记什么</h3><p>区分“20:16 有人问数值”和“某人操作了文件”。听学生能否下调把握、说明缺口，并提出能区分两种解释的查证办法。</p>
+   <p class="boundary"><strong>解释到哪一步</strong>这里刻意限定证据范围。后续剧情会提供新口述。暂缓判断也需要理由，单选“待确认”有可能只是猜中。</p>
+   <h3>换到高中生活</h3><p>两名同学先后打开同一张共享表格，后来少了一列。现有记录能说明什么？还要查什么？</p><div class="jot"><label for="after-9">换题后，我会这样做</label><textarea id="after-9" autocomplete="off" spellcheck="false" data-key="after" rows="2" maxlength="1200" placeholder="换一个真实场景，写下自己的做法和依据。"></textarea></div><details><summary>一种可能的回答</summary><p>打开记录只能说明访问过。要查有时间、具体操作和账号的版本历史，再核对是否共用账号。</p></details>
+   <details class="crossRead"><summary>接受还不能确定，下一步怎么走？</summary><p>在毕业设计里，需要找一条能区分“看过文件”和“撤回文件”的证据。到了选专业时，即使资料已经很全，仍可能需要一次亲身尝试。请分别写下一条要核实的事实和一次想探索的经历。</p><a class="pairRef" href="#case-10">去看《明天，我们就毕业了》 · 同一性发展 →</a></details>
+   <h3>研究依据 <small>联网可打开原文或题录</small></h3><p class="entryRef"><strong>J. H. Flavell (1979).</strong> Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry. <cite>American Psychologist, 34(10), 906–911</cite>. <a href="https://doi.org/10.1037/0003-066X.34.10.906" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="查看 Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry 的原始文献，联网打开">DOI 10.1037/0003-066X.34.10.906 ↗</a></p></div>
+          <details class="follow"><summary><small>答辩追问</small>连线游戏和元认知有什么关系？</summary><p>连对是匹配信息。说明信心的依据、发现推断越界并补充核实计划，才给了我们观察监控过程的机会。</p></details>
+        </div>
+      </div>
+    </div>
+    <footer class="turn">
+      <span><a href="#case-8"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg> 上一例</a></span>
+      <a href="#case-10">下一例　同一性发展 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a>
+    </footer>
+  </article><article class="readerCase learnPage" id="case-10" data-study="40" hidden>
+    <header class="scene">
+      <button type="button" class="sceneArt" aria-label="放大《明天，我们就毕业了》游戏画面"><img data-art="day_returnKey" alt="四年以后，玩家收拾行李、选择最后两站，再把 306 钥匙挂回南门。" width="960" height="540" loading="lazy"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6m0 6v6h-6M3 15v6h6"/></svg> 实机图</span></button>
+      <div class="heading">
+        <p>10　/　怎样成长</p>
+        <h1 tabindex="-1">你想把哪一种自己，<br>带到下个九月？</h1>
+        <div>《明天，我们就毕业了》</div>
+      </div>
+    </header>
+    <div class="split">
+      <div class="station">
+        <div class="boxHeading"><b>动手试一试</b><a class="stageLink" href="../report/#complete-36" title="跳到 48 页完整汇报" target="_blank" rel="noopener">主讲第 36 页 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a></div>
+        <p class="leadQuestion">写给十八岁的自己，哪件事你愿意再做一次？</p>
+        <div class="prop letterBox"><div class="propTitle"><b>松园 306 · 离校日</b><small>还剩两站</small></div>
+    <div class="routePair"><small>第一站</small><small>第二站</small></div>
+    <div class="probeChoices stations"><button type="button" data-act="0" data-label="和林屿再弹一次" aria-pressed="false"><i>A</i><span>和林屿再弹一次</span></button><button type="button" data-act="1" data-label="再去看看饭团" aria-pressed="false"><i>B</i><span>再去看看饭团</span></button><button type="button" data-act="2" data-label="复刻合影" aria-pressed="false"><i>C</i><span>复刻合影</span></button><button type="button" data-act="3" data-label="三杯饮料" aria-pressed="false"><i>D</i><span>三杯饮料</span></button></div>
+    <article><small>写给十八岁的自己</small><h3></h3><p></p></article><p class="observation" aria-live="polite" aria-atomic="true"></p></div>
+        <details class="record">
+          <summary>记下这次选择的理由</summary>
+          <div class="jot"><label for="before-10">我的第一反应</label><textarea id="before-10" autocomplete="off" spellcheck="false" data-key="before" rows="2" maxlength="1200" placeholder="我想……因为我刚才看到……"></textarea></div>
+          <p class="recordTip">只保留在当前网页内，切换案例不会丢失。关页前可导出文字。</p>
+        </details>
+      </div>
+      <div class="analysis">
+        <div class="lock">
+          <p class="sideTag">先替角色做一次决定</p>
+          <p>在 306 摆好四件行李。第一站返场演奏或陪饭团玩，第二站复刻合影或调三杯饮料。两次选择组合出四种告别。自己写完一句话，亲手挂回钥匙。</p>
+          <p>试着把刚才的想法说给同伴听。换一个条件，你会改变判断吗？</p>
+          <button class="reveal">读心理学解读 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="reading">
+          <div class="byline"><h2>同一性发展</h2><i>Marcia · 1966 / Branje 等 · 2021</i></div>
+          <p class="definition">探索是尝试不同可能，承诺是认同某个方向并愿意投入。经历新角色后，人仍可能重新考虑原来的方向。</p>
+          <div class="teacherText"><h3>游戏里发生了什么</h3><p>在 306 摆好四件行李。第一站返场演奏或陪饭团玩，第二站复刻合影或调三杯饮料。两次选择组合出四种告别。自己写完一句话，亲手挂回钥匙。</p><h3>为什么这样设计</h3><p>青春期到成年早期，人会探索自己重视的关系、兴趣与角色，也会形成或修订投入的方向。游戏把这种尝试压缩成两站和一句回看。曾经的选择可以成为叙述自己的材料，但没有唯一结论。</p>
+   <h3>请两位同学试一次</h3><p>第一轮照最想做的事走完两站。第二轮只换一站。请学生以角色口吻说“这一路我在意什么”，再把它写成下一周能完成的一个小行动。文字留给自己。</p><h3>听什么，记什么</h3><p>听学生能否说出两个可能角色、支持某个方向的一段具体经历，以及下一步愿意尝试的事情。暂时没决定，也可说明还要探索的方向。</p>
+   <p class="boundary"><strong>解释到哪一步</strong>不要由两次点击判定学生的同一性状态或职业。短暂角色体验和现实中持续投入之间还需要后续观察。</p>
+   <h3>换到高中生活</h3><p>毕业选专业时，你同时喜欢舞台和技术。接下来一周怎么多了解其中一项，再决定要不要继续？</p><div class="jot"><label for="after-10">换题后，我会这样做</label><textarea id="after-10" autocomplete="off" spellcheck="false" data-key="after" rows="2" maxlength="1200" placeholder="换一个真实场景，写下自己的做法和依据。"></textarea></div><details><summary>一种可能的回答</summary><p>我想先跟一次后台调音，把最投入和最吃力的各记一件。一周后再和参加演出时的体验比较。</p></details>
+   <details class="crossRead"><summary>最后一站去了舞台，就能推断适合什么专业吗？</summary><p>先把“返场演奏”写成一件确实发生的事，再看看哪些结论是自己加上去的。接下来问，愿不愿意花一周参加排练、尝试后台工作，再决定是否投入。这样既能核对推断，也能继续探索。</p><a class="pairRef" href="#case-9">去看《谁动了毕业设计》 · 元认知监控 →</a></details>
+   <h3>研究依据 <small>联网可打开原文或题录</small></h3><p class="entryRef"><strong>J. E. Marcia (1966).</strong> Development and validation of ego-identity status. <cite>Journal of Personality and Social Psychology, 3(5), 551–558</cite>. <a href="https://pubmed.ncbi.nlm.nih.gov/5939604/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="查看 Development and validation of ego-identity status 的原始文献，联网打开">DOI 10.1037/h0023281 ↗</a></p><p class="entryRef"><strong>S. Branje, E. L. de Moor, J. Spitzer &amp; A. I. Becht (2021).</strong> Dynamics of identity development in adolescence: A decade in review. <cite>Journal of Research on Adolescence, 31(4), 908–927</cite>. <a href="https://pubmed.ncbi.nlm.nih.gov/34820948/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="查看 Dynamics of identity development in adolescence: A decade in review 的原始文献，联网打开">DOI 10.1111/jora.12678 ↗</a></p></div>
+          <details class="follow"><summary><small>答辩追问</small>能不能据此推荐专业？</summary><p>这些短任务可以引出关于探索和投入的讨论。职业建议还需要了解真实兴趣、机会和长期体验，不能按游戏结局划分学生。</p></details>
+        </div>
+      </div>
+    </div>
+    <footer class="turn">
+      <span><a href="#case-9"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg> 上一例</a></span>
+      <a href="#case-1">回到第一例 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H20M13 5l7 7-7 7"/></svg></a>
+    </footer>
+  </article>
+    <footer class="colophon">《九月之后》0.9.7　/　课堂研读 <span><a href="../report/">观看完整答辩</a></span></footer>
+  </main>
+</div>
+<dialog id="shelf" aria-labelledby="caseTitle"><header><h2 id="caseTitle">案例目录</h2><button data-close>关闭</button></header><nav aria-label="十个案例"><h2><i>上篇</i>怎样学习</h2>
+  <a href="#case-1" data-to="1"><span>01</span><div><b>成就归因</b><small>小测后，去明德楼答疑</small></div></a><a href="#case-2" data-to="2"><span>02</span><div><b>反馈的层次</b><small>单摆实测与补测纠错</small></div></a><a href="#case-3" data-to="3"><span>03</span><div><b>自我效能感</b><small>林屿的四拍练习</small></div></a><a href="#case-4" data-to="4"><span>04</span><div><b>学习支架</b><small>第一天的出手时机</small></div></a><a href="#case-5" data-to="5"><span>05</span><div><b>自我调节学习</b><small>四份邀请，两小时</small></div></a><h2><i>下篇</i>怎样成长</h2>
+  <a href="#case-6" data-to="6"><span>06</span><div><b>情境期望—价值理论</b><small>做饮料、分拣与摆摊</small></div></a><a href="#case-7" data-to="7"><span>07</span><div><b>自我决定理论</b><small>暗房显影与第 328 张照片</small></div></a><a href="#case-8" data-to="8"><span>08</span><div><b>学校归属感</b><small>写在纸巾上的路</small></div></a><a href="#case-9" data-to="9"><span>09</span><div><b>元认知监控</b><small>四份证词，四条记录</small></div></a><a href="#case-10" data-to="10"><span>10</span><div><b>同一性发展</b><small>离校前的两站与一封信</small></div></a></nav></dialog>
+<dialog id="zoom" aria-labelledby="caption"><header><h2>游戏实机</h2><button data-close>关闭</button></header><figure><img loading="lazy" decoding="async" alt=""><figcaption id="caption"></figcaption></figure></dialog>
+<dialog id="journal" aria-labelledby="journalTitle"><header><h2 id="journalTitle">我的课堂手记</h2><button data-close>关闭</button></header>
+ <div class="entries">
+  <p>把回答留给自己。这里只列出写过的案例，关闭或刷新会清空文字。可以先导出到本机。</p>
+  <div id="journalRows"></div>
+  <button id="download" class="reveal" disabled>导出手记 TXT</button>
+ </div>
+</dialog>
+<script src="../media/e1931d44c22852a49b.js"></script><script data-app src="../media/20fb088cbc40ea0679.js"></script></body></html>
