@@ -3233,15 +3233,115 @@ body:not(.reportMode) .reportOnly,.reportMode .extraOnly{display:none!important}
 @media(prefers-reduced-motion:reduce){#openStroll i:before{animation:none;display:none}}
 body.motionOff #openStroll i:before{animation-play-state:paused}
 @media print{#walkCinema,#openStroll,.walkCue [data-stroll-film]{display:none!important}.walkCue #walkRevisit{display:inline}}
+
+/* Title slide. Primary screening on the left, optional demonstrations below the campus. */
+.reportMode #coverActions{display:flex;align-items:center;gap:1.48em;flex-wrap:nowrap}
+.reportMode #playOpening{margin:0;min-height:max(46px,var(--button));padding:.5em 1.25em .5em 1em;font-size:1.04em;gap:.56em;white-space:nowrap;color:#0c3435;letter-spacing:.03em}
+.reportMode #playOpening svg{width:1.36em;height:1.36em;border:none;padding:.06em}
+.reportMode #playOpening small{font:630 .76em/1.3 var(--sans);border-left:1px solid #153a3869;padding-left:.85em;letter-spacing:0}
+.reportMode #coverActions [data-go="2"]{min-height:44px;padding:0;white-space:nowrap;gap:.42em;color:#fff8e7}
+.reportMode #coverActions [data-go="2"]:hover{color:var(--gold)}
+.reportMode #coverExtras{
+ position:absolute;right:0;bottom:-1.15em;display:flex;align-items:center;
+ font-size:clamp(14px,1.19 * var(--scale),27px);border-radius:21em;
+ background:#082d30e8;color:#fff9e6;padding:.16em .32em;
+ box-shadow:0 .2em 1.7em #091e233d;border:1px solid #fff9df47
+}
+.reportMode #coverExtras :is(#launchReel,#openStroll,#playCampusDay){
+ position:static;display:inline-flex;align-items:center;justify-content:center;gap:.34em;
+ padding:.4em .86em;margin:0;min-height:44px;border:0;box-shadow:none;
+ font:580 1em/1.35 var(--sans);color:inherit;background:transparent;letter-spacing:.025em;white-space:nowrap;
+ transform:none;translate:none;border-radius:2em
+}
+.reportMode #coverExtras button+button{position:relative}
+.reportMode #coverExtras :is(#launchReel,#openStroll,#playCampusDay):hover{background:#f8eac91a;color:var(--gold)}
+.reportMode #coverExtras #openStroll i{width:1.14em;height:1.14em;background:none;color:var(--gold)}
+.reportMode #coverExtras #openStroll i:before,.reportMode #coverExtras #openStroll kbd{display:none}
+.reportMode #coverExtras :is(#playCampusDay,#openStroll) span{display:flex;flex-direction:row-reverse;gap:.35em;align-items:baseline}
+.reportMode #coverExtras :is(#playCampusDay,#openStroll) small{display:inline;margin:0;font:500 .83em/1.3 var(--sans);letter-spacing:0;color:#ffe3a6}
+.reportMode #coverExtras :is(#launchReel,#playCampusDay,#openStroll) svg{display:block;width:1.16em;height:1.16em;color:var(--gold);margin:0}
+@media(max-width:1060px){
+ .reportMode #coverExtras :is(#playCampusDay,#openStroll) small{display:none}
+ .reportMode #coverExtras :is(#launchReel,#openStroll,#playCampusDay){padding-inline:.7em}
+}
+@media(orientation:portrait),(max-width:680px){
+ .reportMode #coverExtras{position:static;width:max-content;max-width:100%;margin:.78em 0 0 -.4em;background:transparent;border:0;box-shadow:none;padding:0;gap:.2em}
+ .reportMode #coverExtras :is(#launchReel,#openStroll,#playCampusDay){font-size:clamp(13px,3.6vw,16px);padding-inline:.4em;gap:.17em;min-height:40px}
+ .reportMode #coverExtras :is(#playCampusDay,#openStroll) small{display:none}
+ .reportMode #coverActions{gap:1.2em}
+ .reportMode #playOpening{padding-inline:1em;font-size:1em}
+ .reportMode .cover .intro:has(#openStroll) .guideStrand{margin-top:.24em}
+}
+@media(max-width:360px){
+ .reportMode #coverActions{gap:.85em}
+ .reportMode #playOpening{padding-inline:.75em;gap:.34em;font-size:.94em}
+ .reportMode #playOpening small{padding-left:.55em}
+ .reportMode #coverExtras :is(#launchReel,#openStroll,#playCampusDay){padding-inline:.32em}
+}
+@media(orientation:landscape) and (max-height:520px){
+ .reportMode #coverExtras{position:absolute;bottom:-.65em;right:-1em;gap:0;background:#082d30db;border:1px solid #fff9df47;margin:0}
+ .reportMode #coverExtras :is(#launchReel,#openStroll,#playCampusDay){font-size:13px;padding-inline:.58em;min-height:36px}
+ .reportMode #coverExtras :is(#launchReel,#openStroll,#playCampusDay) svg,.reportMode #coverExtras #openStroll i{display:none}
+ .reportMode #coverActions{gap:1.1em}
+ .reportMode #playOpening{font-size:15px;min-height:41px;padding-inline:.85em}
+}
+@media(orientation:landscape) and (max-width:640px){
+ .reportMode #coverExtras{right:-1.65em;font-size:12px}
+ .reportMode #coverExtras :is(#launchReel,#openStroll,#playCampusDay){padding-inline:.38em;font-size:12px}
+ .reportMode #coverActions{gap:.65em}
+ .reportMode #playOpening small{display:none}
+}
+/* Let the film fill the projection surface. The small control strip fades on playback. */
+#movie{
+ width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;border:0;border-radius:0;background:#021216;
+ padding:0;color:var(--cream);margin:auto;overflow:hidden;font-size:clamp(16px,1.34vw,26px)
+}
+#movie[open]{display:grid;grid-template-rows:minmax(0,1fr) auto;animation:none}
+#movie .filmStage{min-height:0;position:relative;display:grid;place-items:center}
+#movie .filmStage video{position:absolute;inset:0;width:100%;height:100%;max-height:none;aspect-ratio:auto;object-fit:contain;background:#020e12;outline-offset:-3px}
+#movie .filmStage video:focus{outline:0}
+#movie .filmTools{position:absolute;top:0;left:0;width:100%;padding:max(.6em,env(safe-area-inset-top)) max(1.65vw,env(safe-area-inset-right)) 1.44em max(1.65vw,env(safe-area-inset-left));background:linear-gradient(#03181cee,#03181cb3 60%,transparent);gap:.8em;transition:opacity .33s;pointer-events:none}
+#movie .filmTools button{pointer-events:auto;min-height:44px;padding:.32em .84em;gap:.4em;font:600 .92em/1.35 var(--sans);border-radius:2em}
+#movie .filmTools button:first-child{min-width:44px;min-height:44px;padding:.48em}
+#movie .filmTools button:hover,#movie #filmCC[aria-pressed=true]{background:#fffae62c}
+#movie .filmTools h2{margin-right:auto;font:700 1.24em/1.4 var(--serif);letter-spacing:.09em}
+#movie .filmTools h2 small{font:560 .65em/1.3 var(--sans);color:var(--gold)}
+#movie #filmAdvance{color:#ffdc91;border:1px solid #ffda86a8;background:#06292db0}
+#movie #filmAdvance:hover{background:#ffda86;color:#0a2e30}
+#movie.clean .filmTools:not(:has(:focus-visible)){opacity:0}
+#movie.clean .filmTools:not(:has(:focus-visible)) button{pointer-events:none}
+#movie #filmMessage{position:absolute;top:46%;transform:translateY(-50%);max-width:88%;background:#092b30ed;box-shadow:0 .25em 2em #0003;padding:1em 1.6em;border-radius:1em;text-align:center}
+#movie #filmMessage button{min-height:44px;background:var(--gold);color:var(--ink);margin-top:.72em}
+#movie #subtitles:not([hidden]){display:grid;align-content:center;font-size:clamp(19px,min(3.8vh,2.55vw),48px);padding:.26em .6em .49em;min-height:3.36em;line-height:1.4;background:#07262b}
+#movie #subtitles span+span{font:550 .82em/1.3 var(--sans)}
+@media(max-width:640px){
+ #movie .filmTools{gap:.32em;padding-inline:.36em}
+ #movie .filmTools h2{font-size:1.05em}
+ #movie .filmTools h2 small,#movie #filmAdvance svg{display:none}
+ #movie .filmTools button{font-size:14px;padding-inline:.5em}
+ #movie #subtitles:not([hidden]){min-height:4.66em}
+}
+@media(max-width:355px){#movie .filmTools h2{font-size:15px;letter-spacing:0}#movie .filmTools button{padding-inline:.34em}}
+@media(orientation:portrait){
+ #movie .filmStage{align-content:center}
+ #movie .filmStage video{top:50%;height:auto;aspect-ratio:16/9;transform:translateY(-50%)}
+ #movie:has(#subtitles:not([hidden])){grid-template-rows:1fr auto 1fr}
+ #movie:has(#subtitles:not([hidden])) .filmStage{align-self:end;width:100%;aspect-ratio:16/9}
+ #movie:has(#subtitles:not([hidden])) .filmStage video{top:0;transform:none}
+ #movie .filmTools{opacity:1!important}
+ #movie .filmTools button{pointer-events:auto!important}
+}
+@media(prefers-reduced-motion:reduce){#movie .filmTools{transition:none}}
+@media print{#movie,#coverExtras,#coverActions,#playOpening{display:none!important}}
 </style>
 <link rel="canonical" href="https://luyi210.github.io/wangchuan-campus/report/">
 <link rel="icon" type="image/svg+xml" href="../media/25080276615600cf03.svg">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="从设计初衷、剧本和小游戏，走进学生发展与学习心理。">
+<meta name="description" content="从 80 秒宣传片《那天下午》走进望川大学，听设计初衷，一起试玩和讨论学生发展与学习心理。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="九月之后 · 课程设计完整汇报">
-<meta property="og:description" content="从设计初衷、剧本和小游戏，走进学生发展与学习心理。">
+<meta property="og:description" content="从 80 秒宣传片《那天下午》走进望川大学，听设计初衷，一起试玩和讨论学生发展与学习心理。">
 <meta property="og:url" content="https://luyi210.github.io/wangchuan-campus/report/">
 <meta property="og:image" content="https://luyi210.github.io/wangchuan-campus/media/1dbb3388741d673670.jpg">
 <link rel="stylesheet" href="../media/cef8b45790d80aaafc.css"><script async src="../media/a7a610045811eb069a.js"></script></head>
@@ -3294,14 +3394,15 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
    <p class="sub reportOnly">面向县中高中生的大学生活模拟游戏</p>
    <p class="tagline extraOnly">课表上空了两小时。<br>你想把它留给谁？</p>
    <p class="sub extraOnly">给县中高中生的第一段大学时光</p>
-   <div class="actions"><button class="primary" id="launchReel"><svg><use href="#play"/></svg>播放互动预告</button>
+   <div class="actions" id="coverActions"><button class="primary" id="launchReel"><svg><use href="#play"/></svg>播放互动预告</button>
    <button id="playCampusDay" aria-haspopup="dialog" title="课表之外的一天 · 按 U"><svg><use href="#play"/></svg>3D 实机 <small>41 秒</small></button>
    <button class="link" data-go="2">课堂演示 <svg><use href="#arrow"/></svg></button></div>
    <button id="openStroll" data-stroll-film aria-haspopup="dialog" aria-keyshortcuts="W" title="从南门到煎台 · 先播放开场，按 A 或 B 回看">
-    <i><svg><use href="#play"/></svg></i><span><small>互动开场　 /　 34 秒</small>走进校园 <kbd>W</kbd></span>
+    <i><svg><use href="#play"/></svg></i><span><small>34 秒</small>校园漫步 <kbd>W</kbd></span>
    </button>
+   <div id="coverExtras" class="reportOnly" role="group" aria-label="更多课堂演示"></div>
    <p class="reportOnly guideStrand">构思　 /　 试玩　 /　 成长　 /　 课堂</p>
-   <div class="screenings extraOnly"><button class="link filmPlay"><svg><use href="#play"/></svg>《那天下午》 <small>25 秒<span class="filmLanguage"> · 中英字幕</span></small></button><button class="link watchYears" aria-keyshortcuts="V"><svg aria-hidden="true"><use href="#play"/></svg>四年实录 <small>69 秒</small></button></div>
+   <div class="screenings extraOnly"><button class="link filmPlay" id="playOpening" title="播放《那天下午》0.9.7，按 O 放映" aria-keyshortcuts="O" aria-haspopup="dialog"><svg><use href="#play"/></svg><span>播放宣传片</span><small>80 秒</small></button><button class="link watchYears" aria-keyshortcuts="V"><svg aria-hidden="true"><use href="#play"/></svg>四年实录 <small>69 秒</small></button></div>
   </div>
  </div>
 </section>
@@ -4057,8 +4158,8 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
   <div>
    <p class="eyebrow">设计初衷</p>
    <h2>填完志愿表，<br>然后呢？</h2>
-   <p class="lead">学校和专业可以查。可第一节实验课没听懂，明天又要上台，我今天下午能去找谁？</p>
-   <p class="purpose">我想给县中高中生一次预演的机会，让他们带着自己的问题，试过再选。</p>
+   <p class="lead">学校和专业可以查。可小测只考了 47 分，考了 93 分的室友在楼下喊我打球，我该怎么回他？</p>
+   <p class="purpose">我想让县中高中生先在游戏里过一次这个下午，试着安排时间、开口求助，看看选择的后果。</p>
    <div class="planSwitch" role="group" aria-label="对照填报时和开学后的问题">
     <button data-plan="0" aria-pressed="true">填报志愿时</button><button data-plan="1" aria-pressed="false">开学第一周</button>
    </div>
@@ -4301,7 +4402,7 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
  <div id="seminarChapters" role="group" aria-label="按章节浏览" hidden></div>
  <div id="thumbs"></div>
  <button id="caseIndex" hidden><svg><use href="#notes"/></svg>本场手记　·　对照两条路线　 H</button>
- <p class="keyHelp"><kbd>← →</kbd> 翻页　 <kbd>A–D</kbd> 选择　 <kbd>T</kbd> 理论　 <kbd>M</kbd> 目录　 <kbd>N</kbd> 讲稿　 <kbd>P</kbd> 演讲者窗口　 <kbd>V</kbd> 实录　 <kbd>F</kbd> 全屏　 <kbd>Esc</kbd> 退出</p>
+ <p class="keyHelp"><kbd>← →</kbd> 翻页　 <kbd>A–D</kbd> 选择　 <kbd>T</kbd> 理论　 <kbd>M</kbd> 目录　 <kbd>N</kbd> 讲稿　 <kbd>P</kbd> 演讲者窗口　 <kbd>O</kbd> 宣传片　 <kbd>V</kbd> 实录　 <kbd>F</kbd> 全屏　 <kbd>Esc</kbd> 退出</p>
 </dialog>
 <dialog id="noteBox" aria-labelledby="noteTitle">
  <header><p id="noteChapter"></p><button data-dismiss aria-label="关闭讲稿"><svg><use href="#times"/></svg></button></header>
@@ -4325,10 +4426,17 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
  </div>
 </dialog>
 <dialog id="movie" aria-labelledby="filmTitle">
- <header><h2 id="filmTitle">那天下午 <small>宣传片节选</small></h2><button data-dismiss aria-label="关闭影片"><svg><use href="#times"/></svg></button></header>
- <video playsinline preload="none" controls aria-label="篮球场宣传短片，配中文字幕与英文翻译" aria-describedby="subtitles"></video>
- <p id="subtitles"><span></span><span lang="en"></span></p>
- <p class="credit">《把九月带走》　合成男声 ACE-Step 1.5　 ·　 Guide Vocal: CHiAKi (DiffSinger)</p>
+ <div class="filmStage">
+  <video playsinline webkit-playsinline preload="none" controls aria-label="九月之后 0.9.7 宣传片《那天下午》，80 秒，中英文字幕"></video>
+  <div id="filmMessage" hidden><p role="status"></p><button class="primary" id="retryOpening">继续播放</button></div>
+ </div>
+ <header class="filmTools">
+  <button data-dismiss aria-label="关闭影片，回到封面" title="返回封面 Esc"><svg><use href="#times"/></svg></button>
+  <h2 id="filmTitle">那天下午 <small>0.9.7</small></h2>
+  <button id="filmCC" aria-pressed="false" aria-controls="subtitles" title="在画面下方显示双语字幕">大字字幕</button>
+  <button id="filmAdvance" title="跳过影片，继续汇报（Page Down）"><span>进入设计初衷</span><svg><use href="#arrow"/></svg></button>
+ </header>
+ <p id="subtitles" hidden><span></span><span lang="en"></span></p>
 </dialog>
 <span hidden id="campus"></span>
 <dialog id="campusDay" aria-labelledby="campusDayTitle">
@@ -4447,5 +4555,5 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
  <div class="reelBottom"><div class="reelRoad"></div><button id="skipReel">下一幕 <svg><use href="#arrow"/></svg></button></div>
  <div class="reelMeter" aria-hidden="true"><i></i></div>
 </dialog>
-<script src="../media/e1931d44c22852a49b.js"></script><script data-app src="../media/aea1910fd2a575398d.js"></script>
+<script src="../media/e1931d44c22852a49b.js"></script><script data-app src="../media/4381426c3711cdfd53.js"></script>
 </body></html>
