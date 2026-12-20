@@ -8,16 +8,16 @@
 <link rel="canonical" href="https://luyi210.github.io/wangchuan-campus/">
 <link rel="icon" type="image/svg+xml" href="media/25080276615600cf03.svg">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="大学四年，你想怎么过？来望川大学试玩 3D 校园生活模拟游戏，观看双语宣传片《那天下午》和完整课程答辩。">
+<meta name="description" content="大学四年，你想怎么过？来望川大学试玩 3D 校园生活模拟游戏，看 0.9.7 双语宣传片《那天下午》里的自由探索与 3D 小游戏，也能观看完整课程答辩。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="九月之后 · 望川大学">
-<meta property="og:description" content="大学四年，你想怎么过？来望川大学试玩 3D 校园生活模拟游戏，观看双语宣传片《那天下午》和完整课程答辩。">
+<meta property="og:description" content="大学四年，你想怎么过？来望川大学试玩 3D 校园生活模拟游戏，看 0.9.7 双语宣传片《那天下午》里的自由探索与 3D 小游戏，也能观看完整课程答辩。">
 <meta property="og:url" content="https://luyi210.github.io/wangchuan-campus/">
 <meta property="og:image" content="https://luyi210.github.io/wangchuan-campus/media/1dbb3388741d673670.jpg">
 <link rel="preload" href="media/1dbb3388741d673670.jpg" as="image" fetchpriority="high">
-<link rel="stylesheet" href="media/871dd68faaeb39a289.css">
-<script defer src="media/a0538ff355fa3da02d.js"></script>
+<link rel="stylesheet" href="media/82e3261717e7946cef.css">
+<script defer src="media/2183f4ac01ed7d3ae8.js"></script>
 <script async src="media/a7a610045811eb069a.js"></script></head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" class="symbols"><defs>
@@ -56,7 +56,7 @@
     <p class="intro">拉着行李箱，走进九月的校园。<br>四年后，你会带走什么？</p>
     <div class="actions">
       <a id="play" href="play/" class="primary"><svg aria-hidden="true" viewBox="0 0 28 24"><use href="#controller"/></svg>进入游戏</a>
-      <button id="promo" class="secondary" aria-haspopup="dialog" aria-label="观看宣传片《那天下午》，80 秒，中英字幕"><svg aria-hidden="true"><use href="#playIcon"/></svg>观看宣传片</button>
+      <button id="promo" class="secondary" aria-haspopup="dialog" title="《那天下午》0.9.7 · 自由探索与 3D 校园小游戏" aria-label="观看宣传片《那天下午》0.9.7，80 秒，中英字幕"><svg aria-hidden="true"><use href="#playIcon"/></svg>观看宣传片</button>
     </div>
   </main>
   <footer>
@@ -74,7 +74,7 @@
   <form method="dialog"><button class="close" aria-label="关闭分享" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></form>
   <h2 id="shareTitle">分享《九月之后》</h2>
   <img class="qr" width="234" height="234" src="share.svg" alt="九月之后在线入口二维码">
-  <p>扫码试玩游戏，看《那天下午》</p>
+  <p>扫码试玩游戏，看新版《那天下午》</p>
   <a id="getPoster" target="_blank" rel="noopener" href="poster.jpg">打开分享海报</a>
   <label for="url">分享链接</label>
   <textarea rows="2" id="url" readonly spellcheck="false" autocapitalize="none"></textarea>
@@ -85,10 +85,15 @@
   <div class="answer" role="status" aria-live="polite"></div>
 </dialog>
 <dialog id="screen" aria-labelledby="clipTitle">
-  <header><h2 id="clipTitle">从南门到煎台</h2><form method="dialog"><button class="close" aria-label="关闭视频" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></form></header>
-  <div class="player">
-    <video id="trailer" preload="none" data-file="media/797a0a3c5dd2a418fa.mp4" data-promo="media/ed0a1523fb0640b0b4.mp4" data-cover="media/62a792c105378cf545.webp" controls playsinline webkit-playsinline aria-labelledby="clipTitle" aria-describedby="clipText"></video>
-    <button id="startFilm" hidden aria-label="播放视频"><svg aria-hidden="true"><use href="#playIcon"/></svg>播放</button>
+  <header><h2 id="clipTitle">从南门到煎台</h2>
+    <button id="largeType" hidden aria-pressed="false" aria-controls="filmWords">大字字幕</button>
+    <form method="dialog"><button class="close" aria-label="关闭视频" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></form></header>
+  <div class="projection">
+    <div class="player">
+      <video id="trailer" preload="none" data-file="media/797a0a3c5dd2a418fa.mp4" data-promo="media/af929605d995543173.mp4" data-cover="media/45efbbeb741eb903d4.webp" controls playsinline webkit-playsinline aria-labelledby="clipTitle" aria-describedby="clipText"></video>
+      <button id="startFilm" hidden aria-label="播放视频"><svg aria-hidden="true"><use href="#playIcon"/></svg>播放</button>
+    </div>
+    <div id="filmWords" hidden><strong lang="zh-CN"></strong><span lang="en"></span></div>
   </div>
   <p id="clipText" class="sr">新生从南门入校，听见一声猫叫，停下来逗饭团玩。再穿过路口走进食堂，帮忙翻一张葱油饼。</p>
   <div class="after"><span id="status" role="status">校园实录 · 34 秒</span><a id="clipPlay" href="play/">进入游戏</a><a id="discuss" href="report/#stroll">进入课堂讨论</a><a id="directFilm" hidden target="_blank" rel="noopener">直接打开视频</a></div>

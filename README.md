@@ -8,7 +8,7 @@
 
 ## 分享给同学
 
-[保存扫码试玩海报](https://luyi210.github.io/wangchuan-campus/poster.jpg)，或直接发送[校园首页](https://luyi210.github.io/wangchuan-campus/)。扫码后可以进入游戏，也能观看 [80 秒中英字幕宣传片《那天下午》](https://luyi210.github.io/wangchuan-campus/#film)。想看新版校园里的玩法，点首页下方的「校园实录」。
+[保存扫码试玩海报](https://luyi210.github.io/wangchuan-campus/poster.jpg)，或直接发送[校园首页](https://luyi210.github.io/wangchuan-campus/)。扫码后可以进入游戏，也能观看 [0.9.7 宣传片《那天下午》](https://luyi210.github.io/wangchuan-campus/#film)。80 秒里，和程远打一场半场，骑车去镜湖，在吉他社登台，路过长椅时再陪饭团玩一会儿。影片带中英字幕。想看从南门走到食堂的连续实录，点首页下方的「校园实录」。
 
 宣传片主题曲《把九月带走》，合成男声 ACE-Step 1.5，导唱 CHiAKi (DiffSinger)。
 
