@@ -12,4 +12,6 @@
 - 课程答辩共 48 页。用左右方向键翻页，按 M 查看目录，按 P 打开讲稿。按 W 看从南门到食堂的实录，按 U 打开校园活动。课堂试玩有独立的临时进度。
 - [学生发展与学习心理案例](https://luyi210.github.io/wangchuan-campus/study/)可直接跳转到相应的答辩页。
 
-本仓库提供网页发布版。
+## 答辩备用
+
+[下载 48 页 PowerPoint（含逐页讲稿）](https://luyi210.github.io/wangchuan-campus/report/wangchuan-campus.pptx)，约 12 MB。断网时可以放映课件、查看示例结果。联网时，点击每页左下角的「打开互动汇报」，就能在浏览器里操作这一页的小游戏和课堂选择。
