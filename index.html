@@ -8,16 +8,16 @@
 <link rel="canonical" href="https://luyi210.github.io/wangchuan-campus/">
 <link rel="icon" type="image/svg+xml" href="media/25080276615600cf03.svg">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="拉着行李箱，走进九月的校园。自由探索大学四年，也可以观看《学生发展与学习心理》课程答辩。">
+<meta name="description" content="大学四年，你想怎么过？来望川大学试玩 3D 校园生活模拟游戏，观看双语宣传片《那天下午》和完整课程答辩。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="九月之后 · 望川大学">
-<meta property="og:description" content="拉着行李箱，走进九月的校园。自由探索大学四年，也可以观看《学生发展与学习心理》课程答辩。">
+<meta property="og:description" content="大学四年，你想怎么过？来望川大学试玩 3D 校园生活模拟游戏，观看双语宣传片《那天下午》和完整课程答辩。">
 <meta property="og:url" content="https://luyi210.github.io/wangchuan-campus/">
 <meta property="og:image" content="https://luyi210.github.io/wangchuan-campus/media/1dbb3388741d673670.jpg">
 <link rel="preload" href="media/1dbb3388741d673670.jpg" as="image" fetchpriority="high">
-<link rel="stylesheet" href="media/8d21111f9674198733.css">
-<script defer src="media/b56f40c5cbc3d453ae.js"></script>
+<link rel="stylesheet" href="media/871dd68faaeb39a289.css">
+<script defer src="media/a0538ff355fa3da02d.js"></script>
 <script async src="media/a7a610045811eb069a.js"></script></head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" class="symbols"><defs>
@@ -31,7 +31,7 @@
 <symbol id="playIcon" viewBox="0 0 24 24"><path d="M6 3.8v16.4L20 12z" stroke-width="1.4" fill="currentColor"/></symbol>
 <symbol id="cap" viewBox="0 0 26 24"><path d="M1 9 13 3l12 6-12 6zM6 12v5q7 5.4 14 0v-5M24 10v7"/></symbol>
 </defs></svg>
-<a class="skip" href="#enter">跳至游戏与答辩</a>
+<a class="skip" href="#enter">跳至游戏与宣传片</a>
 <div class="page">
   <div class="art" aria-hidden="true">
     <img class="gate" alt="" src="media/1dbb3388741d673670.jpg" width="1650" height="928" fetchpriority="high">
@@ -56,14 +56,17 @@
     <p class="intro">拉着行李箱，走进九月的校园。<br>四年后，你会带走什么？</p>
     <div class="actions">
       <a id="play" href="play/" class="primary"><svg aria-hidden="true" viewBox="0 0 28 24"><use href="#controller"/></svg>进入游戏</a>
-      <a id="report" href="report/" class="secondary"><svg aria-hidden="true"><use href="#projector"/></svg>观看答辩</a>
+      <button id="promo" class="secondary" aria-haspopup="dialog" aria-label="观看宣传片《那天下午》，80 秒，中英字幕"><svg aria-hidden="true"><use href="#playIcon"/></svg>观看宣传片</button>
     </div>
   </main>
   <footer>
-    <button id="preview" class="preview" aria-haspopup="dialog" aria-label="播放校园实录，从南门到煎台，34 秒">
-      <span class="poster"><img src="media/6a970282879641a7c5.webp" alt="" width="1440" height="810" decoding="async"><svg aria-hidden="true"><use href="#playIcon"/></svg></span>
-      <span>校园实录 <small>00:34</small></span>
-    </button>
+    <div class="extras">
+      <button id="preview" class="preview" aria-haspopup="dialog" aria-label="播放校园实录，从南门到煎台，34 秒">
+        <span class="poster"><img src="media/6a970282879641a7c5.webp" alt="" width="1440" height="810" decoding="async"><svg aria-hidden="true"><use href="#playIcon"/></svg></span>
+        <span>校园实录 <small>00:34</small></span>
+      </button>
+      <a id="report" href="report/"><svg aria-hidden="true"><use href="#projector"/></svg>观看答辩</a>
+    </div>
     <a class="course" href="study/" title="阅读学生发展与学习心理案例附录"><svg aria-hidden="true"><use href="#cap"/></svg>学生发展与学习心理<span>案例研读</span></a>
   </footer>
 </div>
@@ -71,9 +74,10 @@
   <form method="dialog"><button class="close" aria-label="关闭分享" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></form>
   <h2 id="shareTitle">分享《九月之后》</h2>
   <img class="qr" width="234" height="234" src="share.svg" alt="九月之后在线入口二维码">
-  <p>扫码进入游戏或观看答辩</p>
+  <p>扫码试玩游戏，看《那天下午》</p>
+  <a id="getPoster" target="_blank" rel="noopener" href="poster.jpg">打开分享海报</a>
   <label for="url">分享链接</label>
-  <input type="url" id="url" readonly spellcheck="false">
+  <textarea rows="2" id="url" readonly spellcheck="false" autocapitalize="none"></textarea>
   <div class="shareActions">
     <button id="copy"><svg aria-hidden="true"><use href="#copyIcon"/></svg>复制链接</button>
     <button id="system" hidden><svg aria-hidden="true"><use href="#shareIcon"/></svg>发送</button>
@@ -81,10 +85,14 @@
   <div class="answer" role="status" aria-live="polite"></div>
 </dialog>
 <dialog id="screen" aria-labelledby="clipTitle">
-  <header><h2 id="clipTitle">从南门到煎台</h2><form method="dialog"><button class="close" aria-label="关闭校园实录" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></form></header>
-  <video id="trailer" preload="none" data-file="media/797a0a3c5dd2a418fa.mp4" controls playsinline webkit-playsinline aria-label="从南门到煎台，带中英文字幕的 34 秒校园实录" aria-describedby="clipText"></video>
+  <header><h2 id="clipTitle">从南门到煎台</h2><form method="dialog"><button class="close" aria-label="关闭视频" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></form></header>
+  <div class="player">
+    <video id="trailer" preload="none" data-file="media/797a0a3c5dd2a418fa.mp4" data-promo="media/ed0a1523fb0640b0b4.mp4" data-cover="media/62a792c105378cf545.webp" controls playsinline webkit-playsinline aria-labelledby="clipTitle" aria-describedby="clipText"></video>
+    <button id="startFilm" hidden aria-label="播放视频"><svg aria-hidden="true"><use href="#playIcon"/></svg>播放</button>
+  </div>
   <p id="clipText" class="sr">新生从南门入校，听见一声猫叫，停下来逗饭团玩。再穿过路口走进食堂，帮忙翻一张葱油饼。</p>
-  <div class="after"><span id="status" role="status">校园实录 · 34 秒</span><a href="play/">进入游戏</a><a href="report/#stroll">进入课堂讨论</a></div>
+  <div class="after"><span id="status" role="status">校园实录 · 34 秒</span><a id="clipPlay" href="play/">进入游戏</a><a id="discuss" href="report/#stroll">进入课堂讨论</a><a id="directFilm" hidden target="_blank" rel="noopener">直接打开视频</a></div>
+  <p id="credits" hidden>主题曲《把九月带走》<span>合成男声 ACE-Step 1.5</span><span>导唱 CHiAKi (DiffSinger)</span></p>
 </dialog>
 <noscript>互动内容需要在支持 JavaScript 的浏览器打开。</noscript>
 </body>

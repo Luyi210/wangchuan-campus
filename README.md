@@ -6,6 +6,12 @@
 
 在望川大学走过四年。逛校园、打篮球、去食堂做早餐，路过长椅时也可以停下来陪陪饭团。毕业时收到的来信，会提起你曾经的决定。
 
+## 分享给同学
+
+[保存扫码试玩海报](https://luyi210.github.io/wangchuan-campus/poster.jpg)，或直接发送[校园首页](https://luyi210.github.io/wangchuan-campus/)。扫码后可以进入游戏，也能观看 [80 秒中英字幕宣传片《那天下午》](https://luyi210.github.io/wangchuan-campus/#film)。想看新版校园里的玩法，点首页下方的「校园实录」。
+
+宣传片主题曲《把九月带走》，合成男声 ACE-Step 1.5，导唱 CHiAKi (DiffSinger)。
+
 ## 在浏览器里打开
 
 - 游戏使用 WebGL 2。电脑上可以按 WASD 移动，拖动视角，按 H 打开教程，按 K 查看存档。换设备前可在存档管理中导出备份。
