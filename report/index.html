@@ -2384,6 +2384,36 @@ body.motionOff .lessonPage *{transition:none!important;animation:none!important}
 .teacherText .pairRef{color:#135548;text-decoration:underline;text-underline-offset:.21em;padding-block:.46em}
 
 
+/* Keep the principle, the interpretation of the current choice and the
+   question together. The right-hand activity stays in the same position. */
+.readingLine{margin:0 0 .92em;color:var(--softInk,#184d40);font-size:1em;line-height:1.64;text-wrap:pretty}
+.readingLine strong{font-weight:750;color:var(--learnAccent,#924220);margin-right:.63em;white-space:nowrap}
+.learnPage .learnDefinition{font-size:1.03em;line-height:1.66;margin:.83em 0 .67em}
+.learnPage .readingLine{min-height:4.92em}
+.learnPage .askClass{line-height:1.55}
+.learnPage .studyLine{margin-top:.74em}
+.teacherText .workedComparison{margin:1.08em 0 1.15em;padding:.89em 1.1em;background:#f2ead6;border-left:.18em solid #bd683f;color:#173e36}
+.teacherText .workedComparison h3{margin-top:0}
+@media screen and (max-height:775px) and (min-width:970px){
+ .learnPage .learnDefinition{margin:.65em 0 .55em;line-height:1.56;font-size:1em}
+ .learnPage .readingLine{line-height:1.55;min-height:4.65em;margin-bottom:.52em}
+ .learnPage .learnText h2{font-size:min(3.74vw,6.1vh)}
+ .learnPage .eyebrow{margin-bottom:.55em}
+ .learnPage .studyLine{margin-top:.52em}
+ .askClass span{margin-bottom:0}
+}
+@media screen and (max-width:969px){
+ .learnPage .readingLine{min-height:0}
+ .learnPage .learnDefinition{line-height:1.63}
+ .readerCase .readingLine{font-size:1em}
+ .teacherText .workedComparison{padding:.8em .93em}
+}
+@media print{
+ .learnPage .learnDefinition{font-size:1.43vw}
+ .learnPage .readingLine{font-size:1.4vw;margin-bottom:.64em;min-height:0}
+ .teacherText .workedComparison{break-inside:avoid}
+}
+
 /* The project report shares the university paper, screen and ginkgo. */
 body:not(.reportMode) .reportOnly,.reportMode .extraOnly{display:none!important}
 .reportMode .cover .intro{max-width:60%}
@@ -2884,6 +2914,26 @@ body:not(.reportMode) .reportOnly,.reportMode .extraOnly{display:none!important}
  #backToIndex{display:none!important}
 }
 
+/* Keep one consistent reading shortcut throughout the main route. */
+#mast #readPrinciple{color:#174b41}
+.night #mast #readPrinciple{color:#fff3cc}
+#teachBody .designReading>h3:first-child{font:700 1.45em/1.45 var(--serif);color:#164139}
+#teachBody .designReading>p:not(.entryRef){line-height:1.85}
+@media screen and (max-width:1020px){
+ #mast #readPrinciple{padding:.23em;min-width:36px}
+ #mast #readPrinciple span{display:none}
+}
+@media screen and (max-width:580px){
+ .completeMode #mast{padding-inline:2.8vw}
+ .completeMode #mast nav{gap:1px}
+ .completeMode #mast .signature{font-size:1.1em;gap:.24em}
+ .completeMode #mast:has(#backToIndex:not([hidden])) #readPrinciple{display:none}
+}
+@media screen and (max-width:365px){
+ .completeMode #mast .signature svg{display:none}
+ .completeMode #mast nav button,.completeMode #mast #readPrinciple,.completeMode #mast #openDay{min-width:34px}
+}
+
 /* The film can be interrupted at a decision point, without changing the
    running order, speaker notes, answers, or saved four-year story. */
 #mast #openDay{border:1px solid #1756485e;color:#18574d;font-size:.94em;padding-inline:.95em}
@@ -3367,6 +3417,7 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
  <div class="signature"><a class="webHome" aria-label="返回《九月之后》首页" title="返回首页" href="../"><svg aria-hidden="true" class="leaf"><use href="#ginkgo"/></svg>九月之后</a><span></span><i id="chapter"></i></div>
  <button id="backToIndex" hidden>回到理论索引</button>
  <nav aria-label="演示工具">
+  <button id="readPrinciple" hidden aria-keyshortcuts="T" aria-haspopup="dialog" aria-label="本页原理 T" title="本页原理 T"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><span>原理</span></button>
   <button id="openDay" aria-keyshortcuts="U" aria-haspopup="dialog" title="看校园实机 U"><svg><use href="#play"/></svg><span>3D 实机</span></button>
   <button id="motionSwitch" aria-keyshortcuts="K" aria-label="暂停动态画面"><svg><use href="#hold"/></svg></button>
   <button id="showIndex" title="目录 M" aria-keyshortcuts="M" aria-label="打开目录"><svg><use href="#chapters"/></svg><span>目录</span></button>
@@ -3517,7 +3568,7 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
   <div class="intro">
    <p class="eyebrow">消失的第八小节　 /　 吉他社</p>
    <h2>先听林屿弹，<br>换你<em>接四拍。</em></h2>
-   <p class="lead">音符碰到圆圈时，点弦或按数字键 1–4。跟不上可以切到分拍练习。</p>
+   <p class="lead">音符碰到圆圈时，点弦或按数字键 1–4。跟不上就先分拍试练，把记住音序和跟上节奏分开，再回到原速合起来试。</p>
    <p class="hint">先试玩，弹错可以重来。游戏里正式过关才推进故事，课堂体验不存档。</p>
    <button id="peekLesson" class="link"><svg aria-hidden="true"><use href="#chapters"/></svg>看游戏里的教学</button>
   </div>
@@ -3702,7 +3753,7 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
    <ol class="turns">
     <li><b>定个目标</b><p>一人操控，一人记账，一人留意程远的反应。第四人可以提出另一种想法。</p></li>
     <li><b>轮流试两次</b><p>先替明天省钱。下一轮换人操控，把“认识室友”放在第一位。</p></li>
-    <li><b>说说取舍</b><p>你得到了什么？又把什么留到以后？只谈角色就好。</p></li>
+    <li><b>说说取舍</b><p>对照两次结果，找一处改变和一处不变。只谈角色，解释为什么愿意付出这项代价。</p></li>
    </ol>
    <button class="primary" id="groupPlay">回到晚餐回合 <svg><use href="#arrow"/></svg></button>
   </div>
@@ -3827,7 +3878,7 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
   <div>
    <p class="eyebrow">大一　 /　 周四 · 09:20</p>
    <h2>没赴的约，<br>今天<em>还回吗？</em></h2>
-   <p class="lead">这两个邀请昨天都没赶上。<br>现在试着回一条消息。</p>
+   <p class="lead">昨天错过的时间补不回来，今天仍能回应对方。试着说明顾虑，再约一次具体的见面。</p>
    <div id="replyList" class="inlineRow optRow" role="group" aria-label="选择收信人">
     <button data-step></button><button data-step></button><button data-step>暂不回复</button>
    </div>
@@ -3964,7 +4015,7 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
  <div class="inner">
   <p class="eyebrow">试教方案　 /　 3–4 人一组</p>
   <h2>四十分钟，<em>两轮就够。</em></h2>
-  <p class="lead">只玩「空课两小时」。第二轮换人，从同一处出发，只改一个决定。</p>
+  <p class="lead">只玩「空课两小时」。第二轮换人，从同一处出发，只改一个决定。对照两次结果，再换一道题，看学生能否自己说清理由。</p>
   <div class="classPeriods" id="classSchedule" role="group" aria-label="五段课堂活动"></div>
   <div id="lessonTurn">
    <div aria-live="polite"><b id="turnTask"></b><p id="turnQuestion"></p></div>
@@ -3980,7 +4031,7 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
    <h2>换一道题，<br>还会<em>开口吗？</em></h2>
    <div class="inlineRow optRow" id="rubricMode" role="group" aria-label="查看题目与评分示例"><button data-step>课前题</button><button data-step>课后题</button><button data-step>看示例</button></div>
    <p class="lead" id="newCase"></p>
-   <p class="footLine">匿名配对，逐项看变化。两组交换题序，减少题目难度的影响。</p>
+   <p class="footLine">前后回答匿名配对，两组交换题序。分别看求助对象、请求和取舍是否更具体。选择不同也可以理由充分。</p>
   </div>
   <div class="notepaper" id="examine" aria-live="polite">
    <div class="stubHead"><span id="rubricHeader"></span><svg class="leaf" aria-hidden="true"><use href="#ginkgo"/></svg></div>
@@ -3999,7 +4050,8 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">成就归因</p>
      <h2>同样是 47 分，<br>下一步会一样吗？</h2>
-     <p class="learnDefinition">解释一次失利时，人会考虑原因在自己还是环境、是否稳定、能否由自己控制。觉得原因会一直存在，可能降低下一次的成功预期。</p>
+     <p class="learnDefinition">一次失利可以从三个角度解释。原因在自己还是环境中？下次还会存在吗？自己能改变多少？把原因看成一直不变，可能降低对下次成功的期待。</p>
+     <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>你准备带着哪一句话去答疑？</p>
      <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Weiner · 1985</cite></div>
     </div>
@@ -4015,7 +4067,8 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">反馈的层次</p>
      <h2>只告诉我“错了”，<br>我该改哪一步？</h2>
-     <p class="learnDefinition">反馈可以指向任务结果、解题过程和自我检查。目标越清楚，学生越容易把当前的差距变成下一次可执行的动作。</p>
+     <p class="learnDefinition">反馈要让人知道目标、差距和下一步。任务反馈指出量到了什么，过程反馈解释为什么停早了，自我调节反馈帮助学生独立检查。</p>
+     <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>如果从第 1 次开始计时，怎样量两个周期？</p>
      <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Hattie &amp; Timperley · 2007</cite></div>
     </div>
@@ -4033,7 +4086,8 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">自我效能感</p>
      <h2>看懂他弹，<br>我就敢接吗？</h2>
-     <p class="learnDefinition">自我效能感是对自己能否完成某项具体任务的判断。看别人做到提供示范，自己接住四拍又提供了不同的依据。</p>
+     <p class="learnDefinition">自我效能感是对自己能否完成某项具体任务的判断。看林屿示范给了我参照，亲手接住四拍又多了一次成功经验。把握和表现可以不同。</p>
+     <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>如果撤去数字谱，你有多大把握再来一次？</p>
      <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Bandura · 1977</cite></div>
     </div>
@@ -4049,7 +4103,8 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">学习支架</p>
      <h2>球终于进了，<br>可以收掉提示吗？</h2>
-     <p class="learnDefinition">支架随学习者当下的困难调整。等学生能自己判断，再逐步减少帮助，把控制权交还给学生。</p>
+     <p class="learnDefinition">学习支架要随困难调整。先给恰好够用的帮助，等学习者形成判断，再逐步撤去提示，把决定何时出手的责任交还给他。</p>
+     <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>你怎样区分“这球进了”和“学会了”？</p>
      <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>van de Pol 等 · 2010</cite></div>
     </div>
@@ -4065,7 +4120,8 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">自我调节学习</p>
      <h2>第一小时过去了，<br>还按原计划走吗？</h2>
-     <p class="learnDefinition">自我调节是一个循环。先定目标和策略，执行中监测进度，事后评价结果，再把经验带到下一轮计划。</p>
+     <p class="learnDefinition">自我调节学习包括前瞻、执行和反思。先确定目标和办法，行动中检查进度，结束后再用实际结果修正下一次计划。</p>
+     <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>哪一条新信息，让你愿意改动第二小时？</p>
      <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Zimmerman · 2002</cite></div>
     </div>
@@ -4080,7 +4136,8 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">情境期望—价值理论</p>
      <h2>多挣 6 元，<br>值得晚走两小时吗？</h2>
-     <p class="learnDefinition">做选择时，人会估计自己能不能完成、完成它有多重要，也会考虑投入和放弃的机会。同一份工作对不同人的价值可能不同。</p>
+     <p class="learnDefinition">人会同时权衡成功的把握和任务的主观价值。乐趣、对自己的意义和实际用途都会影响选择，投入的精力与放弃的机会也要算进去。</p>
+     <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>如果你已经答应参加合影，排序会变吗？</p>
      <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Eccles &amp; Wigfield · 2020</cite></div>
     </div>
@@ -4097,7 +4154,8 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">自我决定理论</p>
      <h2>第 328 张照片，<br>由谁决定？</h2>
-     <p class="learnDefinition">自主感关乎我是否认同自己的行动，胜任感关乎我能否有效完成它，关系需要关乎我能否与人相连。三个需要可以同时存在。</p>
+     <p class="learnDefinition">自主感来自认同自己的选择，胜任感来自感到自己能把事情做好，关系需要关乎彼此的联结。三个需要可以在同一次合作中得到支持。</p>
+     <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>如果夏芃愿意掌镜，却不想入镜，你怎么邀请她？</p>
      <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Ryan &amp; Deci · 2000</cite></div>
     </div>
@@ -4111,7 +4169,8 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">学校归属感</p>
      <h2>没说出心事，<br>也能被接住吗？</h2>
-     <p class="learnDefinition">学校归属感关乎学生是否觉得自己被接纳、受尊重、有人支持。安排一个同伴只是条件，互动带给当事人的感受还要听他自己说。</p>
+     <p class="learnDefinition">学校归属感指学生在学校中感到自己被接纳、尊重和支持。提供陪伴是外部条件，判断它有没有帮助，还要听接收者怎样理解这次互动。</p>
+     <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>换成你是小满，你更愿意接受哪种帮助？</p>
      <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Goodenow · 1993</cite></div>
     </div>
@@ -4128,7 +4187,8 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">元认知监控</p>
      <h2>我有多确定，<br>撤回键是谁按的？</h2>
-     <p class="learnDefinition">元认知监控包括检查自己知道什么、凭什么相信，以及还缺哪一步核对。当证据不足时，改变判断或策略本身就有意义。</p>
+     <p class="learnDefinition">元认知监控让人检查自己的判断。我有多确定？依据是什么？还缺什么？发现把推测当成事实时，可以调整把握程度，再选择核实办法。</p>
+     <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>如果只能增加一条记录，你最想查什么？</p>
      <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Flavell · 1979</cite></div>
     </div>
@@ -4143,7 +4203,8 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">同一性发展</p>
      <h2>你想把哪一种自己，<br>带到下个九月？</h2>
-     <p class="learnDefinition">探索是尝试不同可能，承诺是认同某个方向并愿意投入。经历新角色后，人仍可能重新考虑原来的方向。</p>
+     <p class="learnDefinition">同一性发展涉及探索与承诺。探索是试着了解不同的自己，承诺是认同某个方向并愿意持续投入。新的经历也可能让人重新考虑原来的选择。</p>
+     <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>写给十八岁的自己，哪件事你愿意再做一次？</p>
      <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Marcia · 1966 / Branje 等 · 2021</cite></div>
     </div>
@@ -4159,7 +4220,7 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
    <p class="eyebrow">设计初衷</p>
    <h2>填完志愿表，<br>然后呢？</h2>
    <p class="lead">学校和专业可以查。可小测只考了 47 分，考了 93 分的室友在楼下喊我打球，我该怎么回他？</p>
-   <p class="purpose">我想让县中高中生先在游戏里过一次这个下午，试着安排时间、开口求助，看看选择的后果。</p>
+   <p class="purpose">让县里的高中生先过一次这样的下午。先选，再看结果，最后换一种做法，练习向谁求助、怎样开口、愿意放下什么。</p>
    <div class="planSwitch" role="group" aria-label="对照填报时和开学后的问题">
     <button data-plan="0" aria-pressed="true">填报志愿时</button><button data-plan="1" aria-pressed="false">开学第一周</button>
    </div>
@@ -4196,9 +4257,9 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
    <p class="eyebrow">设计方法</p>
    <h2>把棋盘铺进校园。</h2>
    <dl class="translation">
-    <div><dt>地点格</dt><dd>玩家从南门出发，自己走到球场。</dd></div>
-    <div><dt>事件牌</dt><dd>程远当面邀你打球，你可以先想想。</dd></div>
-    <div><dt>时间筹码</dt><dd>课表上有两格，答应一件事就得为它留一小时。</dd></div>
+    <div><dt>地点格</dt><dd>从南门走到球场，先看见能向谁求助。</dd></div>
+    <div><dt>事件牌</dt><dd>程远当面邀你打球，玩家能答应、婉拒或另约时间。</dd></div>
+    <div><dt>时间筹码</dt><dd>每项活动占一格。保留两件事，也就放弃另外两次机会。</dd></div>
    </dl>
    <p class="formatNote">单机数字版 · 小组共用一台设备，轮换操作者。</p>
   </div>
@@ -4228,7 +4289,7 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
   <div>
    <p class="eyebrow">核心规则</p>
    <h2>四份邀请，<br>为什么只给两小时？</h2>
-   <p class="lead">让玩家先决定自己想保住什么，再说出为此愿意放下什么。</p>
+   <p class="lead">当四件事不能全做，取舍才看得见。选定两件事以后，再说出最想补回的那一件，想想这次选择的机会成本。</p>
    <div class="planSwitch" role="group" aria-label="比较假设与实际规则">
     <button data-limit="0">假设时间不限</button><button data-limit="1">游戏里的两小时</button>
    </div>
@@ -4555,5 +4616,5 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
  <div class="reelBottom"><div class="reelRoad"></div><button id="skipReel">下一幕 <svg><use href="#arrow"/></svg></button></div>
  <div class="reelMeter" aria-hidden="true"><i></i></div>
 </dialog>
-<script src="../media/e1931d44c22852a49b.js"></script><script data-app src="../media/4381426c3711cdfd53.js"></script>
+<script src="../media/e1931d44c22852a49b.js"></script><script data-app src="../media/572e5637aed77d615b.js"></script>
 </body></html>
