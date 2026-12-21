@@ -4004,7 +4004,77 @@ svg.postPrint{width:100%;height:100%;position:absolute;inset:0;z-index:-2;stroke
 @media(max-width:360px){
  #overlay.map:not(.storyMap) .options button[data-stroll]{font-size:12px;gap:.2em}
 }
-</style><link rel="canonical" href="https://luyi210.github.io/wangchuan-campus/play/">
+
+/* Keep the canvas full bleed. Only the touch controls need to clear the notch. */
+:root{
+ --screen-left:env(safe-area-inset-left,0px);
+ --screen-right:env(safe-area-inset-right,0px);
+ --screen-top:env(safe-area-inset-top,0px);
+ --screen-bottom:env(safe-area-inset-bottom,0px)
+}
+#rotationTip,.rotationRow{display:flex;align-items:center;gap:6px;color:#fff8e5;font-size:14px;line-height:1.35;text-shadow:none}
+#rotationTip{position:absolute;left:50%;translate:-50% 0;bottom:calc(6px + var(--screen-bottom));width:min(392px,calc(100% - 20px));padding:3px 5px 3px 12px;
+ background:linear-gradient(110deg,#123e44fa,#0c2939fa);box-shadow:0 4px 18px #03152242;border:1px solid #fee4a673;border-radius:13px}
+#rotationTip svg{color:var(--gold);width:24px;height:24px;flex:none;stroke-width:1.6}
+#rotationTip span,.rotationRow span{flex:1;text-wrap:pretty}
+#rotationTip button,.rotationRow button{min-height:44px;white-space:nowrap;padding:0 11px;border-radius:9px}
+#rotationTip button:focus-visible,.rotationRow button:focus-visible{outline-offset:1px}
+#rotationTip #tryLandscape,.rotationRow button{background:var(--gold);color:var(--navy);font-weight:650}
+#rotationTip button:disabled,.rotationRow button:disabled{opacity:.76}
+.rotationRow{margin:0 0 12px;padding-bottom:12px;border-bottom:1px solid #ffffff38}
+.rotationRow button{font-size:14px;background:#18424c;color:var(--gold);border:1px solid #ffe1a291}
+@media(orientation:landscape){
+ #rotationTip{display:none}
+}
+@media(orientation:portrait){
+ #rotationTip:not([hidden])+footer{visibility:hidden}
+}
+@media(max-width:359px){
+ #rotationTip{padding-left:8px;gap:4px;font-size:13px;width:calc(100% - 12px)}
+ #rotationTip button{padding:0 8px}
+}
+@media(pointer:coarse){
+ /* Padding also lets the HUD ResizeObserver remeasure the tutorial when
+    the safe area changes without a change to the viewport dimensions. */
+ #hud{padding:var(--screen-top) var(--screen-right) var(--screen-bottom) var(--screen-left)}
+ #hud header{left:max(var(--pad),var(--screen-left) + 6px);top:max(var(--pad),var(--screen-top) + 6px)}
+ #hud aside{right:max(var(--pad),var(--screen-right) + 6px);top:max(var(--pad),var(--screen-top) + 6px)}
+ #hud footer{left:max(var(--pad),var(--screen-left) + 6px);bottom:max(var(--pad)*.75,var(--screen-bottom) + 4px)}
+ #hud #stick{left:max(6vw,var(--screen-left) + 9px)}
+ #overlay.savePause{padding:max(9px,var(--screen-top) + 6px) max(13px,var(--screen-right) + 7px) max(9px,var(--screen-bottom) + 6px) max(13px,var(--screen-left) + 7px)}
+ #overlay.savePause article{max-width:100%;max-height:100%}
+}
+@media(pointer:coarse) and (orientation:portrait) and (max-width:600px){
+ #hud #stick{bottom:max(9vh,var(--screen-bottom) + 64px)}
+ #hud #weekStart{bottom:max(var(--pad) + 66px,var(--screen-bottom) + 63px)}
+}
+@media(pointer:coarse) and (orientation:portrait) and (max-height:610px){
+ #hud #stick{width:92px;height:92px}
+}
+@media(pointer:coarse) and (orientation:landscape) and (max-height:550px){
+ #hud #weekStart,#hud #postDoor,#hud #mobile{right:max(3vw,var(--screen-right) + 7px)}
+ #hud #walkPrompt[data-stop],#hud[data-lesson] #walkPrompt[data-stop]{right:max(3vw,var(--screen-right) + 7px)}
+ #hud #stick{bottom:max(9vh,var(--screen-bottom) + 34px)}
+}
+@media(pointer:coarse) and (orientation:landscape) and (max-width:699px) and (max-height:540px){
+ #hud header{top:max(9px,var(--screen-top) + 4px)}
+ #hud #stick{bottom:max(13vh,var(--screen-bottom) + 30px)}
+ #hud[data-lesson] #lesson{bottom:max(7px,var(--screen-bottom) + 3px)}
+ #hud footer{left:max(8px,var(--screen-left) + 3px)}
+ #hud #location{font-size:12px;letter-spacing:0;gap:2px}
+ #hud #location svg{width:16px}
+}
+@media(pointer:coarse) and (orientation:landscape) and (max-height:360px){
+ #hud .brand{height:34px}
+ #hud .brand strong{font-size:20px}
+ #hud .brand>svg{width:24px}
+ #hud .date{white-space:nowrap;gap:5px;margin-top:3px}
+ #hud .date svg,#hud #dateSky,#hud #lifeOpen i{display:none}
+ #hud header #quest{margin-top:3px;padding-block:2px}
+ #hud #quest span{font-size:15px}
+ #hud #stick{width:84px;height:84px}
+}
+</style><link rel="manifest" href="../app.webmanifest"><link rel="apple-touch-icon" href="../media/e5929cd4f3ee1c0fb7.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="九月之后"><meta name="mobile-web-app-capable" content="yes"><script defer src="../media/52b75b5133d2c06e63.js"></script><link rel="canonical" href="https://luyi210.github.io/wangchuan-campus/play/">
 <link rel="icon" type="image/svg+xml" href="../media/25080276615600cf03.svg">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="进入望川大学，探索四年的校园故事。">
@@ -4081,6 +4151,12 @@ svg.postPrint{width:100%;height:100%;position:absolute;inset:0;z-index:-2;stroke
   <div id="lessonText" role="status" aria-live="polite" aria-atomic="true"></div>
   <div class="inkSteps" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
  </section>
+ <section id="rotationTip" aria-label="横屏游玩" hidden>
+  <svg aria-hidden="true" viewBox="0 0 28 28"><path d="M4 11a10 10 0 0 1 13-7M14 1l3 3-3 3"/><rect x="4" y="12" width="21" height="13" rx="2.5"/><path d="M21 17v3"/></svg>
+  <span role="status">横屏视野更宽</span>
+  <button type="button" id="tryLandscape">全屏横玩</button>
+  <button type="button" id="keepPortrait">继续竖屏</button>
+ </section>
  <footer><div id="location"><svg><use href="#pin"/></svg><span></span></div>
   <div id="keys"><button id="getBall" type="button" title="西区篮球场 · 练球与单挑 B" aria-keyshortcuts="B" hidden><kbd>B</kbd> 打球</button><button id="getAir" type="button" aria-keyshortcuts="X" title="校园活动 X" hidden><kbd>X</kbd> 校园活动</button><button id="getBike" type="button" title="自由骑行 V" aria-keyshortcuts="V" hidden><kbd>V</kbd> 骑车</button><span><kbd>W A S D</kbd> 移动</span><span><kbd>Shift</kbd> 奔跑</span><span><svg><use href="#mouse"/></svg> 拖动视角</span><span><kbd>E</kbd> 互动</span><span id="findKey"><kbd>F</kbd> <span>跟随指引</span></span><span><kbd>M</kbd> 地图</span></div>
  </footer>
@@ -4114,7 +4190,7 @@ svg.postPrint{width:100%;height:100%;position:absolute;inset:0;z-index:-2;stroke
 <div id="saveSignal" role="status" aria-live="polite" hidden><svg aria-hidden="true"><use href="#ginkgo"/></svg><span></span></div>
 <div id="resumeInvite" hidden><button id="resumeLast"><svg aria-hidden="true"><use href="#book"/></svg><span><small>继续上次</small><b></b></span><kbd>↵</kbd></button><button aria-label="先逛校园" id="resumeLater"><svg aria-hidden="true"><use href="#closeI"/></svg></button></div>
 <script id="saveArt" type="application/json">{"south":"../media/2e81a4bb552e12ae9e.jpg","home":"../media/d722d9b4c2de913053.jpg","court":"../media/0a9db78c3d2838365d.jpg","meal":"../media/bdef57e4a2cb60e77d.jpg","courtClip":"../media/c574a2d6002acf7dd7.mp4","southClip":"../media/634530d9b7a0148fb0.mp4","mealClip":"../media/28c7587d14e460eced.mp4","grade":"../media/cc3fda1ad3b06cda5d.jpg","guitar":"../media/1e567413d9d9699211.webp","book":"../media/dc6c1802f0a7d3c313.jpg","lake":"../media/92b51552ad53f49dd1.jpg","dorm":"../media/19c9d7260d351339e4.jpg","lab":"../media/51f94e538ba573480e.jpg","september":"../media/15332bd2b867910429.webp","summer":"../media/27ad949c54fb629d2c.webp","hall":"../media/9f31aa308ac348f4ff.jpg","cat":"../media/0e00360996060343a9.jpg","buddies":"../media/8edd3aea9a0988eaed.webp"}</script>
-<script src="../media/e1931d44c22852a49b.js"></script><script data-app src="../media/a888d415f8fd96d839.js"></script></body></html>
+<script src="../media/a665bd5f44e9374834.js"></script><script data-app src="../media/2ddb510eb784f7ea17.js"></script></body></html>
 
 <!--
 Three.js 0.180.0

@@ -6,6 +6,14 @@
 
 在望川大学走过四年。逛校园、打篮球、去食堂做早餐，路过长椅时也可以停下来陪陪饭团。毕业时收到的来信，会提起你曾经的决定。
 
+## 下载与安装
+
+[下载主页](https://luyi210.github.io/wangchuan-campus/download/)提供安卓、iPhone、Mac 和 Windows 入口。手机支持添加到主屏幕，在当前浏览器中可点「保存离线游戏」。首次从主屏幕启动请联网。Mac 和 Windows 下载免安装 ZIP，解压后用 Chrome 或 Edge 打开「九月之后.html」。存档跟随当前浏览器和网址，换设备前请在存档管理中导出。
+
+手机打开游戏会尝试横屏。部分浏览器需要点「全屏横玩」或关闭竖排方向锁定后手动旋转。也可以保持竖屏，在暂停菜单里重新选择。
+
+[48 页汇报总览](https://luyi210.github.io/wangchuan-campus/report/overview/)按 8 个章节浏览。点任意一张缩略图可以从这一页开始讲。
+
 ## 分享给同学
 
 [保存 0.9.7 扫码海报](https://luyi210.github.io/wangchuan-campus/poster.jpg?v=097)，或直接发送[校园首页](https://luyi210.github.io/wangchuan-campus/)。扫码后可以进入游戏，也能观看 [0.9.7 宣传片《那天下午》](https://luyi210.github.io/wangchuan-campus/#film)。80 秒里，和程远打一场半场，骑车去镜湖，在吉他社登台，路过长椅时再陪饭团玩一会儿。影片带中英字幕。想看从南门走到食堂的连续实录，点首页下方的「校园实录」。

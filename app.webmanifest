@@ -1,0 +1,31 @@
+{
+  "name": "九月之后 · 望川大学",
+  "short_name": "九月之后",
+  "description": "从望川大学南门出发，自由探索一段属于自己的大学四年。",
+  "lang": "zh-CN",
+  "id": "./play/",
+  "start_url": "./play/",
+  "scope": "./",
+  "orientation": "landscape",
+  "display": "standalone",
+  "theme_color": "#083538",
+  "background_color": "#102e39",
+  "icons": [
+    {
+      "src": "media/b6a68704a0f5ca878d.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "media/36a0efea3b99de73e1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "games",
+    "education"
+  ]
+}

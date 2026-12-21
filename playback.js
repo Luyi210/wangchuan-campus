@@ -64,3 +64,59 @@ self.addEventListener('fetch',event=>{
   // or a second player reuses that same download and receives only its own bytes.
   event.respondWith(stream?fresh.then(r=>respond(r.body)):task.then(blob=>respond(blob.slice(a,b+1,type))))
 })
+
+// The asset list is taken from the built play page, including its inline
+// thumbnail map. A failed update must leave the previous version playable.
+const offlineFiles=["play/","app.webmanifest","media/e5929cd4f3ee1c0fb7.png","media/b6a68704a0f5ca878d.png","media/36a0efea3b99de73e1.png","media/52b75b5133d2c06e63.js","media/25080276615600cf03.svg","media/1dbb3388741d673670.jpg","media/cef8b45790d80aaafc.css","media/a7a610045811eb069a.js","media/2e81a4bb552e12ae9e.jpg","media/d722d9b4c2de913053.jpg","media/0a9db78c3d2838365d.jpg","media/bdef57e4a2cb60e77d.jpg","media/c574a2d6002acf7dd7.mp4","media/634530d9b7a0148fb0.mp4","media/28c7587d14e460eced.mp4","media/cc3fda1ad3b06cda5d.jpg","media/1e567413d9d9699211.webp","media/dc6c1802f0a7d3c313.jpg","media/92b51552ad53f49dd1.jpg","media/19c9d7260d351339e4.jpg","media/51f94e538ba573480e.jpg","media/15332bd2b867910429.webp","media/27ad949c54fb629d2c.webp","media/9f31aa308ac348f4ff.jpg","media/0e00360996060343a9.jpg","media/8edd3aea9a0988eaed.webp","media/a665bd5f44e9374834.js","media/2ddb510eb784f7ea17.js","media/abeb4fb858d9a0813d.webp","media/9920cd270abdfaa7cc.webp","media/4ce5be3e1c8e00b790.webp","media/fbea909a35569f897d.webp","media/84c39f0b658b47ebc1.webp","media/bcf1342912c863a5b7.webp","media/54bb73fb1cc532ba5c.webp","media/edd0dd421fe963a287.webp","media/88a58fd2f7822ad0e9.webp","media/955449a3d88bcb3a6b.webp","media/04c9bc2e4612b67b5a.webp","media/5cef24e8ae2fce41f4.webp","media/2db1af4db06d3064ef.webp","media/c858382174d1bb8cfa.webp","media/1c463d3ca90a67bfb5.webp","media/8c06a32930ed0325b3.webp","media/a731b33e38f6bbdacb.webp","media/a2f00e22d88b95f277.webp","media/9bd94a04d3eb5a5dcc.webp","media/da2de79365ed7ae27e.webp","media/dfe85c36ab438fb300.webp"]
+const prefix='wangchuan-game-'+self.registration.scope+'-'
+const activeName=prefix+'cb4298560372f37a'
+const entry=new URL('play/',self.registration.scope).href
+const urls=offlineFiles.map(f=>new URL(f,self.registration.scope).href)
+const allowed=new Set(urls)
+let preparing=null
+async function prepare(){
+ const active=await caches.open(activeName)
+ const listed=new Set((await active.keys()).map(r=>r.url))
+ const missing=urls.filter(url=>!listed.has(url))
+ if(missing.length){
+  // All or nothing. Require a matching game script in the returned HTML,
+  // even if an intermediary is still serving the previous Pages release.
+  const response=await fetch(entry,{cache:'reload'})
+  if(!response.ok||!(await response.text()).includes('media/2ddb510eb784f7ea17.js'))throw Error('version mismatch')
+  await active.addAll(missing.map(url=>new Request(url,{cache:'reload'})))
+ }
+ for(const name of await caches.keys()){
+  if(name!==activeName&&name.startsWith(prefix))await caches.delete(name)
+ }
+}
+self.addEventListener('message',e=>{
+ if(e.data?.action!=='save-campus'||!e.ports[0])return
+ if(!preparing)preparing=prepare().finally(()=>{preparing=null})
+ e.waitUntil(preparing.then(()=>e.ports[0].postMessage({ok:true}),()=>e.ports[0].postMessage({ok:false})))
+})
+async function cached(url){
+ const names=(await caches.keys()).filter(k=>k.startsWith(prefix))
+ if(names.includes(activeName)){
+  const hit=await caches.match(url,{cacheName:activeName})
+  if(hit)return hit
+ }
+ for(const name of names.reverse()){
+  if(name===activeName)continue
+  const hit=await caches.match(url,{cacheName:name})
+  if(hit)return hit
+ }
+}
+self.addEventListener('fetch',e=>{
+ const req=e.request
+ if(req.method!=='GET'||!req.url.startsWith(self.registration.scope)||req.headers.has('Range'))return
+ const u=new URL(req.url)
+ const nav=req.mode==='navigate'&&(u.origin+u.pathname===entry||u.origin+u.pathname===entry+'index.html')
+ if(nav){
+  e.respondWith(fetch(req).then(async r=>r.ok?r:(await cached(entry))||r).catch(async()=>await cached(entry)||Response.error()))
+ }else if(allowed.has(req.url)){
+  e.respondWith(cached(req.url).then(hit=>hit||fetch(req)))
+ }else if(/\/media\/[a-f0-9]{18}\.(js|css|webp|jpg|svg|png)$/.test(u.pathname)){
+  // An older game may still be saved when the new worker takes over.
+  e.respondWith(fetch(req).catch(async()=>await cached(req.url)||Response.error()))
+ }
+})
