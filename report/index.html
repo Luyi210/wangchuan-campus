@@ -3383,6 +3383,104 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
 }
 @media(prefers-reduced-motion:reduce){#movie .filmTools{transition:none}}
 @media print{#movie,#coverExtras,#coverActions,#playOpening{display:none!important}}
+
+/* On a projector the lower ticket moves beside the artwork. Only one
+   matrix is visible, so the camera cannot latch onto the share-page code. */
+.admission,.printEntry{display:none}
+.completeMode .ending .inner{
+ position:relative;display:grid;align-items:center;grid-template-columns:minmax(0,1fr) 51%;
+ gap:3%;margin:auto;width:min(100%,160vh);z-index:1
+}
+.completeMode .ending .intro{min-width:0;max-width:none}
+.completeMode .ending:before{background:linear-gradient(90deg,#0b3539 15%,#0b3337f2 30%,#092f34d6 47%,#08292e57 85%,#082b3025),linear-gradient(0deg,#082e34a1,transparent 40%)}
+.completeMode .ending h2{font-size:calc(3.51 * var(--scale));letter-spacing:0;line-height:1.32}
+.completeMode .ending #answerBack{font-size:1.03em;line-height:1.72;max-width:24em;padding-left:.9em;text-wrap:balance}
+.completeMode .ending .closeLine{font-size:1.03em}
+.completeMode .ending .actions{gap:.55em 1.12em;font-size:.9em;margin-top:1.36em}
+.completeMode .ending .primary{padding-inline:1.14em;gap:.7em}
+.completeMode .ending .credits{margin-top:1.12em;font-size:.91em}
+.completeMode .admission{
+ display:grid;grid-template-columns:49% 51%;align-items:stretch;isolation:isolate;position:relative;
+ background:#fff9e9;color:#0d403e;border-radius:.63em;box-shadow:0 .88em 2.6em #00191f50;
+ border:.28em solid #fffaeb;min-width:0;max-width:100%
+}
+.admission:before,.admission:after{
+ content:"";position:absolute;left:49%;top:0;width:.85em;aspect-ratio:1;background:#183c3f;
+ border:.19em solid #fff9e9;border-radius:50%;transform:translate(-50%,-55%);z-index:1;pointer-events:none
+}
+.admission:after{top:100%;transform:translate(-50%,-45%)}
+#viewPoster{
+ display:flex;flex-direction:column;align-items:stretch;justify-content:start;gap:0;min-width:0;
+ background:#073b3b;border-radius:.36em 0 0 .36em;overflow:hidden;position:relative
+}
+#viewPoster img{display:block;width:100%;aspect-ratio:1296/1870;object-fit:cover;object-position:top}
+#viewPoster span,#zoomCode span{display:flex;justify-content:center;gap:.55em;align-items:center;font-size:max(14px,.84em);font-weight:650;min-height:max(40px,2.55em)}
+#viewPoster span{color:#ffe09f;border-top:1px solid #ffe09f;flex:1}
+#viewPoster:hover span{background:#12554d;color:white}
+.ticketStub{display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:0;border-left:2px dashed #b99351;padding:5% 0 1.5%;background:linear-gradient(155deg,#fffdf4,#fff6df)}
+.ticketStub strong{font:900 1.84em/1.35 var(--serif);letter-spacing:.04em}
+.ticketStub>span{font-size:max(14px,.84em);color:#43615a;margin-top:.25em}
+#zoomCode{width:87%;flex-direction:column;min-width:0;gap:.6em;margin-top:.9em;cursor:zoom-in}
+#zoomCode img{display:block;width:100%;height:auto;aspect-ratio:1;background:white;box-shadow:0 0 0 1px #d7c49a;border-radius:.36em}
+#zoomCode:hover span,#zoomCode:focus-visible span{color:#ae4e24}
+#zoomCode kbd{font:600 .88em/1.4 var(--sans);padding:0 .42em}
+.alternateCampus #viewPoster,.alternateCampus .admission:before,.alternateCampus .admission:after{display:none}
+.alternateCampus .admission{display:block;width:53%;justify-self:center}
+.alternateCampus .ticketStub{border:none}
+#campusPass{background:#0c383a;color:var(--cream);max-height:97vh;max-height:97dvh;border:1px solid #f6e0aa66;border-radius:.63em}
+#campusPass::backdrop{background:#001b20df}
+#campusPass header{padding:.2em .28em .2em 1em;background:#0c383a;font-size:clamp(14px,2.2vh,26px)}
+#campusPass h2{font-size:1.16em;letter-spacing:.045em}
+#campusPass img{display:block;max-width:100%;height:auto}
+#campusPass a{display:flex;align-items:center;gap:.48em;color:#ffdd97;font-weight:650;min-height:46px}
+#campusPass a:hover{color:white}
+#campusPass a:focus-visible{outline-offset:-4px}
+#playPass a{flex-direction:column;gap:0}
+#playPass span{display:flex;gap:.65em;align-items:center;min-height:46px}
+#playPass img{width:min(84vw,calc(92vh - 100px));width:min(84vw,calc(92dvh - 100px));aspect-ratio:1}
+#sharePass img{width:min(88vw,calc((94vh - 106px)*.5625));width:min(88vw,calc((94dvh - 106px)*.5625));margin:auto}
+@media screen and (max-width:1080px){
+ .completeMode .ending .actions{font-size:14px;gap:.55em 1em}
+ .completeMode .ending .credits{margin-top:.7em}
+}
+@media screen and (max-width:920px) and (orientation:portrait), screen and (max-width:720px){
+ .completeMode .ending .inner{grid-template-columns:100%;gap:1.15em;width:min(100%,570px);padding:1em 0 1.45em}
+ .completeMode .ending .intro{font-size:clamp(15px,2.45vw,18px)}
+ .completeMode .ending h2{font-size:clamp(23px,7vw,40px)}
+ .completeMode .ending .actions{font-size:15px;margin-top:1em}
+ .completeMode .ending .actions .primary{font-size:15px;min-height:44px}
+ .completeMode .ending .credits{display:none}
+ .completeMode .ending .closeLine{font-size:1.07em;letter-spacing:0}
+ .completeMode .ending #answerBack{max-width:100%}
+ .completeMode .ending .background{width:100%;height:100%;opacity:.48;mask-image:none}
+ .completeMode .ending:before{background:linear-gradient(#092f33fa 0%,#092f33e6 36%,#092f3366 100%)}
+ .completeMode .admission{font-size:clamp(12px,3.6vw,20px)}
+ #zoomCode span,#viewPoster span{font-size:clamp(12px,3.5vw,16px);min-height:34px}
+ .ticketStub strong{font-size:1.6em}
+ .ticketStub>span{font-size:clamp(11px,3.1vw,16px)}
+ #zoomCode{margin-top:.7em;gap:.12em}
+ #zoomCode kbd{display:none}
+}
+@media screen and (orientation:landscape) and (max-height:550px) and (min-width:721px){
+ .completeMode .ending .inner{width:min(100%,191vh);grid-template-columns:minmax(0,1fr) 46%;gap:3%;padding:0}
+ .completeMode .ending .credits{display:none}
+ .completeMode .ending .actions{font-size:13px;gap:.25em .6em;margin-top:.7em}
+ .completeMode .ending .primary{min-height:40px}
+ .completeMode .ending #answerBack,.completeMode .ending .closeLine{font-size:14px;line-height:1.5;margin-top:.58em}
+ .completeMode .admission{font-size:13px}
+ .ticketStub>span,#zoomCode span,#viewPoster span{font-size:12px}
+ #zoomCode{margin-top:.45em;gap:.1em}
+ #zoomCode span,#viewPoster span{min-height:32px}
+}
+@media (pointer:coarse){#zoomCode kbd{display:none}}
+@media print{
+ #campusPass,.completeMode .admission:before,.completeMode .admission:after,#zoomCode span,#viewPoster span{display:none!important}
+ .completeMode .ending .inner{grid-template-columns:minmax(0,1fr) 51%;gap:3%;align-items:center}
+ .completeMode .admission{break-inside:avoid;box-shadow:none}
+ .completeMode .ending h2{font-size:3.4vw}
+ #zoomCode{width:81%;margin-top:.8em}
+ .printEntry{display:block;font-size:.82em;margin-top:.85em;font-weight:650}
+}
 </style>
 <link rel="canonical" href="https://luyi210.github.io/wangchuan-campus/report/">
 <link rel="icon" type="image/svg+xml" href="../media/25080276615600cf03.svg">
@@ -3776,7 +3874,23 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <button class="link" data-go="1"><svg><use href="#turn"/></svg>回到开场</button></div>
    <p class="reportOnly credits">谢谢大家</p><p id="finalEcho" class="local extraOnly" hidden></p>
    <p class="local extraOnly" id="finalHelp">按 Y 翻开「我的四年」，按 R 试一节空课。点左上角标题可回首页。</p>
- </div></div>
+ </div>
+ <aside class="admission" aria-label="九月之后 0.9.7 试玩海报">
+  <button id="viewPoster" aria-label="查看并保存完整的 0.9.7 宣传海报" aria-haspopup="dialog">
+   <img loading="lazy" decoding="async" data-art="invitePoster" alt="九月之后，大学四年，你想怎么过？南门迎新、半场之约、陪饭团玩和草地音乐会。">
+   <span>完整海报 <svg><use href="#full"/></svg></span>
+  </button>
+  <div class="ticketStub">
+   <strong>扫码进校园</strong>
+   <span>手机横屏玩 · 无需下载</span>
+   <button id="zoomCode" aria-label="放大游戏二维码" aria-keyshortcuts="G" aria-haspopup="dialog">
+    <img loading="lazy" decoding="async" data-art="admissionCode" alt="扫描二维码直接开始《九月之后》">
+    <span><svg><use href="#full"/></svg> 放大二维码 <kbd>G</kbd></span>
+   </button>
+   <a class="printEntry" href="https://luyi210.github.io/wangchuan-campus/play/">在线试玩《九月之后》</a>
+  </div>
+ </aside>
+ </div>
 </section>
 <section class="lessonPage openLine dark" id="page-17" data-name="第一句怎么说" data-thumb="hall" hidden>
  <img loading="lazy" decoding="async" id="askView" class="background" data-art="lab" alt="">
@@ -4427,6 +4541,22 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
  </article>
 </dialog>
 
+<dialog id="campusPass" aria-labelledby="passTitle">
+ <header>
+  <h2 id="passTitle">扫码进校园</h2>
+  <button data-dismiss aria-label="返回第 48 页"><svg><use href="#times"/></svg></button>
+ </header>
+ <div id="playPass">
+  <a href="https://luyi210.github.io/wangchuan-campus/play/" target="_blank" rel="noopener">
+   <img loading="lazy" decoding="async" data-art="admissionCode" alt="扫码或点击开始游戏">
+   <span>直接进入游戏 <svg><use href="#arrow"/></svg></span>
+  </a>
+ </div>
+ <div id="sharePass" hidden>
+  <img loading="lazy" decoding="async" data-art="invitePoster" alt="《九月之后》0.9.7 竖版海报，扫码选游戏或宣传片">
+  <a download="九月之后-0.9.7-扫码试玩海报.jpg" id="keepPoster">保存海报 <svg><use href="#arrow"/></svg></a>
+ </div>
+</dialog>
 <dialog id="teachingNotes" aria-labelledby="teachTitle">
  <header><h2 id="teachTitle">学习心理</h2><button data-dismiss aria-label="关闭讲解与出处"><svg><use href="#times"/></svg></button></header>
  <div id="teachBody"></div>
@@ -4616,5 +4746,5 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
  <div class="reelBottom"><div class="reelRoad"></div><button id="skipReel">下一幕 <svg><use href="#arrow"/></svg></button></div>
  <div class="reelMeter" aria-hidden="true"><i></i></div>
 </dialog>
-<script src="../media/e1931d44c22852a49b.js"></script><script data-app src="../media/572e5637aed77d615b.js"></script>
+<script src="../media/e1931d44c22852a49b.js"></script><script data-app src="../media/d3fac60030888ea6da.js"></script>
 </body></html>
