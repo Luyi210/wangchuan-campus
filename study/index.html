@@ -613,6 +613,119 @@ dialog nav{padding:10px 18px 24px}
 .toReportMobile{display:none}
 @media screen and (max-width:1039px){.toReportMobile{display:flex;margin:.8em 0 0}}
 @media print{.returnReport{display:none}}
+
+/* A teaching spread uses the same paper, ginkgo green and annotations as
+   the slides. Keep the comparison legible before the longer teaching text. */
+#techReferences{display:none}
+.completeMode .ending .intro #techReferences{
+ display:flex;align-items:center;justify-content:start;flex-wrap:wrap;gap:.2em .78em;
+ margin-top:.64em;min-height:44px;max-width:100%;padding:.52em 0 .15em;
+ border-top:1px solid #f7e2b265;color:#fff8ea;font-size:max(14px,.86em);white-space:normal;text-align:left
+}
+#techReferences b{color:#ffda86}
+#techReferences svg,#readAllTheories svg{width:1.2em;height:1.2em;stroke:currentColor;fill:none;stroke-width:1.8}
+#techReferences:hover b{text-decoration:underline;text-underline-offset:.3em}
+.completeMode .ending .intro .credits{margin-top:.85em}
+.atlasGuide{display:flex;align-items:center;gap:.4em 1.4em;flex-wrap:wrap;margin-top:1.2em}
+.atlasGuide .atlasNote{margin:0}
+#readAllTheories{font-weight:700;min-height:44px;color:#104f45;border-bottom:2px solid #bd6336}
+#readAllTheories:hover{color:#923b1f}
+.learnPage .studyLine [data-expound]{font-weight:700;color:var(--learnAccent);border-bottom-width:2px;padding-bottom:.15em}
+#teachingNotes:has(.fieldNotes),#teachingNotes:has(.toolBook){width:min(94vw,1580px);font-size:clamp(17px,min(1.53vw,2.72vh),27px)}
+#teachingNotes:has(.fieldNotes) header,#teachingNotes:has(.toolBook) header{padding:.28em .72em .28em 1.52em;z-index:3}
+#teachingNotes:has(.fieldNotes) header h2,#teachingNotes:has(.toolBook) header h2{font-size:1.09em;letter-spacing:.035em}
+#lessonNav{display:flex;align-items:center;gap:.3em;margin-left:auto}
+#lessonNav button{font-weight:600;min-width:44px;min-height:44px;border-radius:5px}
+#lessonNav button:disabled{opacity:.35}
+#lessonNav button:not(:disabled):hover,#lessonNav button:focus-visible{background:#ffffff25}
+#lessonNav [data-turn]{font-size:1.32em}
+#lessonNav output{color:#ffdc91;font:600 1em Georgia,var(--serif);white-space:nowrap}
+#lessonNav #jumpStudy{padding-inline:.75em;margin-left:.64em;font-size:.86em}
+#teachingNotes header button:focus-visible{outline:2px solid #ffd77c;outline-offset:-3px}
+#teachBody:has(.fieldNotes),#teachBody:has(.toolBook){padding:1.1em 1.7em 1.6em}
+.fieldNotes{min-width:0;color:#163e37;line-height:1.54;text-align:left;font-weight:500}
+.fieldNotes .folioLine{display:flex;gap:.18em 1em;align-items:baseline;justify-content:space-between;flex-wrap:wrap;color:#92411f;font-size:.92em}
+.fieldNotes cite{font:italic 1.02em/1.48 Georgia,serif;color:#3d5d54}
+.fieldNotes h3,.toolBook h3{margin:.23em 0 .3em;font:800 1.65em/1.34 var(--serif);color:#103e38;letter-spacing:0}
+.fieldNotes .fieldLead{margin:0 0 .78em;font-size:1.03em;text-wrap:pretty}
+.fieldNotes table{width:100%;border-collapse:collapse;table-layout:fixed;color:inherit;font-size:.98em;line-height:1.52}
+.fieldNotes th,.fieldNotes td{vertical-align:middle;padding:.48em .77em;text-align:left}
+.fieldNotes thead{background:#15554c;color:#fff8df}
+.fieldNotes thead th:first-child{width:16%}
+.fieldNotes thead th:nth-child(2){width:34%}
+.fieldNotes tbody tr{border-bottom:1px solid #aabdae}
+.fieldNotes tbody th{color:#8d3d1c;font-weight:750}
+.fieldNotes tbody td:last-child{background:#477a6a0c}
+.fieldNotes .fieldTake{margin:.88em 0 .4em;padding:.08em .92em;border-left:.2em solid #b55a29;line-height:1.6;background:transparent}
+.fieldNotes .fieldTake b{margin-right:.7em;white-space:nowrap;color:#8d3d1c}
+.fieldNotes+.teacherText{margin:1.65em auto 0;border-top:1px dashed #9aab94;padding-top:1em;max-width:51em}
+.fieldNotes+.teacherText h3:focus{outline:0}
+.readerCase .fieldNotes{font-size:1em;margin-top:1.4em}
+.readerCase .fieldNotes h3{font-size:1.32em}
+.toolBook h3{margin-top:0}
+.toolBook h4{font:700 1.21em/1.46 var(--serif);margin:0 0 .32em;color:#91451f}
+.toolCols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2em;margin:1.1em 0}
+.toolCols>div>div{border-top:1px solid #bac8b9;padding:.34em 0 .42em}
+.toolBook a{display:inline;color:#0b5b50;text-decoration:underline;text-decoration-color:#93b0a3;text-underline-offset:.19em;white-space:normal;overflow-wrap:anywhere;font-weight:700}
+.toolBook a:hover{color:#a3451d}
+.toolCols p{margin:.23em 0 0;line-height:1.5;font-size:.93em}
+.toolBook .assistNote{background:#f1ead9;padding:.7em 1em;font-size:.93em}
+.toolBook details{margin-top:.75em;border-bottom:1px solid #a3b5aa}
+.toolBook summary{cursor:pointer;padding:.45em 0;color:#164d43;font-weight:700}
+.toolBook details h4{margin-top:.7em;font-size:1em}
+.toolBook details .entryRef{margin-bottom:.8em}
+.toolBook small{display:block;color:#48655b;margin-top:.75em}
+@media screen and (min-width:961px){
+ #teachBody .fieldNotes{
+   min-height:calc(93vh - 5em);min-height:calc(93dvh - 5em);
+   display:flex;flex-direction:column;justify-content:space-evenly
+ }
+ #teachBody .fieldNotes h3{margin-top:0}
+ #teachBody .fieldNotes+.teacherText{margin-top:.85em}
+ #teachingNotes:has(.toolBook){font-size:clamp(16px,min(1.37vw,2.47vh),26px)}
+ #teachBody:has(.toolBook){padding-block:.9em 1.2em}
+ .toolCols{margin:.75em 0;gap:1.45em}
+ .toolCols>div>div{padding:.29em 0 .38em}
+ .toolCols p{margin:.1em 0 0;font-size:.975em}
+ .toolBook .assistNote{padding-block:.55em}
+ .toolBook details{margin-top:.3em}
+}
+@media screen and (min-width:960px) and (max-height:780px){
+ .atlasGuide{margin-top:.55em}
+ .completeMode .ending .intro .credits{margin-top:.52em}
+ .completeMode .ending .intro #techReferences{margin-top:.43em}
+ .fieldNotes th,.fieldNotes td{padding-block:.39em}
+}
+@media screen and (max-width:960px){
+ .toolCols{grid-template-columns:1fr;gap:1em}
+ .atlasGuide{margin-top:.6em}
+ #teachingNotes:has(.fieldNotes) header,#teachingNotes:has(.toolBook) header{padding:.25em .5em .25em .92em}
+ #teachBody:has(.fieldNotes),#teachBody:has(.toolBook){padding:1em}
+}
+@media screen and (max-width:760px){
+ #teachingNotes:has(.fieldNotes) header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0;padding:.1em .55em .25em .9em}
+ #teachingNotes:has(.fieldNotes) header h2,#teachingNotes:has(.toolBook) header h2{font-size:1em}
+ #teachingNotes:has(.fieldNotes) header [data-dismiss]{grid-area:1/2}
+ #lessonNav{grid-column:1/-1;width:100%;gap:0;border-top:1px solid #ffffff38}
+ #lessonNav #jumpStudy{margin-left:auto;padding-inline:.3em}
+ #lessonNav output{font-size:.93em}
+ .fieldNotes h3,.toolBook h3{font-size:1.32em}
+ .completeMode .ending .intro #techReferences{font-size:14px;gap:.2em .46em}
+ .fieldNotes .fieldLead{font-size:1em}
+ .fieldNotes table,.fieldNotes tbody,.fieldNotes tr,.fieldNotes th,.fieldNotes td{display:block;width:100%;font-size:1em}
+ .fieldNotes thead{position:absolute;clip-path:inset(50%);overflow:hidden;width:1px;height:1px}
+ .fieldNotes th,.fieldNotes td{padding:.12em 0}
+ .fieldNotes tr{padding:.54em 0}
+ .fieldNotes tbody tr:first-child{border-top:2px solid #125349}
+ .fieldNotes tbody td:last-child{background:none;color:#37675c;padding-left:.7em;border-left:2px solid #93afa1;margin:.34em 0}
+ .toolCols a{display:inline-block;padding:.45em 0}
+}
+@media (pointer:coarse){.learnPage .studyLine [data-expound]{min-height:44px}}
+@media print{
+ #readAllTheories,.atlasGuide{display:none!important}
+ .completeMode .ending .intro #techReferences{font-size:1.19vw;min-height:0}
+ .fieldNotes tr,.fieldNotes .fieldTake{break-inside:avoid}
+}
 </style><link rel="canonical" href="https://luyi210.github.io/wangchuan-campus/study/">
 <link rel="icon" type="image/svg+xml" href="../media/25080276615600cf03.svg">
 <meta name="referrer" content="no-referrer">
@@ -684,8 +797,16 @@ dialog nav{padding:10px 18px 24px}
         </div>
         <div class="reading">
           <div class="byline"><h2>成就归因</h2><i>Weiner · 1985</i></div>
-          <p class="definition">一次失利可以从三个角度解释。原因在自己还是环境中？下次还会存在吗？自己能改变多少？把原因看成一直不变，可能降低对下次成功的期待。</p>
+          <p class="definition">韦纳认为，人会判断失败源于自己还是环境、原因能否持续、自己能否控制。预期“下次还会失败”和“下次可以换个方法”，会影响再试的意愿。</p>
           <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
+          <article class="fieldNotes" data-topic="attribution">
+   <div class="folioLine"><b>韦纳的成就归因理论</b><cite>Weiner · 1985</cite></div>
+   <h3>同样考了 47 分，为什么有人还愿意再试？</h3>
+   <p class="fieldLead">人在意外失利后会寻找原因。对原因的看法影响下一次成功的预期，也影响羞愧、内疚或希望等感受，进而影响是否继续投入。</p>
+   <table aria-label="韦纳的成就归因理论与《学霸失格》"><thead><tr><th scope="col">三个维度</th><th scope="col">怎样理解原因</th><th scope="col">拿着试卷去答疑</th></tr></thead>
+   <tbody><tr><th scope="row">归因位置</th><td>原因在自己身上，还是在周围环境？</td><td>“我停表太早”指向操作，“后排看不清”指向条件。</td></tr><tr><th scope="row">稳定性</th><td>自己认为这个原因下次还会持续吗？</td><td>“我天生学不好”暗示未来也难改变，容易降低期待。</td></tr><tr><th scope="row">可控性</th><td>谁可以改变这个原因，怎样改？</td><td>我可以换停表规则。遮挡视线的问题可以请助教一起解决。</td></tr></tbody></table>
+   <p class="fieldTake"><b>回到课堂</b>“我能力差”和“我停表早”都指向自己，能采取的行动却不同。请同学各说一种办法，检验失分到底发生在哪一步。</p>
+  </article>
           <div class="teacherText"><h3>游戏里发生了什么</h3><p>角色得了 47 分，室友程远得了 93 分。《学霸失格》让玩家配对概念、重做单摆实验，再做补测。这里把面对同一张卷子时的三种解释写成课堂台词。</p><h3>为什么这样设计</h3><p>韦纳把原因分成三个维度，分别是归因位置、稳定性和可控性。把“我”当作原因，和“我能控制原因”是两回事。把失败归给永远不变的能力，可能让人预期下次还会失败。具体到一次做法，就可以设计检验。外部条件也可能确实妨碍学习，教师要允许学生提出证据。</p>
    <div class="workedComparison"><h3>同是“我的原因”，为什么后果不同？</h3><p>“我没有天分”和“我没核对方向”都把原因放在自己身上。前一句听起来很难改变，后一句能立刻试另一种做法。若换座位后仍分不清方向，就要回头检查对周期的理解。</p></div>
    <h3>请两位同学试一次</h3><p>请两位同学轮流当助教。第一轮只听“我不行”，第二轮听“我第二次过线就停了”。让助教各说下一句，比较哪句话给出了可操作的信息。</p><h3>听什么，记什么</h3><p>听解释里有没有可查的原因、求助对象和验证办法。例如请许之行只看自己停表的时机。</p>
@@ -736,15 +857,23 @@ dialog nav{padding:10px 18px 24px}
         </div>
         <div class="reading">
           <div class="byline"><h2>反馈的层次</h2><i>Hattie &amp; Timperley · 2007</i></div>
-          <p class="definition">反馈要让人知道目标、差距和下一步。任务反馈指出量到了什么，过程反馈解释为什么停早了，自我调节反馈帮助学生独立检查。</p>
+          <p class="definition">有效反馈回答三个问题。目标是什么？现在差在哪？下一步怎么改？反馈可以指向任务结果、解决过程、自我调节或个人。表扬聪明，很少说明该怎样停表。</p>
           <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
+          <article class="fieldNotes" data-topic="feedback">
+   <div class="folioLine"><b>哈蒂与蒂姆珀利的反馈模型</b><cite>Hattie &amp; Timperley · 2007</cite></div>
+   <h3>同样一句提示，能帮到下一次测量吗？</h3>
+   <p class="fieldLead">反馈要缩小当前表现和目标之间的差距。先问目标是什么、现在做到哪一步、接下来怎样改。回答这三个问题时，信息可以指向四个不同层次。</p>
+   <table aria-label="哈蒂与蒂姆珀利的反馈模型与《学霸失格》"><thead><tr><th scope="col">反馈对象</th><th scope="col">学生得到什么信息</th><th scope="col">单摆实验里的四句话</th></tr></thead>
+   <tbody><tr><th scope="row">任务</th><td>当前结果与目标相差多少。</td><td>“目标是一整个周期，这次只测了半个。”</td></tr><tr><th scope="row">过程</th><td>哪一步导致偏差，换什么方法。</td><td>“先看位置，再比方向。两次都向右才算回到起点。”</td></tr><tr><th scope="row">自我调节</th><td>用什么标准独立监控和纠错。</td><td>“换成两个周期。你怎么知道自己没多数一次？”</td></tr><tr><th scope="row">个人</th><td>对人的评价，往往缺少改法。</td><td>“你真聪明。”听到这句，下一次该看哪里？</td></tr></tbody></table>
+   <p class="fieldTake"><b>回到课堂</b>从第 1 次向右过线开始，第 3 次同向才满一周期，第 5 次满两个。请学生改从向左开始并解释理由，检查他掌握了哪条规则。</p>
+  </article>
           <div class="teacherText"><h3>游戏里发生了什么</h3><p>完整汇报第 11 页可先体验这个场景。在三维实验台上，第一回向右过线就按表。提前停下，屏幕会提示检查方向。再做补测，试着找出相隔两个周期的起止点，最后换成三圈。</p><h3>为什么这样设计</h3><p>反馈要回答目标在哪里、目前偏在哪里、下一步怎么办。模型区分任务、过程、自我调节和针对个人的反馈。知道结果能判断正误，解释过程能换策略，自我调节层的反馈帮助学生自己发现偏差。只评价人“很聪明”，几乎没交代怎样改。</p>
    <div class="workedComparison"><h3>把起点换掉，还能判断吗？</h3><p>从第 2 次向左过线开始，量两个周期，应该在第 6 次向左停表。让同学指着第 2、4、6 次，说明三个时刻中只有两个完整间隔。说“你真聪明”评价了人，却没有提供这条检查方法。</p></div>
    <h3>请两位同学试一次</h3><p>先给出“测短了”，等一位同学说改法。再显示方向。最后遮住说明，改问测三圈从第 1 次应该停在哪一次，要求说出平均周期的算法。</p><h3>听什么，记什么</h3><p>学生能否自己数间隔，并解释起点和终点为什么都要向右。新题应选第 7 次，总时间除以 3。</p>
    <p class="boundary"><strong>解释到哪一步</strong>这张图是等间隔的过线记录。找对编号只验证理解了一部分，实际操作的反应误差还需要秒表实测。</p>
    <h3>换到高中生活</h3><p>从第 2 次向左过线开始，量两个周期，最早何时停？如果总时间是 4.2 秒，周期是多少？</p><div class="jot"><label for="after-2">换题后，我会这样做</label><textarea id="after-2" autocomplete="off" spellcheck="false" data-key="after" rows="2" maxlength="1200" placeholder="换一个真实场景，写下自己的做法和依据。"></textarea></div><details><summary>一种可能的回答</summary><p>第 6 次同样向左过线时停。两次完整往复共 4.2 秒，平均周期为 2.1 秒。</p></details>
    <details class="crossRead"><summary>知道怎么改，为什么还不愿再试？</summary><p>学生可能已经知道要等到第五次，却仍认为这次考差证明自己没天分。可以先请他解释那张 47 分的卷子，再给同向过线的提示，分别记录他的解释和操作。</p><a class="pairRef" href="#case-1">去看《学霸失格》 · 成就归因 →</a></details>
-   <h3>研究依据 <small>联网可打开原文或题录</small></h3><p class="entryRef"><strong>J. Hattie &amp; H. Timperley (2007).</strong> The power of feedback. <cite>Review of Educational Research, 77(1), 81–112</cite>. <a href="https://assess.ucr.edu/sites/default/files/2019-02/hattietimperley_2007.pdf#page=23" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="查看 The power of feedback 的原始文献，联网打开">DOI 10.3102/003465430298487 ↗</a></p></div>
+   <h3>研究依据 <small>联网可打开原文或题录</small></h3><p class="entryRef"><strong>J. Hattie &amp; H. Timperley (2007).</strong> The power of feedback. <cite>Review of Educational Research, 77(1), 81–112</cite>. <a href="https://assess.ucr.edu/sites/default/files/2019-02/hattietimperley_2007.pdf#page=8" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="查看 The power of feedback 的原始文献，联网打开">DOI 10.3102/003465430298487 ↗</a></p></div>
           <details class="follow"><summary><small>答辩追问</small>记住第 5 个点就算学会了吗？</summary><p>换一个计时起点，或把两圈换成三圈。学生要自己找同向终点、解释总时间的除数，再去实验台操作。</p></details>
         </div>
       </div>
@@ -786,8 +915,16 @@ dialog nav{padding:10px 18px 24px}
         </div>
         <div class="reading">
           <div class="byline"><h2>自我效能感</h2><i>Bandura · 1977</i></div>
-          <p class="definition">自我效能感是对自己能否完成某项具体任务的判断。看林屿示范给了我参照，亲手接住四拍又多了一次成功经验。把握和表现可以不同。</p>
+          <p class="definition">班杜拉关注一个人对完成具体任务的把握。亲身成败、观察同伴、他人鼓励和紧张感都可能影响判断。遮谱之前先估计把握，再跟实际表现比一比。</p>
           <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
+          <article class="fieldNotes" data-topic="efficacy">
+   <div class="folioLine"><b>班杜拉的自我效能感理论</b><cite>Bandura · 1977</cite></div>
+   <h3>遮掉数字谱以前，先问自己有几成把握。</h3>
+   <p class="fieldLead">自我效能感是对自己在特定条件下能否完成一项任务的判断。它会影响尝试意愿、投入和遇挫后的坚持。对同一段旋律的把握，可能来自四种信息。</p>
+   <table aria-label="班杜拉的自我效能感理论与《消失的第八小节》"><thead><tr><th scope="col">信息来源</th><th scope="col">怎样形成判断</th><th scope="col">林屿教的四拍</th></tr></thead>
+   <tbody><tr><th scope="row">亲身经验</th><td>自己做成或失手的具体经历。</td><td>反复接错最后两拍，拆开练习后终于接上。</td></tr><tr><th scope="row">替代经验</th><td>看相似的同伴怎样克服困难。</td><td>同样刚入社的同学先慢弹再合起来，我也可以试试。</td></tr><tr><th scope="row">言语劝导</th><td>别人给出可信、具体的鼓励。</td><td>“前两拍你已经能独立完成，接着练第四弦转第三弦。”</td></tr><tr><th scope="row">生理与情绪</th><td>怎样解释心跳、紧张等感受。</td><td>上台前手心出汗，我把它理解成准备投入还是快要失败？</td></tr></tbody></table>
+   <p class="fieldTake"><b>回到课堂</b>先报遮谱弹对 1、2、4、3 的把握，再记实际弹对几拍。把握与表现可以不同。课堂这轮只核对音序，节拍还要另测。</p>
+  </article>
           <div class="teacherText"><h3>游戏里发生了什么</h3><p>完整汇报第 14 页可先体验这个场景。琴房里，林屿先弹四个音。四拍练习支持重听和分拍。这里沿用同一份琴谱，提供看谱、记谱和无提示复弹的短练习，不计故事成绩。</p><h3>为什么这样设计</h3><p>班杜拉讨论了亲身完成、观察他人、言语劝导以及身体感受等信息来源。看到同伴做成可以形成预期，亲自做成会给“我会不会”另一份证据。两者都不保证迁移到更难的演出。</p>
    <div class="workedComparison"><h3>弹得一样，为什么把握不同？</h3><p>两个人都接对了四拍。一人依赖数字提示，另一人已能闭眼复弹。请他们先估计下一次独立完成的把握，再试同一段音序。若要讨论节奏，还需要另外记录每次按键与节拍的偏差。</p></div>
    <h3>请两位同学试一次</h3><p>先请学生用手势报一次把握。看谱试弹，按“遮谱重弹”再试，再报一次把握。把“弹对几个音”和“下次有多大把握”写成两列。</p><h3>听什么，记什么</h3><p>听学生能否说出改变预期的依据，例如最后两音总会颠倒，拆开练过后才接得上。也接受把握没有变化的回答。</p>
@@ -836,8 +973,16 @@ dialog nav{padding:10px 18px 24px}
         </div>
         <div class="reading">
           <div class="byline"><h2>学习支架</h2><i>van de Pol 等 · 2010</i></div>
-          <p class="definition">学习支架要随困难调整。先给恰好够用的帮助，等学习者形成判断，再逐步撤去提示，把决定何时出手的责任交还给他。</p>
+          <p class="definition">支架要随困难调整，逐步撤去，把判断责任交还给学习者。游戏先提供慢放和容错。课堂上再恢复标准，听学生解释出手时机，观察能否独立完成。</p>
           <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
+          <article class="fieldNotes" data-topic="scaffold">
+   <div class="folioLine"><b>学习支架的三个特征</b><cite>van de Pol 等 · 2010</cite></div>
+   <h3>出手位置没变，为什么第二球进了？</h3>
+   <p class="fieldLead">学习者暂时无法独立完成任务时，教师可以针对困难提供支持。支架的强度要跟着表现变化，最终由学习者自己作判断。球场把这件事分成三步来观察。</p>
+   <table aria-label="学习支架的三个特征与《半场之约》"><thead><tr><th scope="col">教学动作</th><th scope="col">怎样提供帮助</th><th scope="col">程远的半场投篮</th></tr></thead>
+   <tbody><tr><th scope="row">按需调整</th><td>先找出卡在哪里，再给相应帮助。</td><td>没看懂绿区就先示范。看懂了却按晚，可试慢放。</td></tr><tr><th scope="row">逐步撤除</th><td>能说出判断依据后，减少提示。</td><td>在 74% 出手，绿区放宽后可以命中。课堂上再恢复原宽度。</td></tr><tr><th scope="row">移交责任</th><td>让学习者预判、操作、解释失误。</td><td>请他自己决定何时出手，再说下一球准备提前还是推迟。</td></tr></tbody></table>
+   <p class="fieldTake"><b>回到课堂</b>游戏提供慢放和容错。课堂再安排独立复测。若只记录命中率，判定放宽和学生进步这两个原因就会混在一起。</p>
+  </article>
           <div class="teacherText"><h3>游戏里发生了什么</h3><p>《半场之约》的第一轮投篮可以主动慢放，失手后命中区会变宽。下方用游戏的判定函数模拟同一次出手，保持出手位置不变，比较帮助条件。</p><h3>为什么这样设计</h3><p>研究者把按需要调整、逐渐撤除、转移责任看作支架的关键特征。游戏已经实现慢速和容错，后两步由课堂补上。教师先看错误出在时机还是规则理解，再决定提供什么提示。</p>
    <div class="workedComparison"><h3>怎样知道帮助可以撤走？</h3><p>让两位同学都在指针到达 74% 时出手。先看规则放宽如何改变结果，再回到相同的标准绿区，各自说出判断依据。若仍总是按晚，下一步可以先练观察指针，避免只靠继续放宽判定。</p></div>
    <h3>请两位同学试一次</h3><p>请听众先看同一个标记为什么会从区外变到区内。再回到原判定区，给学生一次独立的出手机会。请他用自己的话讲清在观察什么。</p><h3>听什么，记什么</h3><p>撤掉慢速和放宽条件后，能否解释何时出手，并在几次新尝试里调整。记录需要哪种帮助，而非只记进球数。</p>
@@ -885,8 +1030,16 @@ dialog nav{padding:10px 18px 24px}
         </div>
         <div class="reading">
           <div class="byline"><h2>自我调节学习</h2><i>Zimmerman · 2002</i></div>
-          <p class="definition">自我调节学习包括前瞻、执行和反思。先确定目标和办法，行动中检查进度，结束后再用实际结果修正下一次计划。</p>
+          <p class="definition">自我调节学习是一个循环。前瞻时确定目标和策略，执行时观察自己的表现，反思时解释结果、调整下一轮计划。改变安排和坚持原计划都需要依据。</p>
           <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
+          <article class="fieldNotes" data-topic="regulation">
+   <div class="folioLine"><b>齐默尔曼的自我调节学习模型</b><cite>Zimmerman · 2002</cite></div>
+   <h3>第一小时结束，什么理由值得你改变计划？</h3>
+   <p class="fieldLead">学习者围绕目标选择策略，行动中观察效果，结束后解释结果并更新下一轮计划。自我调节包含动机、策略和自我检查，排课只是让这个循环看得见的一种方式。</p>
+   <table aria-label="齐默尔曼的自我调节学习模型与《周三的空课》"><thead><tr><th scope="col">循环阶段</th><th scope="col">学习者要做的事</th><th scope="col">周三只剩两小时</th></tr></thead>
+   <tbody><tr><th scope="row">前瞻</th><td>把愿望写成能检查的目标，想好策略。</td><td>周四分享后，我希望后排同学也说得出为什么要同向过线。</td></tr><tr><th scope="row">执行</th><td>边做边看，当前做法是否有效。</td><td>替班后先试讲。若同伴仍然只看位置，第二小时可带着问题去答疑。</td></tr><tr><th scope="row">反思</th><td>用结果解释成败，再决定下次怎么做。</td><td>请同伴换个起点复述。若还是只背编号，下次先画两支方向箭头。</td></tr></tbody></table>
+   <p class="fieldTake"><b>回到课堂</b>坚持排练也可以有理由。若同伴已经听懂方向，四拍可以帮助说明周期。请学生指出支持原计划或改计划的那条新信息。</p>
+  </article>
           <div class="teacherText"><h3>游戏里发生了什么</h3><p>完整汇报第 21 页可先体验这个场景。游戏让玩家在答疑、球约、试排练和替班之间安排两小时。先定一个愿望，做完一项可以重排目标，周四再从拿到的两样资源中选开场。沿用课表里排好的第一小时，比较第二小时的三种安排。单独打开专题时，第一小时默认在驿站替班。</p><h3>为什么这样设计</h3><p>齐默曼区分前瞻、表现和自我反思。选一件事只是起点。学生说出原来的目标、执行中发现的差距、下次准备怎样调整，才让这一循环可观察。时间管理是其中一个载体。</p>
    <div class="workedComparison"><h3>课表没改，也可能发生了调节吗？</h3><p>两人都保留了排练。一人照着默认安排走，另一人先试讲、确认概念已经清楚，才把时间留给开场。区分这两种情况，要听见当时检查了什么，以及什么结果会让他改计划。</p></div>
    <h3>请两位同学试一次</h3><p>让同学先说想保住什么，再报出第一小时拿到的资源。替换第二小时，保留两张课表比较。请他说出改动前后的理由，允许坚持原计划。</p><h3>听什么，记什么</h3><p>回答里能否听到“我原想……做完发现……所以下次……”三步。若只是照着得分提示换选项，还需要追问。</p>
@@ -936,8 +1089,16 @@ dialog nav{padding:10px 18px 24px}
         </div>
         <div class="reading">
           <div class="byline"><h2>情境期望—价值理论</h2><i>Eccles &amp; Wigfield · 2020</i></div>
-          <p class="definition">人会同时权衡成功的把握和任务的主观价值。乐趣、对自己的意义和实际用途都会影响选择，投入的精力与放弃的机会也要算进去。</p>
+          <p class="definition">成功期望关乎“我做得到吗”。回答“值得做吗”，要考虑乐趣、个人意义、实际用途和付出的代价。经历和当下的处境会改变这些判断。</p>
           <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
+          <article class="fieldNotes" data-topic="value">
+   <div class="folioLine"><b>埃克尔斯与威格菲尔德的情境期望—价值理论</b><cite>Eccles &amp; Wigfield · 2020</cite></div>
+   <h3>咖啡角多给六元，为什么仍有人去摆摊？</h3>
+   <p class="fieldLead">人会考虑自己有多大把握完成任务，也会衡量这件事对自己值不值得。过去的经历、同伴的期待和眼下的角色，都会改变这两种判断。</p>
+   <table aria-label="埃克尔斯与威格菲尔德的情境期望—价值理论与《余额仅剩 37 元》"><thead><tr><th scope="col">权衡因素</th><th scope="col">学生会怎样问</th><th scope="col">苏禾的三份工单</th></tr></thead>
+   <tbody><tr><th scope="row">成功期望</th><td>我相信自己能把这份工作做好吗？</td><td>熟悉配方的人和第一次调饮的人，看待同一份工单会有差别。</td></tr><tr><th scope="row">内在与成就价值</th><td>做起来有趣吗？做好它对我意味着什么？</td><td>我享受调饮。也可能因为答应独立值班，想证明自己能够守约。</td></tr><tr><th scope="row">效用价值</th><td>这件事能帮助我实现什么目标？</td><td>咖啡角收入 18 元，旧物摊 12 元。多出的 6 元可以补餐费。</td></tr><tr><th scope="row">成本</th><td>要付出多少努力、压力和机会？</td><td>咖啡角 16:05 收工，比旧物摊晚 125 分钟，合影和画展都赶不上。</td></tr></tbody></table>
+   <p class="fieldTake"><b>回到课堂</b>把角色换成早已答应帮全班拍合影的人，再选一次工单。即使工资完全不变，错过合影的代价也可能变了。</p>
+  </article>
           <div class="teacherText"><h3>游戏里发生了什么</h3><p>亲手调三杯饮料、核对四个柜号，或给旧物找买家。咖啡角挣 18 元、16:05 收工。驿站 15 元、15:00。旧物摊 12 元、14:00。合影在 14:20，画展 15:20 停止入场。</p><h3>为什么这样设计</h3><p>成功期望指“我估计自己做得怎样”。主观价值可能来自乐趣、身份认同和实际用途，成本包含投入、担忧和放掉的其他机会。这里的工资和截止时间由程序计算，把握与重要程度要问学生本人。</p>
    <div class="workedComparison"><h3>两个人都去驿站，理由一样吗？</h3><p>一个人想保住画展，另一个人担心做不好饮料。可以把问题改成“如果三份工作的把握一样，你还会去驿站吗？”再追问“若画展明天也能看呢？”每次只换一个条件，更容易听清他在意什么。</p></div>
    <h3>请两位同学试一次</h3><p>第一轮替急着付材料费的同学选。第二轮换成答应替全班掌镜的人。每个人都先说最熟悉哪项任务，再把一项得失说清。两轮保持工作规则不变。</p><h3>听什么，记什么</h3><p>学生能否同时谈把握、看重的结果和至少一个机会成本。“我更会分拣，也想赶画展，愿意少拿三元”是一个可讨论的理由。</p>
@@ -984,8 +1145,16 @@ dialog nav{padding:10px 18px 24px}
         </div>
         <div class="reading">
           <div class="byline"><h2>自我决定理论</h2><i>Ryan &amp; Deci · 2000</i></div>
-          <p class="definition">自主感来自认同自己的选择，胜任感来自感到自己能把事情做好，关系需要关乎彼此的联结。三个需要可以在同一次合作中得到支持。</p>
+          <p class="definition">动机也有质量之分。认同参展和怕被同伴埋怨，都能让人点头。支持自主、胜任和关系三种心理需要，有助于一个人自愿投入并认同活动的意义。</p>
           <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
+          <article class="fieldNotes" data-topic="determination">
+   <div class="folioLine"><b>瑞安与德西的自我决定理论</b><cite>Ryan &amp; Deci · 2000</cite></div>
+   <h3>同样答应参加摄影展，心里的理由一样吗？</h3>
+   <p class="fieldLead">有人因认同作品的意义而参展，有人担心拒绝后会让同伴失望。自我决定理论关注动机的质量。环境怎样支持三种基本心理需要，会影响一个人能否自愿投入。</p>
+   <table aria-label="瑞安与德西的自我决定理论与《合照里少了一个人》"><thead><tr><th scope="col">心理需要</th><th scope="col">从当事人的角度问</th><th scope="col">夏芃与第 328 张照片</th></tr></thead>
+   <tbody><tr><th scope="row">自主</th><td>这是我愿意认同的决定吗？</td><td>可以先看样片，再决定留在私人相册还是公开展览。</td></tr><tr><th scope="row">胜任</th><td>我能运用本领并感到自己做得到吗？</td><td>让夏芃自己选取景和曝光，看到调整后湖面的细节。</td></tr><tr><th scope="row">关系</th><td>彼此在意、可以信赖对方吗？</td><td>她想拍镜湖，我帮她扶稳三脚架。两个人各自都能参与。</td></tr></tbody></table>
+   <p class="fieldTake"><b>回到课堂</b>愿意掌镜、愿意入镜、同意公开，是三个需要分别确认的问题。玩家冲印成功，不能替夏芃回答她为什么愿意参加。</p>
+  </article>
           <div class="teacherText"><h3>游戏里发生了什么</h3><p>夏芃替大家拍了 327 张照片。玩家拼样片、调曝光、按住显影，随后在私人相册、三人参展和由她掌镜拍湖之间选择。结局由具体约定决定。</p><h3>为什么这样设计</h3><p>选择按钮的数量无法直接说明自主。关键在于能否理解、认同并表达自己的意愿。曝光反馈可以让人体验胜任，商量用途可以支持关系。请把玩家的操作体验与故事人物的感受分开。</p>
    <div class="workedComparison"><h3>同意合影，就同意参展了吗？</h3><p>请两位同学轮流扮演摄影者和入镜者。分别商量是否入镜、谁能看、能否展出。再把“你必须一起拍”改成“你愿意帮我掌镜吗”，听听接到邀请的人是否觉得自己能拒绝。</p></div>
    <h3>请两位同学试一次</h3><p>先让一位同学替摄影师发言，另一位扮演邀请人。先问用途和意愿，再按快门。保持选择相同，把邀请从“大家都上了”改成“你想怎么参加”，听同学如何描述差别。</p><h3>听什么，记什么</h3><p>有没有征询对方、给出拒绝或替代的余地，同时谈到共同活动？也可以问操作者在哪一步感到自己更会使用相机。</p>
@@ -1035,8 +1204,16 @@ dialog nav{padding:10px 18px 24px}
         </div>
         <div class="reading">
           <div class="byline"><h2>学校归属感</h2><i>Goodenow · 1993</i></div>
-          <p class="definition">学校归属感指学生在学校中感到自己被接纳、尊重和支持。提供陪伴是外部条件，判断它有没有帮助，还要听接收者怎样理解这次互动。</p>
+          <p class="definition">学校归属感指学生感到自己被接纳、被尊重、有机会参与、能得到支持。邀请是他人的行动。对方是否感到自己是其中一员，还要听他的感受。</p>
           <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
+          <article class="fieldNotes" data-topic="belonging">
+   <div class="folioLine"><b>古德诺的学校归属感研究</b><cite>Goodenow · 1993</cite></div>
+   <h3>程远留下的那盏灯，谁能解释它的意义？</h3>
+   <p class="fieldLead">学校归属感关心学生在多大程度上感到自己是学校的一员。古德诺从青少年自身的感受出发，考察他们是否觉得自己被接纳、受到尊重、能参与并获得支持。</p>
+   <table aria-label="古德诺的学校归属感研究与《第一顿饭与大二迎新》"><thead><tr><th scope="col">观察角度</th><th scope="col">把问题交给接收者</th><th scope="col">从室友到迎新学长</th></tr></thead>
+   <tbody><tr><th scope="row">接纳与尊重</th><td>我可以表达不安，也可以暂时不说吗？</td><td>程远说“没人催了，反倒有点慌”。先听听他愿不愿意聊。</td></tr><tr><th scope="row">参与机会</th><td>我有自己的位置，能决定怎样加入吗？</td><td>大二迎新时问小满，想跟大家走，还是先看一眼地图？</td></tr><tr><th scope="row">可获得的支持</th><td>我需要帮忙时，知道有谁愿意接住我吗？</td><td>画一条去明德楼的路，或给晚归的人留一盏灯。</td></tr></tbody></table>
+   <p class="fieldTake"><b>回到课堂</b>换到小满的位置说一句感受。有人愿意带路，也有人希望先独处。只看收到几条消息，很难知道当事人有没有感到被接纳。</p>
+  </article>
           <div class="teacherText"><h3>游戏里发生了什么</h3><p>序章里程远说自己有些慌。玩家可以说自己也怕、一起写路线，或安静吃完。次日消息不同。大二若把第一晚的经历带去迎新，带小满去的地点也会不同。</p><h3>为什么这样设计</h3><p>理解归属感要从当事人的感受出发。这段故事把可以感受到的支持具体化为一句回应、一个地点和一次可拒绝的邀请。先经历被帮助，再站到接新生的一侧，能让学生比较施助者和受助者的视角。</p>
    <div class="workedComparison"><h3>同一盏灯，为什么可能有两种感受？</h3><p>有人把留灯理解成“有人等我”，也有人盼着对方主动问一句。先请接收者描述感受，再让帮助者说出原意。两句话不一致时，请他们商量下一次怎样邀请才更舒服。</p></div>
    <h3>请两位同学试一次</h3><p>请一位同学替程远回消息，另一位替小满说“我现在想不想接受”。再换角色。允许使用第三人称，不要求披露自己的孤独经历。</p><h3>听什么，记什么</h3><p>学生能否指出哪句回应让人觉得有位置，也能提出另一种不强迫倾诉的陪伴方式？记下他们的原话。</p>
@@ -1084,8 +1261,16 @@ dialog nav{padding:10px 18px 24px}
         </div>
         <div class="reading">
           <div class="byline"><h2>元认知监控</h2><i>Flavell · 1979</i></div>
-          <p class="definition">元认知监控让人检查自己的判断。我有多确定？依据是什么？还缺什么？发现把推测当成事实时，可以调整把握程度，再选择核实办法。</p>
+          <p class="definition">把四份记录按时间排好，是在处理材料。再问自己“这些材料足够让我下结论吗”，就是在监控判断。发现证据缺口以后，可以降低把握、重新核实。</p>
           <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
+          <article class="fieldNotes" data-topic="monitoring">
+   <div class="folioLine"><b>弗拉维尔的元认知监控</b><cite>Flavell · 1979</cite></div>
+   <h3>四条证词都连对了，谁撤回了报告？</h3>
+   <p class="fieldLead">认知活动帮助我们处理材料。元认知让我们回头检查自己理解了多少、判断是否有根据。发现目标和现有证据有差距，就需要调整把握，选择新的核实策略。</p>
+   <table aria-label="弗拉维尔的元认知监控与《谁动了毕业设计》"><thead><tr><th scope="col">检查步骤</th><th scope="col">我在检查什么</th><th scope="col">毕业设计的撤回记录</th></tr></thead>
+   <tbody><tr><th scope="row">明确目标</th><td>题目要我证明的究竟是哪件事？</td><td>修改公式、发现结果减半、撤回报告是三个不同动作。</td></tr><tr><th scope="row">监控把握</th><td>我有多确定？这份材料支持到哪一步？</td><td>20:04 有人改过公式，20:16 有人询问。先后顺序可以确定。</td></tr><tr><th scope="row">调节策略</th><td>还缺什么，哪份材料会让我改判？</td><td>要查撤回操作的账户和时间，再与当事人的访谈核对。</td></tr></tbody></table>
+   <p class="fieldTake"><b>回到课堂</b>请先报出自己有几成把握，再指出最能支持判断的一条记录。能说清“目前只知道公式改过，撤回人还不清楚”，就是一次有依据的修正。</p>
+  </article>
           <div class="teacherText"><h3>游戏里发生了什么</h3><p>在实验室的板子上拖动线头，把四名同学连到相机原片、版本差异、未读消息和收件箱，再判断记录能证明什么。此处停在连线结束的时刻，后续访谈还没发生。</p><h3>为什么这样设计</h3><p>任务要求判断“谁按了撤回”。能把时间排对，是对材料的处理。问自己“这条记录足以支撑我的判断吗”，再决定去查日志还是询问当事人，是对自己认知过程的检查和调节。</p>
    <div class="workedComparison"><h3>补上什么证据才足够？</h3><p>如果操作记录只显示账号，还要考虑是否共用账号。请同学把“可以确认的事件”“暂时的解释”“可能推翻解释的证据”分开说。访谈后再检查哪一项真的改变了自己的判断。</p></div>
    <h3>请两位同学试一次</h3><p>只给出四条记录。先请同学口头报一个把握程度，再请他指出支持推断的具体一行。若没有，保留待确认。接着讨论什么新证据会改变判断。</p><h3>听什么，记什么</h3><p>区分“20:16 有人问数值”和“某人操作了文件”。听学生能否下调把握、说明缺口，并提出能区分两种解释的查证办法。</p>
@@ -1133,8 +1318,16 @@ dialog nav{padding:10px 18px 24px}
         </div>
         <div class="reading">
           <div class="byline"><h2>同一性发展</h2><i>Marcia · 1966 / Branje 等 · 2021</i></div>
-          <p class="definition">同一性发展涉及探索与承诺。探索是试着了解不同的自己，承诺是认同某个方向并愿意持续投入。新的经历也可能让人重新考虑原来的选择。</p>
+          <p class="definition">马西亚用探索与承诺来理解同一性。有没有认真比较其他方向？愿意持续投入哪一个？两者的组合形成四种状态，新的经历也可能让人重新选择。</p>
           <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
+          <article class="fieldNotes" data-topic="identity">
+   <div class="folioLine"><b>马西亚的同一性状态模型</b><cite>Marcia · 1966 / Branje 等 · 2021</cite></div>
+   <h3>试过哪些生活，又愿意继续投入哪一种？</h3>
+   <p class="fieldLead">探索指认真比较不同的生活方向，承诺指对某个方向形成认同并愿意投入。把两者交叉，可以理解四种同一性状态。以下用离校时的自述举例。</p>
+   <table aria-label="马西亚的同一性状态模型与《明天，我们就毕业了》"><thead><tr><th scope="col">同一性状态</th><th scope="col">探索与承诺</th><th scope="col">假如毕业生这样说</th></tr></thead>
+   <tbody><tr><th scope="row">弥散</th><td>尚未认真探索，也还没有明确承诺。</td><td>“没想过毕业后还想做什么，过段时间再说吧。”</td></tr><tr><th scope="row">早闭</th><td>缺少自主探索，已经作出承诺。</td><td>“大家都说我应该留在乐团，我就这么定了。”</td></tr><tr><th scope="row">延缓</th><td>正在积极探索，承诺尚未确定。</td><td>“我在试排练和校园志愿服务，想再了解两边的日常。”</td></tr><tr><th scope="row">达成</th><td>经历探索后，形成当前认同的承诺。</td><td>“都试过以后，我愿意每周留一个下午带新人练琴。”</td></tr></tbody></table>
+   <p class="fieldTake"><b>回到课堂</b>四种状态没有固定先后。新的经历也会使人重新考虑。离校前选两站可以引出谈话，判断一个人的发展还需要听更长时间的经历。</p>
+  </article>
           <div class="teacherText"><h3>游戏里发生了什么</h3><p>在 306 摆好四件行李。第一站返场演奏或陪饭团玩，第二站复刻合影或调三杯饮料。两次选择组合出四种告别。自己写完一句话，亲手挂回钥匙。</p><h3>为什么这样设计</h3><p>青春期到成年早期，人会探索自己重视的关系、兴趣与角色，也会形成或修订投入的方向。游戏把这种尝试压缩成两站和一句回看。曾经的选择可以成为叙述自己的材料，但没有唯一结论。</p>
    <div class="workedComparison"><h3>喜欢一次，和愿意坚持有什么差别？</h3><p>把“我喜欢今天一起弹琴”接成“下周三我愿意去试一次合奏”。再问，如果发现自己更喜欢幕后编曲，计划可以怎样改？允许重新选择，才能讨论探索和投入怎样相互影响。</p></div>
    <h3>请两位同学试一次</h3><p>第一轮照最想做的事走完两站。第二轮只换一站。请学生以角色口吻说“这一路我在意什么”，再把它写成下一周能完成的一个小行动。文字留给自己。</p><h3>听什么，记什么</h3><p>听学生能否说出两个可能角色、支持某个方向的一段具体经历，以及下一步愿意尝试的事情。暂时没决定，也可说明还要探索的方向。</p>
@@ -1165,4 +1358,4 @@ dialog nav{padding:10px 18px 24px}
   <button id="download" class="reveal" disabled>导出手记 TXT</button>
  </div>
 </dialog>
-<script src="../media/a665bd5f44e9374834.js"></script><script data-app src="../media/92afd5f3eba94a351f.js"></script></body></html>
+<script src="../media/a665bd5f44e9374834.js"></script><script data-app src="../media/4622fd8dc59f696f65.js"></script></body></html>

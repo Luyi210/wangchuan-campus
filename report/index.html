@@ -3481,6 +3481,119 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
  #zoomCode{width:81%;margin-top:.8em}
  .printEntry{display:block;font-size:.82em;margin-top:.85em;font-weight:650}
 }
+
+/* A teaching spread uses the same paper, ginkgo green and annotations as
+   the slides. Keep the comparison legible before the longer teaching text. */
+#techReferences{display:none}
+.completeMode .ending .intro #techReferences{
+ display:flex;align-items:center;justify-content:start;flex-wrap:wrap;gap:.2em .78em;
+ margin-top:.64em;min-height:44px;max-width:100%;padding:.52em 0 .15em;
+ border-top:1px solid #f7e2b265;color:#fff8ea;font-size:max(14px,.86em);white-space:normal;text-align:left
+}
+#techReferences b{color:#ffda86}
+#techReferences svg,#readAllTheories svg{width:1.2em;height:1.2em;stroke:currentColor;fill:none;stroke-width:1.8}
+#techReferences:hover b{text-decoration:underline;text-underline-offset:.3em}
+.completeMode .ending .intro .credits{margin-top:.85em}
+.atlasGuide{display:flex;align-items:center;gap:.4em 1.4em;flex-wrap:wrap;margin-top:1.2em}
+.atlasGuide .atlasNote{margin:0}
+#readAllTheories{font-weight:700;min-height:44px;color:#104f45;border-bottom:2px solid #bd6336}
+#readAllTheories:hover{color:#923b1f}
+.learnPage .studyLine [data-expound]{font-weight:700;color:var(--learnAccent);border-bottom-width:2px;padding-bottom:.15em}
+#teachingNotes:has(.fieldNotes),#teachingNotes:has(.toolBook){width:min(94vw,1580px);font-size:clamp(17px,min(1.53vw,2.72vh),27px)}
+#teachingNotes:has(.fieldNotes) header,#teachingNotes:has(.toolBook) header{padding:.28em .72em .28em 1.52em;z-index:3}
+#teachingNotes:has(.fieldNotes) header h2,#teachingNotes:has(.toolBook) header h2{font-size:1.09em;letter-spacing:.035em}
+#lessonNav{display:flex;align-items:center;gap:.3em;margin-left:auto}
+#lessonNav button{font-weight:600;min-width:44px;min-height:44px;border-radius:5px}
+#lessonNav button:disabled{opacity:.35}
+#lessonNav button:not(:disabled):hover,#lessonNav button:focus-visible{background:#ffffff25}
+#lessonNav [data-turn]{font-size:1.32em}
+#lessonNav output{color:#ffdc91;font:600 1em Georgia,var(--serif);white-space:nowrap}
+#lessonNav #jumpStudy{padding-inline:.75em;margin-left:.64em;font-size:.86em}
+#teachingNotes header button:focus-visible{outline:2px solid #ffd77c;outline-offset:-3px}
+#teachBody:has(.fieldNotes),#teachBody:has(.toolBook){padding:1.1em 1.7em 1.6em}
+.fieldNotes{min-width:0;color:#163e37;line-height:1.54;text-align:left;font-weight:500}
+.fieldNotes .folioLine{display:flex;gap:.18em 1em;align-items:baseline;justify-content:space-between;flex-wrap:wrap;color:#92411f;font-size:.92em}
+.fieldNotes cite{font:italic 1.02em/1.48 Georgia,serif;color:#3d5d54}
+.fieldNotes h3,.toolBook h3{margin:.23em 0 .3em;font:800 1.65em/1.34 var(--serif);color:#103e38;letter-spacing:0}
+.fieldNotes .fieldLead{margin:0 0 .78em;font-size:1.03em;text-wrap:pretty}
+.fieldNotes table{width:100%;border-collapse:collapse;table-layout:fixed;color:inherit;font-size:.98em;line-height:1.52}
+.fieldNotes th,.fieldNotes td{vertical-align:middle;padding:.48em .77em;text-align:left}
+.fieldNotes thead{background:#15554c;color:#fff8df}
+.fieldNotes thead th:first-child{width:16%}
+.fieldNotes thead th:nth-child(2){width:34%}
+.fieldNotes tbody tr{border-bottom:1px solid #aabdae}
+.fieldNotes tbody th{color:#8d3d1c;font-weight:750}
+.fieldNotes tbody td:last-child{background:#477a6a0c}
+.fieldNotes .fieldTake{margin:.88em 0 .4em;padding:.08em .92em;border-left:.2em solid #b55a29;line-height:1.6;background:transparent}
+.fieldNotes .fieldTake b{margin-right:.7em;white-space:nowrap;color:#8d3d1c}
+.fieldNotes+.teacherText{margin:1.65em auto 0;border-top:1px dashed #9aab94;padding-top:1em;max-width:51em}
+.fieldNotes+.teacherText h3:focus{outline:0}
+.readerCase .fieldNotes{font-size:1em;margin-top:1.4em}
+.readerCase .fieldNotes h3{font-size:1.32em}
+.toolBook h3{margin-top:0}
+.toolBook h4{font:700 1.21em/1.46 var(--serif);margin:0 0 .32em;color:#91451f}
+.toolCols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2em;margin:1.1em 0}
+.toolCols>div>div{border-top:1px solid #bac8b9;padding:.34em 0 .42em}
+.toolBook a{display:inline;color:#0b5b50;text-decoration:underline;text-decoration-color:#93b0a3;text-underline-offset:.19em;white-space:normal;overflow-wrap:anywhere;font-weight:700}
+.toolBook a:hover{color:#a3451d}
+.toolCols p{margin:.23em 0 0;line-height:1.5;font-size:.93em}
+.toolBook .assistNote{background:#f1ead9;padding:.7em 1em;font-size:.93em}
+.toolBook details{margin-top:.75em;border-bottom:1px solid #a3b5aa}
+.toolBook summary{cursor:pointer;padding:.45em 0;color:#164d43;font-weight:700}
+.toolBook details h4{margin-top:.7em;font-size:1em}
+.toolBook details .entryRef{margin-bottom:.8em}
+.toolBook small{display:block;color:#48655b;margin-top:.75em}
+@media screen and (min-width:961px){
+ #teachBody .fieldNotes{
+   min-height:calc(93vh - 5em);min-height:calc(93dvh - 5em);
+   display:flex;flex-direction:column;justify-content:space-evenly
+ }
+ #teachBody .fieldNotes h3{margin-top:0}
+ #teachBody .fieldNotes+.teacherText{margin-top:.85em}
+ #teachingNotes:has(.toolBook){font-size:clamp(16px,min(1.37vw,2.47vh),26px)}
+ #teachBody:has(.toolBook){padding-block:.9em 1.2em}
+ .toolCols{margin:.75em 0;gap:1.45em}
+ .toolCols>div>div{padding:.29em 0 .38em}
+ .toolCols p{margin:.1em 0 0;font-size:.975em}
+ .toolBook .assistNote{padding-block:.55em}
+ .toolBook details{margin-top:.3em}
+}
+@media screen and (min-width:960px) and (max-height:780px){
+ .atlasGuide{margin-top:.55em}
+ .completeMode .ending .intro .credits{margin-top:.52em}
+ .completeMode .ending .intro #techReferences{margin-top:.43em}
+ .fieldNotes th,.fieldNotes td{padding-block:.39em}
+}
+@media screen and (max-width:960px){
+ .toolCols{grid-template-columns:1fr;gap:1em}
+ .atlasGuide{margin-top:.6em}
+ #teachingNotes:has(.fieldNotes) header,#teachingNotes:has(.toolBook) header{padding:.25em .5em .25em .92em}
+ #teachBody:has(.fieldNotes),#teachBody:has(.toolBook){padding:1em}
+}
+@media screen and (max-width:760px){
+ #teachingNotes:has(.fieldNotes) header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0;padding:.1em .55em .25em .9em}
+ #teachingNotes:has(.fieldNotes) header h2,#teachingNotes:has(.toolBook) header h2{font-size:1em}
+ #teachingNotes:has(.fieldNotes) header [data-dismiss]{grid-area:1/2}
+ #lessonNav{grid-column:1/-1;width:100%;gap:0;border-top:1px solid #ffffff38}
+ #lessonNav #jumpStudy{margin-left:auto;padding-inline:.3em}
+ #lessonNav output{font-size:.93em}
+ .fieldNotes h3,.toolBook h3{font-size:1.32em}
+ .completeMode .ending .intro #techReferences{font-size:14px;gap:.2em .46em}
+ .fieldNotes .fieldLead{font-size:1em}
+ .fieldNotes table,.fieldNotes tbody,.fieldNotes tr,.fieldNotes th,.fieldNotes td{display:block;width:100%;font-size:1em}
+ .fieldNotes thead{position:absolute;clip-path:inset(50%);overflow:hidden;width:1px;height:1px}
+ .fieldNotes th,.fieldNotes td{padding:.12em 0}
+ .fieldNotes tr{padding:.54em 0}
+ .fieldNotes tbody tr:first-child{border-top:2px solid #125349}
+ .fieldNotes tbody td:last-child{background:none;color:#37675c;padding-left:.7em;border-left:2px solid #93afa1;margin:.34em 0}
+ .toolCols a{display:inline-block;padding:.45em 0}
+}
+@media (pointer:coarse){.learnPage .studyLine [data-expound]{min-height:44px}}
+@media print{
+ #readAllTheories,.atlasGuide{display:none!important}
+ .completeMode .ending .intro #techReferences{font-size:1.19vw;min-height:0}
+ .fieldNotes tr,.fieldNotes .fieldTake{break-inside:avoid}
+}
 </style>
 <link rel="canonical" href="https://luyi210.github.io/wangchuan-campus/report/">
 <link rel="icon" type="image/svg+xml" href="../media/25080276615600cf03.svg">
@@ -3829,7 +3942,7 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
    <p class="eyebrow">学生发展与学习心理　 /　 从游戏回到课堂</p>
    <h2>同一个选择，可以追问什么？</h2>
    <div class="lensLists"><div><h3>遇到困难时，我怎样学？</h3><button data-visit="31" data-assist data-label="成就归因"><i>26</i><b>成就归因</b><span>47 分的解释</span><svg aria-hidden="true"><use href="#arrow"/></svg></button><button data-visit="32" data-assist data-label="反馈的层次"><i>27</i><b>反馈的层次</b><span>单摆计时</span><svg aria-hidden="true"><use href="#arrow"/></svg></button><button data-visit="33" data-assist data-label="自我效能感"><i>28</i><b>自我效能感</b><span>琴房四拍</span><svg aria-hidden="true"><use href="#arrow"/></svg></button><button data-visit="34" data-assist data-label="学习支架"><i>29</i><b>学习支架</b><span>半场投篮</span><svg aria-hidden="true"><use href="#arrow"/></svg></button><button data-visit="35" data-assist data-label="自我调节学习"><i>30</i><b>自我调节学习</b><span>重排课表</span><svg aria-hidden="true"><use href="#arrow"/></svg></button></div><div><h3>走出课堂后，我怎样成长？</h3><button data-visit="36" data-assist data-label="情境期望—价值理论"><i>31</i><b>情境期望—价值理论</b><span>兼职工单</span><svg aria-hidden="true"><use href="#arrow"/></svg></button><button data-visit="37" data-assist data-label="自我决定理论"><i>32</i><b>自我决定理论</b><span>合影约定</span><svg aria-hidden="true"><use href="#arrow"/></svg></button><button data-visit="38" data-assist data-label="学校归属感"><i>33</i><b>学校归属感</b><span>食堂留灯</span><svg aria-hidden="true"><use href="#arrow"/></svg></button><button data-visit="39" data-assist data-label="元认知监控"><i>34</i><b>元认知监控</b><span>毕业设计</span><svg aria-hidden="true"><use href="#arrow"/></svg></button><button data-visit="40" data-assist data-label="同一性发展"><i>35</i><b>同一性发展</b><span>最后两站</span><svg aria-hidden="true"><use href="#arrow"/></svg></button></div></div>
-   <p class="atlasNote">挑一个案例现场试。按 T 查看理论依据、备课提示和迁移任务。</p>
+   <div class="atlasGuide"><button type="button" data-assist data-label="依次讲解十项理论" aria-haspopup="dialog" id="readAllTheories">依次讲解十项理论 <svg aria-hidden="true"><use href="#arrow"/></svg></button><p class="atlasNote">点案例看互动，按 T 查看理论详解与出处。</p></div>
   </div>
   <div id="conceptOverview">
   <div class="overviewIntro"><p class="eyebrow">学生发展与学习心理</p><button type="button" class="link" data-psych-start id="openCourseStudy">进入十个心理学案例 <svg><use href="#arrow"/></svg></button></div>
@@ -3872,7 +3985,10 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
    <div class="actions"><a class="primary" id="openGame" href="../play/" target="_blank" rel="noopener">从南门进校园 <svg><use href="#arrow"/></svg></a>
     <button class="link" id="showCase" aria-keyshortcuts="H" hidden><svg><use href="#notes"/></svg>本场手记</button>
     <button class="link" data-go="1"><svg><use href="#turn"/></svg>回到开场</button></div>
-   <p class="reportOnly credits">谢谢大家</p><p id="finalEcho" class="local extraOnly" hidden></p>
+   <p class="reportOnly credits">谢谢大家</p>
+   <button type="button" id="techReferences" aria-haspopup="dialog" aria-keyshortcuts="I" data-assist data-label="技术参考">
+    <b>技术参考</b><span>Three.js · inkjs · Yuka · Web Audio</span><svg aria-hidden="true"><use href="#arrow"/></svg>
+   </button><p id="finalEcho" class="local extraOnly" hidden></p>
    <p class="local extraOnly" id="finalHelp">按 Y 翻开「我的四年」，按 R 试一节空课。点左上角标题可回首页。</p>
  </div>
  <aside class="admission" aria-label="九月之后 0.9.7 试玩海报">
@@ -4164,10 +4280,10 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">成就归因</p>
      <h2>同样是 47 分，<br>下一步会一样吗？</h2>
-     <p class="learnDefinition">一次失利可以从三个角度解释。原因在自己还是环境中？下次还会存在吗？自己能改变多少？把原因看成一直不变，可能降低对下次成功的期待。</p>
+     <p class="learnDefinition">韦纳认为，人会判断失败源于自己还是环境、原因能否持续、自己能否控制。预期“下次还会失败”和“下次可以换个方法”，会影响再试的意愿。</p>
      <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>你准备带着哪一句话去答疑？</p>
-     <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Weiner · 1985</cite></div>
+     <div class="studyLine"><button data-expound data-assist data-label="理论与追问" aria-haspopup="dialog" aria-keyshortcuts="T">理论详解与出处 <kbd>T</kbd></button><cite>Weiner · 1985</cite></div>
     </div>
     <div class="learnDemo"><div class="propCaption"><span>《学霸失格》</span><button data-evidence-photo data-assist data-label="看游戏画面" aria-label="放大游戏画面">看实机图 <svg aria-hidden="true"><use href="#arrow"/></svg></button></div><div class="prop exam">
     <div class="propTitle"><b>明德楼 101</b><small>概念补测前</small></div>
@@ -4181,10 +4297,10 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">反馈的层次</p>
      <h2>只告诉我“错了”，<br>我该改哪一步？</h2>
-     <p class="learnDefinition">反馈要让人知道目标、差距和下一步。任务反馈指出量到了什么，过程反馈解释为什么停早了，自我调节反馈帮助学生独立检查。</p>
+     <p class="learnDefinition">有效反馈回答三个问题。目标是什么？现在差在哪？下一步怎么改？反馈可以指向任务结果、解决过程、自我调节或个人。表扬聪明，很少说明该怎样停表。</p>
      <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>如果从第 1 次开始计时，怎样量两个周期？</p>
-     <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Hattie &amp; Timperley · 2007</cite></div>
+     <div class="studyLine"><button data-expound data-assist data-label="理论与追问" aria-haspopup="dialog" aria-keyshortcuts="T">理论详解与出处 <kbd>T</kbd></button><cite>Hattie &amp; Timperley · 2007</cite></div>
     </div>
     <div class="learnDemo"><div class="propCaption"><span>《学霸失格》</span><button data-evidence-photo data-assist data-label="看游戏画面" aria-label="放大游戏画面">看实机图 <svg aria-hidden="true"><use href="#arrow"/></svg></button></div><div class="prop chalk">
     <div class="propTitle"><b>同向过线</b><small>课堂慢放</small></div>
@@ -4200,10 +4316,10 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">自我效能感</p>
      <h2>看懂他弹，<br>我就敢接吗？</h2>
-     <p class="learnDefinition">自我效能感是对自己能否完成某项具体任务的判断。看林屿示范给了我参照，亲手接住四拍又多了一次成功经验。把握和表现可以不同。</p>
+     <p class="learnDefinition">班杜拉关注一个人对完成具体任务的把握。亲身成败、观察同伴、他人鼓励和紧张感都可能影响判断。遮谱之前先估计把握，再跟实际表现比一比。</p>
      <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>如果撤去数字谱，你有多大把握再来一次？</p>
-     <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Bandura · 1977</cite></div>
+     <div class="studyLine"><button data-expound data-assist data-label="理论与追问" aria-haspopup="dialog" aria-keyshortcuts="T">理论详解与出处 <kbd>T</kbd></button><cite>Bandura · 1977</cite></div>
     </div>
     <div class="learnDemo"><div class="propCaption"><span>《消失的第八小节》</span><button data-evidence-photo data-assist data-label="看游戏画面" aria-label="放大游戏画面">看实机图 <svg aria-hidden="true"><use href="#arrow"/></svg></button></div><div class="prop melody">
     <div class="propTitle"><b>跟林屿学四拍</b><small>音序练习</small></div>
@@ -4217,10 +4333,10 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">学习支架</p>
      <h2>球终于进了，<br>可以收掉提示吗？</h2>
-     <p class="learnDefinition">学习支架要随困难调整。先给恰好够用的帮助，等学习者形成判断，再逐步撤去提示，把决定何时出手的责任交还给他。</p>
+     <p class="learnDefinition">支架要随困难调整，逐步撤去，把判断责任交还给学习者。游戏先提供慢放和容错。课堂上再恢复标准，听学生解释出手时机，观察能否独立完成。</p>
      <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>你怎样区分“这球进了”和“学会了”？</p>
-     <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>van de Pol 等 · 2010</cite></div>
+     <div class="studyLine"><button data-expound data-assist data-label="理论与追问" aria-haspopup="dialog" aria-keyshortcuts="T">理论详解与出处 <kbd>T</kbd></button><cite>van de Pol 等 · 2010</cite></div>
     </div>
     <div class="learnDemo"><div class="propCaption"><span>《半场之约》</span><button data-evidence-photo data-assist data-label="看游戏画面" aria-label="放大游戏画面">看实机图 <svg aria-hidden="true"><use href="#arrow"/></svg></button></div><div class="prop hoop">
     <div class="courtEdge"><img data-art="courtShot" loading="lazy" alt="与程远在篮球场配合传球" width="640" height="360"><b>西区篮球场　/　投篮试练</b></div>
@@ -4234,10 +4350,10 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">自我调节学习</p>
      <h2>第一小时过去了，<br>还按原计划走吗？</h2>
-     <p class="learnDefinition">自我调节学习包括前瞻、执行和反思。先确定目标和办法，行动中检查进度，结束后再用实际结果修正下一次计划。</p>
+     <p class="learnDefinition">自我调节学习是一个循环。前瞻时确定目标和策略，执行时观察自己的表现，反思时解释结果、调整下一轮计划。改变安排和坚持原计划都需要依据。</p>
      <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>哪一条新信息，让你愿意改动第二小时？</p>
-     <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Zimmerman · 2002</cite></div>
+     <div class="studyLine"><button data-expound data-assist data-label="理论与追问" aria-haspopup="dialog" aria-keyshortcuts="T">理论详解与出处 <kbd>T</kbd></button><cite>Zimmerman · 2002</cite></div>
     </div>
     <div class="learnDemo"><div class="propCaption"><span>《周三的空课》</span><button data-evidence-photo data-assist data-label="看游戏画面" aria-label="放大游戏画面">看实机图 <svg aria-hidden="true"><use href="#arrow"/></svg></button></div><div class="prop agenda">
     <div class="propTitle"><b>周三 · 课表之外</b><small>课堂重排</small></div>
@@ -4250,10 +4366,10 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">情境期望—价值理论</p>
      <h2>多挣 6 元，<br>值得晚走两小时吗？</h2>
-     <p class="learnDefinition">人会同时权衡成功的把握和任务的主观价值。乐趣、对自己的意义和实际用途都会影响选择，投入的精力与放弃的机会也要算进去。</p>
+     <p class="learnDefinition">成功期望关乎“我做得到吗”。回答“值得做吗”，要考虑乐趣、个人意义、实际用途和付出的代价。经历和当下的处境会改变这些判断。</p>
      <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>如果你已经答应参加合影，排序会变吗？</p>
-     <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Eccles &amp; Wigfield · 2020</cite></div>
+     <div class="studyLine"><button data-expound data-assist data-label="理论与追问" aria-haspopup="dialog" aria-keyshortcuts="T">理论详解与出处 <kbd>T</kbd></button><cite>Eccles &amp; Wigfield · 2020</cite></div>
     </div>
     <div class="learnDemo"><div class="propCaption"><span>《余额仅剩 37 元》</span><button data-evidence-photo data-assist data-label="看游戏画面" aria-label="放大游戏画面">看实机图 <svg aria-hidden="true"><use href="#arrow"/></svg></button></div><div class="prop payslip">
     <div class="propTitle"><b>当日工单</b><small>三份工作，任选一份</small></div>
@@ -4268,10 +4384,10 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">自我决定理论</p>
      <h2>第 328 张照片，<br>由谁决定？</h2>
-     <p class="learnDefinition">自主感来自认同自己的选择，胜任感来自感到自己能把事情做好，关系需要关乎彼此的联结。三个需要可以在同一次合作中得到支持。</p>
+     <p class="learnDefinition">动机也有质量之分。认同参展和怕被同伴埋怨，都能让人点头。支持自主、胜任和关系三种心理需要，有助于一个人自愿投入并认同活动的意义。</p>
      <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>如果夏芃愿意掌镜，却不想入镜，你怎么邀请她？</p>
-     <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Ryan &amp; Deci · 2000</cite></div>
+     <div class="studyLine"><button data-expound data-assist data-label="理论与追问" aria-haspopup="dialog" aria-keyshortcuts="T">理论详解与出处 <kbd>T</kbd></button><cite>Ryan &amp; Deci · 2000</cite></div>
     </div>
     <div class="learnDemo"><div class="propCaption"><span>《合照里少了一个人》</span><button data-evidence-photo data-assist data-label="看游戏画面" aria-label="放大游戏画面">看实机图 <svg aria-hidden="true"><use href="#arrow"/></svg></button></div><div class="prop snapshot">
     <figure><img data-art="camera" loading="lazy" alt="摄影师夏芃的镜湖摄影展" width="640" height="360"><figcaption>“你要展的那一张，可以先让我看吗？”</figcaption></figure>
@@ -4283,10 +4399,10 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">学校归属感</p>
      <h2>没说出心事，<br>也能被接住吗？</h2>
-     <p class="learnDefinition">学校归属感指学生在学校中感到自己被接纳、尊重和支持。提供陪伴是外部条件，判断它有没有帮助，还要听接收者怎样理解这次互动。</p>
+     <p class="learnDefinition">学校归属感指学生感到自己被接纳、被尊重、有机会参与、能得到支持。邀请是他人的行动。对方是否感到自己是其中一员，还要听他的感受。</p>
      <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>换成你是小满，你更愿意接受哪种帮助？</p>
-     <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Goodenow · 1993</cite></div>
+     <div class="studyLine"><button data-expound data-assist data-label="理论与追问" aria-haspopup="dialog" aria-keyshortcuts="T">理论详解与出处 <kbd>T</kbd></button><cite>Goodenow · 1993</cite></div>
     </div>
     <div class="learnDemo"><div class="propCaption"><span>《第一顿饭与大二迎新》</span><button data-evidence-photo data-assist data-label="看游戏画面" aria-label="放大游戏画面">看实机图 <svg aria-hidden="true"><use href="#arrow"/></svg></button></div><div class="prop messenger">
     <div class="propTitle"><b>第一食堂</b><small>入学第一晚</small></div>
@@ -4301,10 +4417,10 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">元认知监控</p>
      <h2>我有多确定，<br>撤回键是谁按的？</h2>
-     <p class="learnDefinition">元认知监控让人检查自己的判断。我有多确定？依据是什么？还缺什么？发现把推测当成事实时，可以调整把握程度，再选择核实办法。</p>
+     <p class="learnDefinition">把四份记录按时间排好，是在处理材料。再问自己“这些材料足够让我下结论吗”，就是在监控判断。发现证据缺口以后，可以降低把握、重新核实。</p>
      <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>如果只能增加一条记录，你最想查什么？</p>
-     <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Flavell · 1979</cite></div>
+     <div class="studyLine"><button data-expound data-assist data-label="理论与追问" aria-haspopup="dialog" aria-keyshortcuts="T">理论详解与出处 <kbd>T</kbd></button><cite>Flavell · 1979</cite></div>
     </div>
     <div class="learnDemo"><div class="propCaption"><span>《谁动了毕业设计》</span><button data-evidence-photo data-assist data-label="看游戏画面" aria-label="放大游戏画面">看实机图 <svg aria-hidden="true"><use href="#arrow"/></svg></button></div><div class="prop ledger">
     <div class="propTitle"><b>能证明的事</b><small>四条连线 · 访谈之前</small></div>
@@ -4317,10 +4433,10 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
     <div class="learnText">
      <p class="eyebrow">同一性发展</p>
      <h2>你想把哪一种自己，<br>带到下个九月？</h2>
-     <p class="learnDefinition">同一性发展涉及探索与承诺。探索是试着了解不同的自己，承诺是认同某个方向并愿意持续投入。新的经历也可能让人重新考虑原来的选择。</p>
+     <p class="learnDefinition">马西亚用探索与承诺来理解同一性。有没有认真比较其他方向？愿意持续投入哪一个？两者的组合形成四种状态，新的经历也可能让人重新选择。</p>
      <p class="readingLine" aria-live="polite" aria-atomic="true"><strong></strong><span></span></p>
      <p class="askClass"><span>课堂追问</span>写给十八岁的自己，哪件事你愿意再做一次？</p>
-     <div class="studyLine"><button data-expound data-assist data-label="理论与追问">讲解与出处 <kbd>T</kbd></button><cite>Marcia · 1966 / Branje 等 · 2021</cite></div>
+     <div class="studyLine"><button data-expound data-assist data-label="理论与追问" aria-haspopup="dialog" aria-keyshortcuts="T">理论详解与出处 <kbd>T</kbd></button><cite>Marcia · 1966 / Branje 等 · 2021</cite></div>
     </div>
     <div class="learnDemo"><div class="propCaption"><span>《明天，我们就毕业了》</span><button data-evidence-photo data-assist data-label="看游戏画面" aria-label="放大游戏画面">看实机图 <svg aria-hidden="true"><use href="#arrow"/></svg></button></div><div class="prop letterBox"><div class="propTitle"><b>松园 306 · 离校日</b><small>还剩两站</small></div>
     <div class="routePair"><small>第一站</small><small>第二站</small></div>
@@ -4558,7 +4674,14 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
  </div>
 </dialog>
 <dialog id="teachingNotes" aria-labelledby="teachTitle">
- <header><h2 id="teachTitle">学习心理</h2><button data-dismiss aria-label="关闭讲解与出处"><svg><use href="#times"/></svg></button></header>
+ <header><h2 id="teachTitle" aria-live="polite">学习心理</h2>
+  <nav id="lessonNav" aria-label="理论详解" hidden>
+   <button data-turn="-1" aria-label="上一项理论" aria-keyshortcuts="ArrowLeft">←</button>
+   <output id="theoryIndex" aria-live="polite"></output>
+   <button data-turn="1" aria-label="下一项理论" aria-keyshortcuts="ArrowRight">→</button>
+   <button id="jumpStudy">教学与出处 ↓</button>
+  </nav>
+  <button data-dismiss aria-label="关闭讲解与出处"><svg><use href="#times"/></svg></button></header>
  <div id="teachBody"></div>
 </dialog>
 <dialog id="caseDialog" aria-labelledby="caseTitle">
@@ -4746,5 +4869,5 @@ body.motionOff #openStroll i:before{animation-play-state:paused}
  <div class="reelBottom"><div class="reelRoad"></div><button id="skipReel">下一幕 <svg><use href="#arrow"/></svg></button></div>
  <div class="reelMeter" aria-hidden="true"><i></i></div>
 </dialog>
-<script src="../media/a665bd5f44e9374834.js"></script><script data-app src="../media/d3fac60030888ea6da.js"></script>
+<script src="../media/a665bd5f44e9374834.js"></script><script data-app src="../media/731e340334318cac43.js"></script>
 </body></html>
